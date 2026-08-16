@@ -1,0 +1,651 @@
+customer_id,business_name,legal_structure,sector,region,incorporation_date,years_trading,annual_turnover_gbp,employee_count
+1,"Griffiths, Cox and Smith",Sole Trader,Hospitality,West Midlands,2005-07-24,20.9,343534,4
+2,Newman Ltd,Sole Trader,Professional Services,Wales,2008-02-18,18.4,393532,22
+3,"Norman, Hopkins and Oliver",Sole Trader,Wholesale & Distribution,London,2006-12-14,19.5,177950,3
+4,Green and Sons,Limited Company,Retail,East of England,2007-02-07,19.4,910083,10
+5,"Foster, Moore and Edwards",Sole Trader,Other Services,Northern Ireland,2005-08-06,20.9,143986,8
+6,"Kaur, Quinn and Wright",Limited Company,Wholesale & Distribution,Scotland,2014-05-30,12.1,144773,3
+7,Reed and Sons,Partnership,Manufacturing,South West,2023-02-26,3.3,273147,1
+8,"Oliver, White and Stevens",Limited Company,Transport & Logistics,West Midlands,2012-08-19,13.9,46517,2
+9,Warner-Palmer,Limited Company,Technology,South East,2007-04-18,19.2,88296,6
+10,Baker-Butler,Limited Company,Technology,East Midlands,2024-01-04,2.5,97030,1
+11,Elliott PLC,Limited Company,Retail,South East,2021-05-14,5.1,821661,3
+12,Simpson Group,Sole Trader,Transport & Logistics,Wales,2006-10-08,19.7,233462,1
+13,Fisher Ltd,Partnership,Other Services,Scotland,2024-11-10,1.6,134599,5
+14,"Young, Evans and Lucas",Limited Company,Professional Services,Wales,2020-10-20,5.7,77972,7
+15,Thomas and Sons,Limited Company,Professional Services,South East,2022-05-04,4.2,127953,3
+16,Robinson-Davis,Limited Company,Professional Services,East Midlands,2024-06-08,2.1,127830,31
+17,Palmer Group,Partnership,Healthcare,South West,2019-04-05,7.2,217043,1
+18,"Lee, Marsden and Evans",Limited Company,Technology,East Midlands,2012-12-20,13.5,460602,1
+19,"Phillips, Cross and Miah",Sole Trader,Hospitality,East of England,2018-08-31,7.8,265130,1
+20,"Thomson, Wilkinson and Smith",Limited Company,Professional Services,East Midlands,2008-08-31,17.8,66478,6
+21,Lamb-Scott,Sole Trader,Wholesale & Distribution,London,2009-12-05,16.6,427034,5
+22,"Holmes, Lloyd and Duncan",Limited Company,Professional Services,North West,2023-06-08,3.1,197979,3
+23,Wilson Inc,Limited Company,Transport & Logistics,Scotland,2011-01-03,15.5,58065,2
+24,Alexander-Collins,Sole Trader,Technology,North East,2009-10-08,16.7,145135,14
+25,"Hawkins, McLean and Lynch",Limited Company,Healthcare,West Midlands,2008-03-16,18.3,299316,1
+26,Young-Graham,Limited Company,Wholesale & Distribution,Scotland,2017-02-02,9.4,294100,3
+27,Pritchard and Sons,Limited Company,Transport & Logistics,West Midlands,2018-02-02,8.4,119463,9
+28,"Moore, Smith and Jackson",Limited Company,Construction,London,2016-06-06,10.1,555653,12
+29,"Matthews, Lloyd and Turner",Sole Trader,Hospitality,Wales,2008-06-06,18.1,103228,3
+30,"Hughes, Davey and Taylor",Limited Company,Transport & Logistics,North East,2018-05-18,8.1,296006,13
+31,Johnson Ltd,Limited Company,Other Services,East of England,2015-07-02,11.0,142734,4
+32,Anderson-Cooper,Sole Trader,Retail,Wales,2020-04-04,6.2,81169,1
+33,"Turner, Hill and Coates",Limited Company,Wholesale & Distribution,Wales,2021-11-04,4.7,456467,19
+34,Davies Inc,Limited Company,Technology,South West,2007-07-03,19.0,205909,13
+35,"Young, Myers and Read",LLP,Healthcare,Northern Ireland,2005-01-27,21.4,304209,2
+36,Griffiths-Williams,Sole Trader,Manufacturing,East of England,2016-03-24,10.3,304143,23
+37,Harper-Atkinson,Sole Trader,Hospitality,Wales,2024-07-11,2.0,212725,23
+38,"Smith, Knight and Carpenter",Limited Company,Wholesale & Distribution,North West,2018-08-29,7.8,30000,11
+39,Taylor LLC,LLP,Construction,East of England,2017-02-05,9.4,237599,3
+40,"Buckley, Ryan and Patel",Limited Company,Retail,London,2018-06-08,8.1,238609,1
+41,Powell PLC,Partnership,Hospitality,East Midlands,2013-02-21,13.4,180285,7
+42,Anderson Group,Limited Company,Professional Services,Scotland,2006-04-20,20.2,830766,2
+43,Griffiths LLC,Sole Trader,Hospitality,South East,2006-12-03,19.6,106123,2
+44,Smith-Smith,Limited Company,Wholesale & Distribution,Wales,2022-03-06,4.3,500749,6
+45,"May, Cunningham and Jones",Limited Company,Healthcare,East of England,2017-05-01,9.2,136382,8
+46,Stewart PLC,LLP,Other Services,East of England,2014-06-29,12.0,239754,13
+47,Clarke Group,Limited Company,Professional Services,Wales,2020-12-28,5.5,116792,3
+48,"O'Brien, Hill and Jenkins",Partnership,Technology,Yorkshire and the Humber,2014-10-29,11.7,154369,1
+49,Murray Ltd,Limited Company,Hospitality,North West,2010-07-24,15.9,286790,6
+50,"Lawson, Webster and Turner",Sole Trader,Retail,Scotland,2018-03-13,8.3,220709,3
+51,"Patel, Lyons and Price",Limited Company,Professional Services,Wales,2005-02-28,21.3,61461,3
+52,Wilson LLC,Limited Company,Retail,London,2010-02-19,16.4,161386,2
+53,Fox and Sons,Limited Company,Technology,East Midlands,2006-08-04,19.9,190012,7
+54,"Quinn, Hammond and Yates",Limited Company,Healthcare,Northern Ireland,2009-10-22,16.7,1199682,5
+55,Townsend Inc,Limited Company,Other Services,Yorkshire and the Humber,2017-12-04,8.6,277006,4
+56,Bruce-Smith,Limited Company,Transport & Logistics,Wales,2009-04-09,17.2,39069,4
+57,"Jones, Powell and Wood",Limited Company,Transport & Logistics,Yorkshire and the Humber,2012-12-12,13.5,231933,58
+58,"Allen, Smith and Jones",Sole Trader,Retail,Wales,2020-02-08,6.4,184771,6
+59,Bates-Glover,Limited Company,Hospitality,North West,2006-05-12,20.1,212938,1
+60,Nixon-Ali,Limited Company,Hospitality,East of England,2010-07-30,15.9,614485,10
+61,"Holloway, Lambert and Willis",Limited Company,Healthcare,East Midlands,2008-02-23,18.4,447722,1
+62,Ahmed LLC,Partnership,Healthcare,South East,2010-08-09,15.9,776471,1
+63,Smith and Sons,Partnership,Healthcare,East of England,2023-02-15,3.4,372566,44
+64,"Patterson, Oliver and White",Sole Trader,Hospitality,East of England,2006-02-19,20.4,90085,2
+65,Gardiner Inc,LLP,Retail,West Midlands,2007-02-04,19.4,240310,2
+66,Mann-Davis,Limited Company,Construction,West Midlands,2014-02-12,12.4,54415,5
+67,Bentley PLC,Limited Company,Transport & Logistics,London,2006-04-26,20.2,84450,7
+68,Morgan and Sons,LLP,Transport & Logistics,Yorkshire and the Humber,2010-12-13,15.5,96039,23
+69,Stevenson Group,Sole Trader,Manufacturing,Northern Ireland,2014-06-28,12.0,108561,3
+70,Taylor Inc,Sole Trader,Wholesale & Distribution,South West,2019-11-06,6.7,456875,1
+71,Lamb Group,Limited Company,Professional Services,London,2011-08-28,14.8,269605,18
+72,Bennett-Thornton,Limited Company,Other Services,Northern Ireland,2021-07-03,5.0,51702,5
+73,Davison-Andrews,Limited Company,Technology,Yorkshire and the Humber,2006-04-14,20.2,277588,10
+74,"Adams, Jones and Barrett",Limited Company,Wholesale & Distribution,London,2024-02-16,2.4,72167,1
+75,Morgan PLC,Partnership,Wholesale & Distribution,South East,2006-10-19,19.7,351423,6
+76,"Freeman, Morris and George",Sole Trader,Other Services,West Midlands,2006-07-11,20.0,275252,7
+77,"Jones, Bell and Hill",LLP,Transport & Logistics,Scotland,2007-09-10,18.8,119130,6
+78,Hunt Inc,Sole Trader,Professional Services,Scotland,2017-12-26,8.5,286005,2
+79,Rees Inc,Sole Trader,Hospitality,Scotland,2014-05-28,12.1,1177845,7
+80,"Taylor, Ahmed and Howarth",LLP,Wholesale & Distribution,West Midlands,2012-02-05,14.4,75194,9
+81,"Smith, Wright and Bibi",Limited Company,Technology,South West,2010-05-10,16.1,91380,10
+82,Moss-Armstrong,Limited Company,Manufacturing,South East,2015-04-04,11.2,623270,2
+83,Hudson-Martin,Sole Trader,Retail,Scotland,2015-04-13,11.2,522844,7
+84,"McLean, Phillips and Clarke",Limited Company,Hospitality,East of England,2006-08-24,19.9,460401,33
+85,"Hodgson, Saunders and Mitchell",LLP,Manufacturing,South East,2007-12-22,18.5,176160,2
+86,Bailey PLC,Limited Company,Professional Services,Yorkshire and the Humber,2013-04-16,13.2,98660,2
+87,"Turner, Ford and Dobson",Limited Company,Wholesale & Distribution,Wales,2020-10-12,5.7,204967,6
+88,Daniels-Stone,Sole Trader,Wholesale & Distribution,East of England,2005-03-06,21.3,281819,11
+89,Shaw LLC,Limited Company,Manufacturing,South West,2019-11-18,6.6,222281,21
+90,Fraser-Lee,Partnership,Manufacturing,Northern Ireland,2007-08-04,18.9,173131,75
+91,"Stokes, Robinson and Gough",Limited Company,Wholesale & Distribution,Scotland,2008-06-27,18.0,385810,2
+92,"Bailey, Warren and Burns",Limited Company,Professional Services,Wales,2021-02-04,5.4,83800,8
+93,"Webb, Shaw and Pritchard",Limited Company,Manufacturing,London,2016-05-03,10.2,179671,10
+94,Cox and Sons,Limited Company,Hospitality,East Midlands,2019-03-25,7.3,336352,4
+95,Bird-Kelly,Limited Company,Retail,South West,2005-01-30,21.4,102527,1
+96,Martin-Thomson,Sole Trader,Manufacturing,East of England,2008-08-16,17.9,146992,11
+97,Lowe-Smith,Limited Company,Transport & Logistics,South East,2017-07-31,8.9,266381,1
+98,Green Group,Limited Company,Construction,North West,2017-03-28,9.3,256751,7
+99,Thomas-Shepherd,Limited Company,Other Services,South West,2017-05-24,9.1,99163,5
+100,Todd LLC,Limited Company,Retail,London,2011-12-01,14.6,231512,1
+101,Cox PLC,Sole Trader,Technology,Wales,2009-09-17,16.8,303157,8
+102,"Rowe, Potts and Tucker",Sole Trader,Hospitality,North East,2012-12-07,13.6,582302,14
+103,"Cooke, Kaur and Lee",Limited Company,Other Services,West Midlands,2021-10-23,4.7,63582,1
+104,"Fisher, Sykes and Thomas",Partnership,Construction,North East,2022-12-10,3.6,349245,8
+105,Sutton-Coles,Sole Trader,Retail,North West,2009-01-09,17.5,349249,233
+106,Sutton and Sons,Sole Trader,Transport & Logistics,Northern Ireland,2022-12-29,3.5,367251,15
+107,"Smith, Webb and Porter",Limited Company,Professional Services,Northern Ireland,2010-12-26,15.5,518451,9
+108,Simpson-Morris,Partnership,Hospitality,Yorkshire and the Humber,2013-07-31,12.9,165422,10
+109,Taylor and Sons,Partnership,Professional Services,Yorkshire and the Humber,2009-06-23,17.0,109585,3
+110,Jennings-Pratt,Partnership,Technology,West Midlands,2011-11-06,14.7,141941,5
+111,Gill-Ali,Sole Trader,Professional Services,North East,2005-07-13,21.0,1764173,1
+112,"Taylor, Barker and Phillips",Partnership,Technology,East Midlands,2011-04-02,15.2,407433,1
+113,"Griffiths, Carr and Taylor",Limited Company,Technology,Wales,2019-05-23,7.1,143668,14
+114,Ryan Group,LLP,Wholesale & Distribution,South East,2012-06-05,14.1,232780,1
+115,Rogers-James,Sole Trader,Manufacturing,East Midlands,2009-01-02,17.5,115407,9
+116,Wilson Ltd,Sole Trader,Retail,North West,2007-06-08,19.1,113853,6
+117,Matthews LLC,Sole Trader,Technology,East of England,2014-10-15,11.7,228894,2
+118,Morgan LLC,Partnership,Hospitality,West Midlands,2013-08-22,12.9,1512916,9
+119,Hart-Matthews,Sole Trader,Manufacturing,London,2005-12-30,20.5,35502,5
+120,"Fry, Day and Shaw",Limited Company,Wholesale & Distribution,Northern Ireland,2023-02-02,3.4,121102,11
+121,Carpenter-Hunt,Limited Company,Professional Services,Wales,2013-03-03,13.3,107659,4
+122,Thomas-Anderson,Limited Company,Technology,South East,2018-12-23,7.5,346101,11
+123,Briggs-Sinclair,Limited Company,Manufacturing,North East,2016-05-17,10.1,74587,3
+124,"Robinson, Clark and Sutton",Sole Trader,Technology,East of England,2014-01-10,12.5,143279,2
+125,Smith Ltd,Limited Company,Construction,North East,2009-04-21,17.2,1076159,7
+126,Winter-Bennett,Sole Trader,Construction,North East,2018-10-22,7.7,70629,12
+127,"Holmes, Singh and Pratt",Limited Company,Wholesale & Distribution,East Midlands,2023-09-13,2.8,1483538,13
+128,Hargreaves Inc,Sole Trader,Professional Services,Scotland,2014-08-23,11.9,55969,3
+129,"Wall, Johnson and Adams",Limited Company,Technology,Wales,2015-06-07,11.1,687089,2
+130,Peters LLC,Limited Company,Professional Services,Northern Ireland,2016-06-19,10.0,327563,10
+131,"Gordon, Miles and Ahmed",Limited Company,Construction,East of England,2019-10-12,6.7,95393,4
+132,Naylor-Lucas,Limited Company,Other Services,West Midlands,2012-07-08,14.0,30000,1
+133,"Singh, Davies and Poole",Partnership,Manufacturing,South West,2010-01-15,16.5,175025,1
+134,"Pearce, Stevenson and Lee",Limited Company,Retail,Yorkshire and the Humber,2006-01-14,20.5,954716,1
+135,Hussain-Sykes,Sole Trader,Other Services,Yorkshire and the Humber,2024-01-23,2.4,147850,5
+136,"Jenkins, Stanley and Williams",Sole Trader,Transport & Logistics,West Midlands,2024-11-16,1.6,803832,1
+137,"Dobson, Jones and Hutchinson",Limited Company,Transport & Logistics,South West,2016-02-02,10.4,625838,5
+138,"Thompson, Cunningham and Lewis",Partnership,Retail,South East,2021-11-04,4.7,90820,7
+139,"Bibi, Green and Watson",Limited Company,Transport & Logistics,Northern Ireland,2009-11-28,16.6,262801,2
+140,Davies and Sons,Limited Company,Wholesale & Distribution,West Midlands,2015-06-03,11.1,233940,3
+141,Kennedy Inc,Limited Company,Hospitality,Yorkshire and the Humber,2015-03-29,11.3,243328,9
+142,Robinson PLC,Sole Trader,Wholesale & Distribution,Yorkshire and the Humber,2017-07-15,9.0,915673,1
+143,Murphy Ltd,Sole Trader,Other Services,East of England,2023-04-13,3.2,1498132,1
+144,"Chamberlain, Booth and Hughes",Partnership,Transport & Logistics,Yorkshire and the Humber,2023-08-19,2.9,191643,8
+145,Kennedy Ltd,Partnership,Construction,Yorkshire and the Humber,2021-09-06,4.8,282912,2
+146,Lawrence Inc,Limited Company,Manufacturing,Wales,2021-11-11,4.6,182168,3
+147,Lloyd-Roberts,Sole Trader,Manufacturing,Yorkshire and the Humber,2022-03-06,4.3,129258,11
+148,"Weston, Parker and Smith",Limited Company,Professional Services,Northern Ireland,2011-02-28,15.3,302947,2
+149,Murphy Group,Limited Company,Manufacturing,North West,2010-04-05,16.2,493678,6
+150,"Hill, Moore and Stephens",Limited Company,Wholesale & Distribution,West Midlands,2006-10-23,19.7,456605,9
+151,Osborne-Peters,Limited Company,Transport & Logistics,West Midlands,2020-07-25,5.9,104183,2
+152,"Pugh, Walker and Williams",Limited Company,Hospitality,East of England,2014-04-22,12.2,430440,9
+153,Reid Group,Limited Company,Healthcare,North East,2014-04-30,12.2,215601,5
+154,Smith-Smith,Sole Trader,Transport & Logistics,Northern Ireland,2022-04-08,4.2,693771,2
+155,"White, Hobbs and Jones",Partnership,Retail,Scotland,2024-03-20,2.3,359470,4
+156,Robertson Inc,Limited Company,Transport & Logistics,North West,2015-09-13,10.8,180608,14
+157,"Hussain, Dixon and Newton",Limited Company,Manufacturing,North East,2021-11-25,4.6,461794,11
+158,"Francis, Hayes and Cooper",Sole Trader,Wholesale & Distribution,Scotland,2021-10-07,4.7,711357,5
+159,Cole Inc,Limited Company,Professional Services,North East,2015-12-14,10.5,405857,3
+160,Miles-Freeman,Limited Company,Healthcare,Wales,2005-08-26,20.8,294121,4
+161,Farmer-Lee,Limited Company,Transport & Logistics,Yorkshire and the Humber,2021-03-30,5.3,239736,8
+162,Franklin-Jackson,Limited Company,Construction,North East,2018-12-16,7.5,105198,40
+163,"Brown, Shaw and Allen",Sole Trader,Other Services,South East,2017-08-29,8.8,88839,1
+164,Bailey-Parsons,Partnership,Transport & Logistics,South West,2008-01-17,18.5,622998,10
+165,Davis-Watson,Limited Company,Retail,West Midlands,2010-11-02,15.7,385273,9
+166,Powell-Hunter,Limited Company,Healthcare,North East,2012-05-01,14.2,217287,2
+167,"Bartlett, Jones and Sharpe",LLP,Manufacturing,North East,2021-11-13,4.6,235207,2
+168,Day-Holt,Limited Company,Manufacturing,London,2023-09-23,2.8,528399,4
+169,"Roberts, Wood and Gray",LLP,Wholesale & Distribution,North West,2006-03-03,20.3,104511,3
+170,Robinson PLC,Limited Company,Professional Services,Wales,2019-08-01,6.9,318582,2
+171,Walker PLC,Limited Company,Retail,West Midlands,2021-12-01,4.6,104820,6
+172,"Adams, Short and Rowe",Limited Company,Professional Services,South West,2023-10-28,2.7,273886,2
+173,Clayton-Smith,Limited Company,Professional Services,South East,2007-11-01,18.7,143783,6
+174,Kelly-Mills,Limited Company,Other Services,East Midlands,2009-11-21,16.6,59678,1
+175,White-Watson,Sole Trader,Technology,Northern Ireland,2008-10-06,17.7,115082,4
+176,Smith-Reeves,Partnership,Hospitality,East Midlands,2022-06-12,4.1,290633,21
+177,Morris Inc,Limited Company,Hospitality,East Midlands,2017-12-24,8.5,475391,4
+178,Wilson-Rees,Partnership,Other Services,North East,2020-03-11,6.3,215967,1
+179,"Thomas, Holland and Smith",Limited Company,Transport & Logistics,Scotland,2021-01-14,5.5,216065,3
+180,Johnson and Sons,Sole Trader,Professional Services,East Midlands,2007-04-15,19.2,293738,2
+181,Jones Inc,Limited Company,Other Services,Scotland,2023-01-25,3.4,350603,22
+182,"May, Hall and Smith",Limited Company,Retail,Wales,2012-10-15,13.7,199210,7
+183,Thompson-Jenkins,Limited Company,Technology,North West,2006-07-19,20.0,408860,3
+184,"Edwards, Hobbs and O'Brien",Limited Company,Retail,Yorkshire and the Humber,2024-01-21,2.4,268789,5
+185,Griffiths-Payne,LLP,Hospitality,Wales,2014-09-22,11.8,239883,2
+186,Allen-Walker,Limited Company,Healthcare,South West,2020-11-12,5.6,224596,8
+187,Frost-Edwards,Limited Company,Wholesale & Distribution,East of England,2019-08-04,6.9,811004,12
+188,Wright Ltd,Limited Company,Healthcare,Northern Ireland,2015-06-06,11.1,1525547,2
+189,Warner LLC,Limited Company,Other Services,West Midlands,2011-01-08,15.5,481705,5
+190,"Foster, O'Neill and Robinson",Partnership,Hospitality,West Midlands,2011-04-04,15.2,1576665,2
+191,Ward Group,Sole Trader,Healthcare,North East,2017-10-13,8.7,103182,2
+192,"Middleton, Lowe and Cook",Limited Company,Technology,North West,2005-08-24,20.9,32483,2
+193,Fuller-Webb,Limited Company,Construction,East Midlands,2015-12-09,10.6,110943,5
+194,Woods-Norton,Partnership,Technology,Northern Ireland,2011-04-10,15.2,298815,32
+195,"Gould, Noble and Bishop",Limited Company,Manufacturing,West Midlands,2017-06-20,9.0,516784,2
+196,"Dixon, Mann and Powell",Sole Trader,Hospitality,Yorkshire and the Humber,2010-06-01,16.1,97873,8
+197,Hall-Mason,Limited Company,Wholesale & Distribution,Yorkshire and the Humber,2022-01-02,4.5,66955,30
+198,"Phillips, Barton and Holden",Sole Trader,Healthcare,South East,2015-01-20,11.4,635073,3
+199,White Group,Limited Company,Manufacturing,West Midlands,2009-12-21,16.5,47012,19
+200,Banks PLC,Sole Trader,Manufacturing,Yorkshire and the Humber,2019-11-23,6.6,198176,17
+201,"King, Holt and Hughes",Limited Company,Wholesale & Distribution,Northern Ireland,2016-11-28,9.6,52313,2
+202,Clayton-Kelly,Limited Company,Wholesale & Distribution,Yorkshire and the Humber,2012-06-02,14.1,220735,5
+203,Cook-Shaw,Limited Company,Manufacturing,South East,2011-11-17,14.6,146523,9
+204,"Shaw, Humphreys and Lewis",Limited Company,Professional Services,East of England,2012-01-29,14.4,84047,4
+205,Cunningham Ltd,Limited Company,Construction,Yorkshire and the Humber,2009-04-19,17.2,244816,8
+206,Jones-Reed,Sole Trader,Manufacturing,East of England,2021-04-02,5.2,416838,1
+207,"Jones, Ellis and Parkin",LLP,Other Services,West Midlands,2011-05-08,15.1,55231,17
+208,Green and Sons,Limited Company,Manufacturing,East Midlands,2010-02-07,16.4,296286,2
+209,Marshall-Rogers,Limited Company,Retail,East Midlands,2020-11-18,5.6,887387,5
+210,"Connolly, Fisher and Ward",Sole Trader,Retail,Northern Ireland,2006-03-23,20.3,634991,5
+211,"Walton, Parsons and Price",Partnership,Construction,Yorkshire and the Humber,2019-04-23,7.2,1403771,28
+212,Smith-O'Neill,Limited Company,Hospitality,East Midlands,2024-07-29,1.9,175594,13
+213,Saunders Ltd,Limited Company,Healthcare,South West,2015-09-27,10.8,392714,19
+214,"Watson, Marshall and Bates",LLP,Retail,Yorkshire and the Humber,2010-08-31,15.8,92186,9
+215,"Jones, Wood and Stewart",Limited Company,Hospitality,Yorkshire and the Humber,2023-06-10,3.1,569538,1
+216,"Anderson, Robinson and Lee",Sole Trader,Hospitality,London,2017-12-10,8.6,75740,1
+217,Wilson-Gardner,Partnership,Construction,East Midlands,2008-05-07,18.1,172393,10
+218,Walters and Sons,Limited Company,Hospitality,North East,2010-07-27,15.9,849260,5
+219,Thomas-Holloway,Sole Trader,Other Services,West Midlands,2018-05-16,8.1,951461,1
+220,Harrison-Clarke,Limited Company,Wholesale & Distribution,Yorkshire and the Humber,2013-07-14,13.0,47427,4
+221,Webb-Brown,Sole Trader,Manufacturing,North East,2024-04-17,2.2,310412,4
+222,Jones-Williams,Sole Trader,Manufacturing,Scotland,2017-10-03,8.7,34176,4
+223,Arnold LLC,Limited Company,Hospitality,West Midlands,2022-02-09,4.4,67912,9
+224,Clark-Collins,Limited Company,Manufacturing,West Midlands,2019-10-25,6.7,305571,1
+225,Ford-Johnson,Limited Company,Construction,London,2017-05-19,9.1,138346,1
+226,Hayes PLC,Sole Trader,Transport & Logistics,Yorkshire and the Humber,2015-02-08,11.4,207645,12
+227,Cunningham-Smith,Limited Company,Manufacturing,Northern Ireland,2005-09-25,20.8,90476,8
+228,"Miller, Butler and James",Partnership,Manufacturing,South East,2020-10-07,5.7,136321,2
+229,Russell Group,Sole Trader,Professional Services,Wales,2010-12-08,15.6,199520,1
+230,Walker-Jordan,Partnership,Other Services,West Midlands,2019-10-31,6.7,133481,1
+231,"Scott, Rogers and Houghton",Limited Company,Transport & Logistics,Wales,2007-07-30,18.9,1287551,5
+232,"Hunt, Gibson and Carter",Partnership,Construction,South East,2010-12-17,15.5,117037,6
+233,"Kelly, Benson and Fraser",Sole Trader,Retail,Scotland,2008-09-21,17.8,198571,3
+234,Fisher and Sons,Limited Company,Other Services,Yorkshire and the Humber,2011-06-23,15.0,381837,10
+235,Hanson Ltd,Limited Company,Manufacturing,East Midlands,2020-09-11,5.8,136291,2
+236,"Jones, Higgins and Barber",Limited Company,Wholesale & Distribution,South East,2017-02-10,9.4,171519,1
+237,Campbell-Price,Partnership,Other Services,Northern Ireland,2005-11-23,20.6,56180,19
+238,"Barnes, Pritchard and James",Limited Company,Technology,South East,2018-07-17,8.0,965567,3
+239,"Adams, McDonald and Field",Partnership,Professional Services,Scotland,2020-02-15,6.4,369128,6
+240,"Wilson, Bray and Phillips",LLP,Other Services,Wales,2005-06-19,21.0,3509530,15
+241,Hammond and Sons,Limited Company,Manufacturing,South West,2017-12-04,8.6,195804,1
+242,Wright-West,Sole Trader,Healthcare,East Midlands,2016-08-22,9.9,51750,6
+243,Williams-Jones,Limited Company,Construction,Yorkshire and the Humber,2018-02-17,8.4,111222,1
+244,Harrison-Hewitt,Limited Company,Hospitality,North West,2015-07-18,11.0,122772,1
+245,"Powell, Williams and Anderson",Limited Company,Technology,South West,2020-01-12,6.5,1002921,11
+246,Hunter-Butler,Sole Trader,Technology,East Midlands,2014-03-27,12.3,218125,21
+247,Green Ltd,Sole Trader,Transport & Logistics,London,2023-04-01,3.2,235538,2
+248,"Fox, Brown and Miller",Limited Company,Healthcare,North West,2006-12-23,19.5,865282,8
+249,Allen-Miller,Limited Company,Hospitality,East of England,2022-04-30,4.2,86377,4
+250,Jones Ltd,Partnership,Retail,Yorkshire and the Humber,2019-10-02,6.7,99901,1
+251,Chadwick-Clayton,Limited Company,Transport & Logistics,North West,2006-03-21,20.3,505629,33
+252,"Williams, Bradley and Morgan",Limited Company,Other Services,Yorkshire and the Humber,2021-12-19,4.5,62398,8
+253,Godfrey-Ross,Limited Company,Retail,South West,2009-07-26,16.9,122323,3
+254,"Webb, Walsh and Ali",Partnership,Manufacturing,Yorkshire and the Humber,2014-10-30,11.7,128906,2
+255,Barber-Harding,LLP,Hospitality,Scotland,2005-08-25,20.8,229502,2
+256,"Sims, Nicholson and Smith",Limited Company,Professional Services,East of England,2020-12-02,5.6,280242,4
+257,Morgan Group,Limited Company,Retail,West Midlands,2017-05-22,9.1,177184,1
+258,"Mason, Winter and Taylor",LLP,Hospitality,Wales,2015-05-09,11.1,130732,10
+259,Ali-Kay,LLP,Construction,East Midlands,2016-03-06,10.3,344836,1
+260,Johnson-Morley,Limited Company,Wholesale & Distribution,Yorkshire and the Humber,2020-10-27,5.7,240241,10
+261,Carter-Martin,Limited Company,Healthcare,South West,2010-06-20,16.0,48900,8
+262,"Clarke, Barber and Wallace",LLP,Transport & Logistics,East of England,2009-04-11,17.2,121011,8
+263,O'Neill-Simpson,Limited Company,Construction,North East,2024-05-19,2.1,110532,1
+264,"Roberts, Ellis and Kemp",Limited Company,Technology,London,2022-09-01,3.8,50777,5
+265,Fisher Inc,Limited Company,Manufacturing,Scotland,2021-04-14,5.2,277548,2
+266,Chambers Inc,Limited Company,Other Services,South West,2019-10-21,6.7,390324,1
+267,May-Miah,Limited Company,Healthcare,North West,2017-01-30,9.4,207011,1
+268,Morley Ltd,Limited Company,Wholesale & Distribution,Yorkshire and the Humber,2022-02-10,4.4,122191,5
+269,Bond-Robertson,Limited Company,Technology,Northern Ireland,2024-07-03,2.0,101278,3
+270,Robinson-Smith,Limited Company,Professional Services,North East,2017-10-29,8.7,543433,2
+271,"Daly, Bates and Foster",Sole Trader,Retail,Northern Ireland,2012-02-20,14.4,466084,1
+272,"Shaw, Taylor and White",LLP,Transport & Logistics,Wales,2013-08-29,12.8,353919,20
+273,Cook-Greenwood,LLP,Construction,South West,2016-02-10,10.4,30000,2
+274,Perry-Bird,Limited Company,Wholesale & Distribution,South East,2018-03-28,8.3,369300,4
+275,Smart-Jackson,Limited Company,Healthcare,Yorkshire and the Humber,2007-03-28,19.3,306824,2
+276,"Jones, Bray and Powell",Limited Company,Retail,Wales,2021-03-16,5.3,237501,4
+277,Ross-Miller,Limited Company,Construction,East Midlands,2006-09-05,19.8,628445,6
+278,Murphy-Storey,Sole Trader,Technology,Wales,2018-12-24,7.5,297700,3
+279,Robinson and Sons,Limited Company,Hospitality,Wales,2024-02-08,2.4,141655,3
+280,"Cooper, Davis and Craig",LLP,Wholesale & Distribution,Wales,2013-07-11,13.0,313328,3
+281,Morris-Cole,Limited Company,Healthcare,Scotland,2024-07-26,1.9,285157,39
+282,Cooper-Adams,Sole Trader,Hospitality,East Midlands,2010-04-08,16.2,481187,3
+283,"Robinson, Hughes and Sims",Limited Company,Professional Services,South East,2021-10-01,4.7,647641,3
+284,"Arnold, Ross and Spencer",Limited Company,Hospitality,East Midlands,2014-12-14,11.5,35090,1
+285,Spencer-Walker,Limited Company,Retail,London,2006-01-12,20.5,40793,3
+286,Wood Group,Limited Company,Manufacturing,South West,2013-01-15,13.5,223368,26
+287,"Morgan, Tucker and Porter",Limited Company,Professional Services,Wales,2016-11-30,9.6,294853,3
+288,Cook-Marshall,Limited Company,Construction,Scotland,2008-10-24,17.7,463455,1
+289,"Francis, Mills and Davies",Sole Trader,Transport & Logistics,Yorkshire and the Humber,2018-11-25,7.6,271591,10
+290,"Palmer, Saunders and Edwards",Limited Company,Other Services,Wales,2008-03-18,18.3,58062,15
+291,Carr-Fowler,Limited Company,Manufacturing,London,2015-04-23,11.2,297939,3
+292,Henry Ltd,Sole Trader,Healthcare,South West,2011-06-15,15.0,388288,47
+293,Turner-Morris,LLP,Hospitality,Scotland,2014-11-28,11.6,258766,6
+294,Stewart-Carter,LLP,Manufacturing,Northern Ireland,2019-05-02,7.2,145302,2
+295,"Carr, Williams and Faulkner",Partnership,Manufacturing,West Midlands,2015-04-01,11.2,463843,2
+296,Thomas Inc,Limited Company,Transport & Logistics,West Midlands,2024-02-21,2.4,234312,3
+297,Evans-Crawford,Limited Company,Transport & Logistics,East Midlands,2017-10-30,8.7,338094,6
+298,Hill PLC,LLP,Manufacturing,Wales,2005-06-29,21.0,558933,2
+299,"James, Thompson and Hooper",Limited Company,Transport & Logistics,Wales,2011-02-27,15.3,172320,1
+300,Bibi-Smith,Sole Trader,Retail,East Midlands,2018-08-08,7.9,147286,7
+301,"Wilkins, Hall and Smith",Partnership,Professional Services,West Midlands,2018-08-14,7.9,434212,1
+302,King-Sutton,Limited Company,Professional Services,Northern Ireland,2018-12-05,7.6,480530,19
+303,Hutchinson-Davies,Limited Company,Construction,Wales,2019-02-03,7.4,318727,32
+304,Ford LLC,Sole Trader,Retail,London,2011-12-06,14.6,109490,1
+305,"Burns, Hunt and Marshall",Sole Trader,Other Services,South East,2013-03-08,13.3,44318,22
+306,Brady-Ryan,Sole Trader,Manufacturing,South West,2012-04-30,14.2,395904,4
+307,Davis-Dean,Sole Trader,Professional Services,North West,2007-12-19,18.5,282652,1
+308,Bradshaw-Allen,Partnership,Wholesale & Distribution,South West,2016-04-03,10.2,1985093,5
+309,"Harris, Stewart and Slater",LLP,Manufacturing,East Midlands,2023-07-01,3.0,242426,10
+310,Bailey-Taylor,Limited Company,Technology,South East,2023-01-15,3.5,338712,6
+311,"Simpson, Walker and Morris",LLP,Construction,Wales,2021-12-01,4.6,107858,7
+312,Russell-Wilson,Partnership,Transport & Logistics,North West,2023-12-21,2.5,1195197,19
+313,Lloyd-Bates,Limited Company,Hospitality,East Midlands,2022-09-26,3.8,921601,2
+314,Davies-Atkinson,Limited Company,Wholesale & Distribution,Wales,2007-10-10,18.7,90161,4
+315,"Davies, Khan and Glover",Limited Company,Manufacturing,Wales,2018-02-10,8.4,230995,14
+316,"Willis, Herbert and Williams",Sole Trader,Technology,Yorkshire and the Humber,2007-06-07,19.1,47895,22
+317,"Hargreaves, Clarke and Walker",Partnership,Retail,East of England,2018-11-24,7.6,190573,3
+318,Morris-Jarvis,Limited Company,Technology,South East,2018-09-07,7.8,88353,1
+319,Fitzgerald LLC,Limited Company,Healthcare,North East,2020-09-22,5.8,460861,5
+320,"Knight, Sharpe and O'Brien",Limited Company,Hospitality,London,2008-02-20,18.4,68805,1
+321,Morgan-Harris,Limited Company,Manufacturing,West Midlands,2016-01-19,10.4,162396,26
+322,Roberts-Jones,Limited Company,Wholesale & Distribution,North West,2008-01-17,18.5,173922,1
+323,Dale and Sons,Sole Trader,Wholesale & Distribution,Northern Ireland,2014-05-27,12.1,176104,3
+324,"Wood, Robinson and Morgan",Limited Company,Construction,South East,2024-11-10,1.6,30000,4
+325,"Owen, Pearson and Brown",Limited Company,Healthcare,East Midlands,2018-10-23,7.7,178466,9
+326,"Harvey, Connolly and Morris",Limited Company,Retail,Yorkshire and the Humber,2020-06-25,6.0,1160150,15
+327,Jackson-Fuller,Partnership,Healthcare,South East,2010-04-19,16.2,172473,1
+328,Griffiths-Barnes,Partnership,Technology,Wales,2017-03-19,9.3,2226683,5
+329,Bibi PLC,Limited Company,Technology,West Midlands,2006-05-12,20.1,222467,4
+330,Austin-Quinn,Partnership,Hospitality,South East,2024-01-09,2.5,262570,4
+331,Woods Group,Sole Trader,Professional Services,London,2019-05-24,7.1,131098,2
+332,"Atkins, Miles and Davidson",Limited Company,Retail,South West,2022-08-25,3.8,213314,2
+333,Rogers Group,Limited Company,Other Services,East of England,2009-08-09,16.9,115663,5
+334,Gibson PLC,Limited Company,Professional Services,West Midlands,2018-02-25,8.3,174646,22
+335,McCarthy LLC,Limited Company,Technology,Scotland,2022-05-15,4.1,30000,14
+336,"Wells, Booth and Henderson",Partnership,Retail,South West,2011-03-22,15.3,674331,1
+337,"Cox, Nash and Allan",Limited Company,Construction,South West,2017-02-12,9.4,161390,3
+338,Lee PLC,Partnership,Hospitality,South West,2019-10-30,6.7,61897,2
+339,Singh-White,Sole Trader,Retail,West Midlands,2013-01-13,13.5,80860,28
+340,"Middleton, Williams and Watson",Limited Company,Other Services,East Midlands,2012-04-06,14.2,509971,17
+341,Gibson-Vincent,Sole Trader,Retail,East of England,2007-11-05,18.7,420628,1
+342,"Poole, Berry and Long",Limited Company,Hospitality,Yorkshire and the Humber,2021-09-22,4.8,137026,8
+343,Barrett-Blake,Sole Trader,Technology,Yorkshire and the Humber,2016-07-06,10.0,73136,10
+344,Green-Kelly,LLP,Wholesale & Distribution,London,2009-12-20,16.5,176964,3
+345,"Anderson, Brown and Fitzgerald",Limited Company,Wholesale & Distribution,London,2011-10-07,14.7,416592,7
+346,Scott PLC,Partnership,Retail,North East,2015-09-29,10.8,158757,15
+347,Rees PLC,Sole Trader,Hospitality,Yorkshire and the Humber,2015-12-31,10.5,83037,9
+348,Grant and Sons,Limited Company,Hospitality,South West,2006-10-24,19.7,374666,3
+349,Russell-Pearson,Limited Company,Hospitality,Wales,2007-10-31,18.7,294642,1
+350,"Harper, Taylor and Daly",Sole Trader,Other Services,North East,2017-04-20,9.2,504651,4
+351,Henderson and Sons,Limited Company,Other Services,East of England,2016-11-25,9.6,137248,14
+352,Benson Inc,Limited Company,Other Services,Northern Ireland,2014-08-26,11.8,116551,1
+353,Brown and Sons,Sole Trader,Hospitality,East of England,2024-02-17,2.4,54124,9
+354,"Turnbull, Coleman and Barnett",Limited Company,Professional Services,West Midlands,2014-08-25,11.8,69398,28
+355,"Oliver, Clark and Collins",Partnership,Transport & Logistics,North East,2012-08-08,13.9,33734,27
+356,Hobbs-Lewis,Limited Company,Transport & Logistics,North East,2021-05-13,5.1,265644,4
+357,Price and Sons,Limited Company,Technology,South West,2019-12-02,6.6,134534,7
+358,"Thomas, Gill and Taylor",Limited Company,Healthcare,South East,2006-07-04,20.0,212379,14
+359,"Atkins, Graham and Holland",Limited Company,Hospitality,Northern Ireland,2014-09-08,11.8,243483,5
+360,Baker-Pickering,Limited Company,Technology,London,2023-03-18,3.3,158379,4
+361,Jones Group,Sole Trader,Other Services,Wales,2017-08-06,8.9,289821,1
+362,Sutton LLC,Limited Company,Hospitality,Wales,2014-03-20,12.3,65292,10
+363,"Bray, Clarke and Johnson",Partnership,Transport & Logistics,London,2024-06-21,2.0,256216,4
+364,"Parry, Rose and Turner",Limited Company,Manufacturing,South East,2018-06-20,8.0,223371,7
+365,"Harris, Lowe and Sykes",Limited Company,Other Services,Wales,2016-05-19,10.1,135160,2
+366,"Clark, Waters and Shaw",Partnership,Healthcare,North West,2010-01-12,16.5,262042,1
+367,"Atkinson, Stevens and Price",Limited Company,Wholesale & Distribution,East Midlands,2013-03-31,13.3,317244,1
+368,Ali Group,Partnership,Other Services,East of England,2010-01-27,16.4,554731,7
+369,Sanderson-Green,Sole Trader,Other Services,East of England,2018-10-06,7.7,276627,13
+370,Webster-Smith,LLP,Retail,Northern Ireland,2018-08-29,7.8,983553,13
+371,Holmes Group,Limited Company,Manufacturing,Northern Ireland,2005-08-26,20.8,41907,1
+372,Green Inc,Limited Company,Manufacturing,South West,2012-08-15,13.9,125199,5
+373,Williams Ltd,Sole Trader,Construction,South East,2017-09-14,8.8,350071,2
+374,"Patel, Clarke and Howard",Sole Trader,Construction,London,2021-08-15,4.9,259909,2
+375,"Moore, Davies and Ali",Limited Company,Hospitality,North East,2021-09-26,4.8,126707,1
+376,"Singh, Davison and Chadwick",Limited Company,Transport & Logistics,North West,2015-03-06,11.3,95711,1
+377,Morgan PLC,Limited Company,Manufacturing,Scotland,2021-03-09,5.3,91282,14
+378,Parsons-Whitehead,Partnership,Other Services,South West,2006-11-27,19.6,93483,68
+379,Nash Group,Sole Trader,Construction,Wales,2021-12-03,4.6,342486,5
+380,Baker LLC,Limited Company,Hospitality,North East,2011-02-08,15.4,101465,9
+381,"Owen, Carter and Allen",Limited Company,Healthcare,East Midlands,2018-08-14,7.9,130865,5
+382,Brady-Simpson,Limited Company,Professional Services,North West,2021-12-07,4.6,2200237,4
+383,"Osborne, Graham and Payne",Limited Company,Transport & Logistics,Wales,2007-06-28,19.0,618063,2
+384,"Burke, Phillips and Gardner",Limited Company,Other Services,East Midlands,2015-12-01,10.6,212885,29
+385,"Carter, Woodward and Dodd",Limited Company,Retail,Scotland,2009-12-12,16.6,124957,30
+386,Taylor PLC,Limited Company,Retail,West Midlands,2005-03-04,21.3,415391,2
+387,"Matthews, Sanders and Parkinson",Limited Company,Construction,North West,2022-02-21,4.4,388157,13
+388,Green PLC,Limited Company,Hospitality,North East,2005-03-05,21.3,384473,1
+389,Patel Group,Limited Company,Construction,Northern Ireland,2007-11-25,18.6,114185,3
+390,Fraser-Webster,Sole Trader,Professional Services,Wales,2016-03-22,10.3,205460,9
+391,O'Donnell-Swift,Limited Company,Technology,Northern Ireland,2006-08-14,19.9,257797,1
+392,Young and Sons,Limited Company,Retail,South East,2014-10-14,11.7,309334,9
+393,Mitchell Inc,Limited Company,Technology,North East,2017-11-30,8.6,363600,14
+394,"Reeves, Williams and Douglas",Limited Company,Transport & Logistics,London,2011-06-30,15.0,465342,7
+395,"Williams, Robertson and Mitchell",Partnership,Technology,Scotland,2008-11-08,17.6,206251,1
+396,Ward Inc,Sole Trader,Healthcare,North West,2023-08-30,2.8,323403,6
+397,Davies-Wright,Partnership,Hospitality,West Midlands,2014-10-18,11.7,280525,1
+398,"King, Thomas and Byrne",Limited Company,Transport & Logistics,South East,2018-03-18,8.3,83037,14
+399,"Holloway, Martin and Harding",Limited Company,Transport & Logistics,North West,2024-07-11,2.0,212012,9
+400,Miller LLC,Sole Trader,Professional Services,South East,2012-06-21,14.0,225367,5
+401,O'Neill-Stephenson,Limited Company,Wholesale & Distribution,East of England,2019-03-16,7.3,511168,2
+402,Jarvis-Palmer,Limited Company,Professional Services,Northern Ireland,2022-05-30,4.1,239547,3
+403,"Wilson, Doherty and King",Limited Company,Construction,East Midlands,2010-04-20,16.2,148591,3
+404,Hammond-Taylor,Sole Trader,Professional Services,Wales,2008-11-22,17.6,268315,3
+405,Williams Group,LLP,Hospitality,Wales,2008-12-22,17.5,680226,2
+406,Taylor PLC,Sole Trader,Healthcare,Scotland,2015-05-29,11.1,185686,3
+407,Allen-Ellis,LLP,Healthcare,Scotland,2020-04-11,6.2,807969,6
+408,Harris-Gibbons,Partnership,Other Services,Wales,2012-04-01,14.2,556075,1
+409,Thompson-May,Limited Company,Technology,Yorkshire and the Humber,2008-05-21,18.1,279384,12
+410,Lee-Bell,Limited Company,Healthcare,East Midlands,2019-03-01,7.3,236583,14
+411,Williams Inc,Limited Company,Other Services,South East,2006-04-06,20.2,137921,20
+412,Williams Group,Limited Company,Manufacturing,London,2015-05-11,11.1,1739326,3
+413,"Ferguson, Taylor and Morris",Limited Company,Technology,Wales,2023-08-28,2.8,147126,21
+414,Ross and Sons,Sole Trader,Hospitality,North East,2018-10-18,7.7,910377,2
+415,Dennis Inc,Sole Trader,Healthcare,Northern Ireland,2018-01-07,8.5,150517,3
+416,"Bond, Howe and Stone",Partnership,Retail,Scotland,2015-02-02,11.4,65512,1
+417,"Hayward, Berry and Kennedy",Sole Trader,Professional Services,East of England,2012-03-18,14.3,88989,2
+418,Lane and Sons,Limited Company,Construction,North West,2006-05-22,20.1,212943,6
+419,Foster Ltd,Sole Trader,Hospitality,London,2016-04-26,10.2,886867,1
+420,Williamson Ltd,Limited Company,Professional Services,Yorkshire and the Humber,2020-11-14,5.6,532794,3
+421,Hall-Moore,Sole Trader,Wholesale & Distribution,North West,2016-09-22,9.8,210130,9
+422,"Patterson, Bennett and Armstrong",Limited Company,Technology,North West,2011-05-07,15.2,79981,7
+423,"Fleming, Stanley and Coates",Sole Trader,Other Services,Wales,2006-03-05,20.3,255201,8
+424,Hayes-Townsend,Limited Company,Technology,East of England,2006-06-24,20.0,285002,57
+425,Mistry-Roberts,Limited Company,Transport & Logistics,Wales,2011-05-17,15.1,123751,2
+426,"George, O'Sullivan and Kemp",Limited Company,Other Services,South East,2024-08-02,1.9,125388,2
+427,Thomas-Connolly,Limited Company,Other Services,North West,2019-11-20,6.6,123791,16
+428,Hamilton-Taylor,Sole Trader,Manufacturing,North East,2019-09-19,6.8,788946,2
+429,Richards PLC,Sole Trader,Construction,South East,2018-05-07,8.2,103868,7
+430,Hall-Naylor,Limited Company,Manufacturing,North West,2017-07-15,9.0,133652,9
+431,"Wheeler, Power and Barker",Sole Trader,Construction,Northern Ireland,2020-01-12,6.5,263716,1
+432,"Kay, Butler and Knight",Sole Trader,Wholesale & Distribution,North East,2007-02-05,19.4,884479,29
+433,Price LLC,Limited Company,Wholesale & Distribution,East Midlands,2013-02-12,13.4,126562,3
+434,"Short, Willis and Thomas",Limited Company,Construction,Yorkshire and the Humber,2009-10-21,16.7,284156,6
+435,"Williams, Williams and Norris",LLP,Professional Services,South West,2010-01-30,16.4,397396,36
+436,Evans LLC,Partnership,Hospitality,South East,2011-08-21,14.9,187352,2
+437,Hanson-Haynes,Limited Company,Wholesale & Distribution,Northern Ireland,2022-04-17,4.2,63488,2
+438,"Barnett, Yates and Shepherd",Sole Trader,Wholesale & Distribution,Scotland,2005-11-06,20.6,213242,29
+439,Green-Davies,Limited Company,Construction,South West,2018-05-25,8.1,137881,6
+440,Smith-Barton,Sole Trader,Construction,Scotland,2023-08-25,2.9,216472,16
+441,"Wong, Shepherd and Jackson",Limited Company,Construction,North East,2021-03-05,5.3,2135559,2
+442,Bell LLC,Sole Trader,Technology,Yorkshire and the Humber,2020-03-03,6.3,141422,14
+443,"Harrison, Gilbert and Wright",Sole Trader,Other Services,Yorkshire and the Humber,2011-05-24,15.1,405835,31
+444,Gordon Group,Limited Company,Professional Services,Yorkshire and the Humber,2016-12-23,9.5,371585,3
+445,"James, Bradley and Davies",Sole Trader,Professional Services,Scotland,2013-04-02,13.2,373842,15
+446,"Turner, Walker and Green",Sole Trader,Healthcare,North East,2015-05-11,11.1,459748,8
+447,"Davison, Evans and Evans",Limited Company,Wholesale & Distribution,South West,2016-10-30,9.7,573783,15
+448,Watson LLC,Sole Trader,Professional Services,East Midlands,2022-12-21,3.5,762183,9
+449,Lucas-Watkins,Limited Company,Retail,North West,2019-05-20,7.1,189017,5
+450,Hamilton Inc,Sole Trader,Wholesale & Distribution,East of England,2007-04-21,19.2,650735,2
+451,"Welch, Lee and Young",Limited Company,Hospitality,South West,2011-05-25,15.1,306142,3
+452,Adams PLC,Partnership,Manufacturing,South West,2015-01-29,11.4,225453,17
+453,Anderson and Sons,LLP,Transport & Logistics,West Midlands,2007-01-22,19.4,260925,5
+454,Farrell Ltd,Limited Company,Healthcare,London,2024-11-03,1.7,64610,10
+455,"Law, Thompson and Williams",Limited Company,Transport & Logistics,North West,2006-03-13,20.3,392752,43
+456,Hargreaves-Peters,LLP,Professional Services,North West,2013-08-30,12.8,166541,6
+457,Morrison-Mitchell,Limited Company,Professional Services,South East,2005-08-19,20.9,274977,23
+458,Barnes-Smith,Limited Company,Technology,London,2022-10-01,3.7,201638,6
+459,Cooke-O'Connor,Limited Company,Manufacturing,South West,2023-08-12,2.9,379688,5
+460,"May, Robinson and Hall",Sole Trader,Healthcare,South East,2015-01-23,11.4,147003,6
+461,Marsh-Kerr,Limited Company,Retail,South West,2010-09-28,15.8,577387,1
+462,Morgan-Warren,Sole Trader,Wholesale & Distribution,North East,2021-04-24,5.2,247625,2
+463,"Khan, Smith and Hart",Limited Company,Hospitality,East Midlands,2022-05-30,4.1,644056,1
+464,Naylor-Webb,Limited Company,Hospitality,Wales,2006-01-27,20.4,132849,7
+465,"Barton, Kirby and Miller",Limited Company,Other Services,Yorkshire and the Humber,2015-04-03,11.2,898940,4
+466,Patterson-Lewis,Limited Company,Other Services,East of England,2017-01-09,9.5,133295,32
+467,Green-Walker,Sole Trader,Other Services,East Midlands,2010-06-05,16.1,59682,1
+468,Young-Begum,Sole Trader,Transport & Logistics,West Midlands,2005-01-13,21.5,326443,2
+469,Manning-Knight,Limited Company,Other Services,Wales,2014-05-06,12.2,87631,10
+470,Cooper Inc,LLP,Hospitality,South East,2016-09-28,9.8,273599,2
+471,Wilson-Newton,Limited Company,Wholesale & Distribution,East of England,2017-03-16,9.3,69405,11
+472,Bryant Ltd,Limited Company,Wholesale & Distribution,Yorkshire and the Humber,2005-06-16,21.0,394423,4
+473,James-Khan,Limited Company,Retail,North West,2019-04-05,7.2,1157731,1
+474,Bell-Jones,Limited Company,Manufacturing,South East,2021-10-06,4.7,55660,2
+475,Reed Group,Sole Trader,Technology,Wales,2010-05-30,16.1,210864,6
+476,Richards-Howe,Sole Trader,Hospitality,North West,2022-04-22,4.2,176820,7
+477,Smith and Sons,Limited Company,Construction,North West,2005-12-30,20.5,71226,20
+478,"Singh, Jenkins and Davison",Sole Trader,Construction,Yorkshire and the Humber,2023-08-17,2.9,204038,15
+479,Smith-Blake,Limited Company,Healthcare,South West,2019-03-04,7.3,299075,7
+480,Burton PLC,Sole Trader,Hospitality,Yorkshire and the Humber,2021-01-22,5.4,366880,7
+481,Collins-Lee,Limited Company,Retail,West Midlands,2011-08-01,14.9,391777,18
+482,Anderson-Brown,LLP,Retail,East of England,2012-01-30,14.4,262201,10
+483,"Allen, Edwards and Harris",Limited Company,Transport & Logistics,East Midlands,2023-04-16,3.2,202650,20
+484,Richards and Sons,Sole Trader,Retail,East Midlands,2021-11-23,4.6,119520,29
+485,"Fletcher, Adams and Cunningham",Sole Trader,Technology,Wales,2024-05-03,2.2,211897,1
+486,Townsend-Carey,Limited Company,Technology,North West,2011-02-17,15.4,246543,2
+487,"Fitzgerald, Buckley and Brown",Limited Company,Transport & Logistics,Yorkshire and the Humber,2024-12-13,1.5,468166,2
+488,Thomas-Cooper,LLP,Transport & Logistics,Yorkshire and the Humber,2012-08-09,13.9,147036,1
+489,Smith-Brown,LLP,Healthcare,East of England,2013-03-29,13.3,146228,1
+490,Ward Ltd,Limited Company,Manufacturing,North East,2022-12-21,3.5,52811,10
+491,"Johnson, Vaughan and Newman",Sole Trader,Hospitality,South West,2014-08-29,11.8,445619,7
+492,Browne-Parsons,Limited Company,Wholesale & Distribution,South East,2011-08-04,14.9,92016,4
+493,Bradley-Jarvis,Limited Company,Technology,Yorkshire and the Humber,2019-10-29,6.7,218984,1
+494,"Hall, Booth and Mistry",Limited Company,Other Services,Northern Ireland,2021-02-05,5.4,850056,11
+495,Collins Group,Limited Company,Healthcare,Northern Ireland,2012-11-19,13.6,180075,5
+496,Harris Inc,LLP,Technology,East Midlands,2018-10-16,7.7,265015,1
+497,Young LLC,Sole Trader,Retail,North East,2006-09-07,19.8,175877,2
+498,Lewis-Scott,Partnership,Technology,Wales,2016-07-05,10.0,89191,3
+499,"Jones, Sims and Willis",Limited Company,Construction,Scotland,2005-09-13,20.8,1107834,9
+500,Evans-Porter,Limited Company,Healthcare,West Midlands,2005-10-13,20.7,131391,8
+501,"Ross, Harvey and Chan",Limited Company,Technology,Scotland,2013-02-14,13.4,774071,12
+502,Reid-Lawrence,Limited Company,Retail,Yorkshire and the Humber,2018-07-28,7.9,231808,2
+503,Cook-Birch,Limited Company,Technology,South East,2013-05-06,13.2,411844,7
+504,"Stephenson, Bennett and Reynolds",Limited Company,Other Services,North East,2008-02-02,18.4,491724,9
+505,Wood Inc,Limited Company,Technology,South East,2019-07-28,6.9,565009,2
+506,Foster-Fuller,Limited Company,Retail,East of England,2021-07-02,5.0,719027,6
+507,"Harris, Webb and Mills",Limited Company,Transport & Logistics,East Midlands,2017-08-07,8.9,1422227,2
+508,Rogers-Foster,LLP,Healthcare,East Midlands,2009-10-24,16.7,1047971,6
+509,Thompson-Williams,Limited Company,Healthcare,South East,2009-06-28,17.0,122237,3
+510,Thomas-Taylor,Partnership,Healthcare,Yorkshire and the Humber,2008-11-15,17.6,164668,7
+511,Richards-Williams,Sole Trader,Hospitality,North West,2023-03-07,3.3,351706,2
+512,"Robinson, Wells and Tucker",Limited Company,Technology,East of England,2020-11-30,5.6,214932,42
+513,"Stevenson, Lewis and Banks",Limited Company,Manufacturing,South West,2024-12-28,1.5,1040059,7
+514,Watson and Sons,Limited Company,Construction,West Midlands,2022-10-20,3.7,227340,5
+515,"Davies, Williams and Clarke",Sole Trader,Hospitality,West Midlands,2009-07-05,17.0,381614,1
+516,Marsh LLC,Limited Company,Healthcare,Scotland,2005-08-04,20.9,174270,1
+517,Cooper-Swift,Partnership,Technology,East of England,2015-06-26,11.0,314676,9
+518,"Dyer, Power and Middleton",Partnership,Construction,South East,2018-09-23,7.8,142220,23
+519,Miller-Allen,LLP,Manufacturing,Northern Ireland,2013-12-06,12.6,72897,1
+520,"Owen, McLean and White",Limited Company,Healthcare,North East,2016-10-16,9.7,268876,14
+521,Payne and Sons,Limited Company,Other Services,North West,2006-08-28,19.8,1000024,3
+522,Weston-Johnston,Limited Company,Hospitality,East of England,2015-02-04,11.4,580017,4
+523,Smith LLC,Partnership,Technology,East of England,2007-11-18,18.6,188082,11
+524,"Williams, Turner and Hussain",Sole Trader,Other Services,South West,2009-01-30,17.4,395177,1
+525,Thorpe-Kirk,Partnership,Transport & Logistics,London,2016-04-12,10.2,829755,19
+526,Price Ltd,Limited Company,Hospitality,South West,2016-08-15,9.9,125115,7
+527,Turner-Barker,LLP,Construction,West Midlands,2012-03-28,14.3,342705,6
+528,King-Ellis,Partnership,Technology,South East,2016-08-21,9.9,133883,2
+529,"Freeman, Ball and Barton",Sole Trader,Manufacturing,East of England,2009-05-28,17.1,214700,16
+530,"Ellis, Harrison and Coleman",Sole Trader,Manufacturing,Scotland,2007-10-23,18.7,358340,3
+531,Bond-O'Neill,Limited Company,Wholesale & Distribution,South West,2007-02-05,19.4,439999,1
+532,James and Sons,Limited Company,Other Services,Wales,2018-01-09,8.5,617780,1
+533,Payne-Naylor,Partnership,Other Services,North West,2021-03-01,5.3,158546,1
+534,Jones-Robinson,Partnership,Other Services,London,2005-12-04,20.6,68513,15
+535,Blackburn Inc,LLP,Hospitality,Scotland,2006-01-08,20.5,144216,7
+536,Gordon Ltd,Limited Company,Manufacturing,Scotland,2019-08-10,6.9,210611,7
+537,"Jones, Ali and Bolton",Sole Trader,Transport & Logistics,Yorkshire and the Humber,2018-11-12,7.6,235423,1
+538,"Ford, Page and Graham",Sole Trader,Wholesale & Distribution,East Midlands,2011-07-01,15.0,538552,3
+539,Hall-Weston,Partnership,Healthcare,Wales,2010-06-30,16.0,54126,3
+540,Shaw PLC,Limited Company,Transport & Logistics,Northern Ireland,2011-09-03,14.8,848040,11
+541,"Fox, Read and Clarke",Limited Company,Retail,Yorkshire and the Humber,2008-07-18,18.0,160526,3
+542,"Walker, Hartley and Harvey",Limited Company,Healthcare,South West,2009-07-30,16.9,164477,39
+543,Rogers and Sons,Sole Trader,Technology,Northern Ireland,2024-04-28,2.2,309818,7
+544,Hudson-Wilson,Limited Company,Technology,North West,2013-12-11,12.6,555295,6
+545,"Bowen, Baker and Smith",Limited Company,Wholesale & Distribution,West Midlands,2017-08-07,8.9,174008,4
+546,"Andrews, Robertson and Johnson",Limited Company,Healthcare,West Midlands,2007-10-01,18.7,205985,4
+547,"Ashton, Kerr and Thompson",Limited Company,Construction,North East,2007-03-05,19.3,422889,5
+548,"Nash, Slater and Atkinson",Limited Company,Other Services,South West,2014-05-19,12.1,424800,4
+549,"Haynes, Bennett and Thomas",Sole Trader,Technology,West Midlands,2017-12-16,8.5,235807,1
+550,Francis Ltd,LLP,Construction,Yorkshire and the Humber,2016-03-05,10.3,501167,7
+551,"Pritchard, Kelly and Allen",Limited Company,Healthcare,London,2024-09-19,1.8,539398,1
+552,"Dawson, Stephenson and Johnson",Limited Company,Hospitality,West Midlands,2013-10-27,12.7,1439112,4
+553,Graham-Atkins,Limited Company,Professional Services,London,2018-01-31,8.4,595623,1
+554,Nelson Ltd,Sole Trader,Manufacturing,Wales,2016-02-07,10.4,381359,1
+555,Jordan-Ford,Limited Company,Healthcare,South East,2011-05-30,15.1,125317,33
+556,Steele Group,Partnership,Transport & Logistics,Northern Ireland,2008-01-03,18.5,185050,6
+557,Hall-Cook,Limited Company,Technology,London,2022-02-18,4.4,480729,8
+558,Webster Ltd,Sole Trader,Transport & Logistics,West Midlands,2006-02-24,20.3,251544,7
+559,Hunter-Taylor,Limited Company,Technology,North East,2017-05-30,9.1,1910879,4
+560,Clarke-Middleton,Sole Trader,Wholesale & Distribution,East Midlands,2015-02-07,11.4,263284,14
+561,"Whitehouse, Smith and Blake",Sole Trader,Other Services,South West,2020-04-05,6.2,594201,16
+562,Smith-Glover,Limited Company,Hospitality,North West,2013-11-01,12.7,390372,1
+563,Harding-Taylor,Sole Trader,Wholesale & Distribution,West Midlands,2013-03-15,13.3,955593,1
+564,Smith-Taylor,Limited Company,Other Services,London,2016-06-02,10.1,288477,2
+565,Bradley PLC,Limited Company,Retail,North West,2005-11-15,20.6,207373,6
+566,"Webster, Miller and Stephenson",Limited Company,Healthcare,Scotland,2016-08-25,9.8,293379,7
+567,"Jones, Shaw and Stephenson",Limited Company,Wholesale & Distribution,Scotland,2008-02-20,18.4,938783,7
+568,Harding PLC,Limited Company,Technology,Scotland,2008-08-24,17.9,176355,12
+569,Morgan-Stevens,Limited Company,Manufacturing,East of England,2018-04-26,8.2,640832,1
+570,Parker-White,Sole Trader,Wholesale & Distribution,East Midlands,2015-12-27,10.5,376118,9
+571,"Young, Lambert and Jones",Limited Company,Healthcare,North West,2023-04-19,3.2,168079,19
+572,"Bailey, Dean and Macdonald",Sole Trader,Hospitality,Northern Ireland,2014-05-06,12.2,191942,5
+573,Wood-Miller,Limited Company,Retail,Wales,2018-05-22,8.1,188007,5
+574,Thomas-Bentley,Limited Company,Other Services,London,2017-12-15,8.5,81908,1
+575,"Chamberlain, Fisher and Ford",Limited Company,Other Services,Wales,2015-10-11,10.7,922695,2
+576,"Price, Walton and Mason",Partnership,Other Services,South West,2022-05-17,4.1,90016,1
+577,"Davies, Iqbal and Simpson",Sole Trader,Professional Services,Northern Ireland,2005-09-16,20.8,123615,1
+578,Patel-Scott,Limited Company,Hospitality,North West,2009-04-12,17.2,963004,13
+579,"Singh, Mitchell and Ryan",Limited Company,Transport & Logistics,West Midlands,2008-05-25,18.1,118262,47
+580,"Alexander, Thomas and Thomas",Sole Trader,Transport & Logistics,Yorkshire and the Humber,2016-04-03,10.2,531569,3
+581,"Ross, Jones and Murphy",Limited Company,Retail,West Midlands,2020-10-30,5.7,30000,48
+582,"Lawrence, Davidson and Begum",LLP,Wholesale & Distribution,Yorkshire and the Humber,2012-04-16,14.2,62905,1
+583,Marsden-Scott,Limited Company,Wholesale & Distribution,South West,2013-06-14,13.0,551453,56
+584,"Gray, Wright and O'Sullivan",Limited Company,Healthcare,North West,2016-12-16,9.5,763635,8
+585,"Kent, Walters and Hodgson",Limited Company,Manufacturing,West Midlands,2018-09-07,7.8,375224,11
+586,Chan Ltd,Limited Company,Manufacturing,East Midlands,2017-07-08,9.0,434971,6
+587,Robinson PLC,Limited Company,Manufacturing,Northern Ireland,2020-10-23,5.7,241296,4
+588,Roberts-Wood,Limited Company,Healthcare,East of England,2012-02-11,14.4,111461,3
+589,"Johnson, Anderson and Phillips",Limited Company,Manufacturing,Wales,2011-06-16,15.0,47874,4
+590,"Gill, Russell and Whitehead",Partnership,Wholesale & Distribution,North East,2013-07-08,13.0,90243,1
+591,"Bentley, Jones and Barry",Partnership,Technology,East Midlands,2022-05-04,4.2,258307,19
+592,"Bibi, Gray and Kennedy",LLP,Retail,South East,2011-06-15,15.0,502065,1
+593,"Smith, Allen and Harrison",Sole Trader,Technology,Northern Ireland,2014-12-03,11.6,90159,12
+594,Brown LLC,Limited Company,Healthcare,East of England,2009-10-19,16.7,90740,3
+595,Hayes-Marshall,Sole Trader,Manufacturing,South West,2017-08-10,8.9,360427,1
+596,Knight-Talbot,Sole Trader,Hospitality,West Midlands,2018-10-23,7.7,241551,1
+597,Wong-Newman,Sole Trader,Professional Services,East of England,2006-02-20,20.4,127869,6
+598,Cole PLC,Limited Company,Professional Services,South East,2019-04-24,7.2,52381,7
+599,Moore Ltd,Sole Trader,Transport & Logistics,South East,2012-05-29,14.1,215847,8
+600,Carey-Sinclair,LLP,Construction,South West,2005-02-12,21.4,268746,19
+601,Nicholls PLC,LLP,Transport & Logistics,Yorkshire and the Humber,2019-08-24,6.9,245905,3
+602,Kaur-Davies,Limited Company,Healthcare,East Midlands,2019-08-05,6.9,245258,8
+603,"Davies, Roberts and Pritchard",Sole Trader,Technology,South East,2011-05-28,15.1,229572,5
+604,Lucas-Smith,Limited Company,Other Services,Northern Ireland,2010-03-18,16.3,116798,2
+605,"Burns, Howarth and Robinson",Limited Company,Retail,South West,2008-12-05,17.6,62171,28
+606,Cole-Marshall,Limited Company,Retail,Yorkshire and the Humber,2023-10-04,2.7,71719,2
+607,Saunders-Stone,LLP,Construction,East Midlands,2021-10-19,4.7,115085,12
+608,"Robertson, Blake and Davies",Limited Company,Retail,Scotland,2005-03-17,21.3,168475,17
+609,Wheeler-Byrne,Limited Company,Hospitality,Wales,2012-07-07,14.0,119833,6
+610,Watson-Nelson,Limited Company,Wholesale & Distribution,South West,2016-10-05,9.7,103589,42
+611,Thomas-Nolan,Limited Company,Wholesale & Distribution,South East,2015-07-02,11.0,75445,6
+612,Ward Group,Sole Trader,Technology,Wales,2008-08-24,17.9,388636,7
+613,"Smith, Jones and Howell",Limited Company,Manufacturing,Northern Ireland,2021-02-12,5.4,185951,4
+614,"Dixon, Moore and Dixon",Limited Company,Technology,Wales,2022-09-26,3.8,228531,4
+615,Richards PLC,Sole Trader,Professional Services,Wales,2008-12-08,17.6,523080,45
+616,Smith Ltd,Limited Company,Transport & Logistics,North West,2023-07-20,2.9,133020,1
+617,"Wilson, Barnes and Spencer",Sole Trader,Hospitality,South West,2013-12-28,12.5,202915,65
+618,Edwards-Spencer,Limited Company,Construction,West Midlands,2015-09-17,10.8,106584,25
+619,Burgess PLC,Limited Company,Retail,Yorkshire and the Humber,2010-11-07,15.6,994435,2
+620,Rowley Group,Limited Company,Manufacturing,Northern Ireland,2012-05-24,14.1,366621,25
+621,Horton-Davey,Limited Company,Other Services,North West,2005-04-04,21.2,156183,4
+622,Potter-Berry,Sole Trader,Professional Services,Yorkshire and the Humber,2006-05-24,20.1,130155,1
+623,Riley and Sons,Limited Company,Manufacturing,East of England,2008-08-01,17.9,122473,1
+624,"Hicks, Baker and Thomas",Limited Company,Manufacturing,East Midlands,2020-06-25,6.0,226539,2
+625,Fletcher and Sons,Limited Company,Technology,South West,2018-10-15,7.7,271144,1
+626,Turner Group,Limited Company,Healthcare,Scotland,2008-06-08,18.1,295904,11
+627,Birch-Morris,Sole Trader,Technology,Yorkshire and the Humber,2014-04-30,12.2,36520,7
+628,Hawkins-Bailey,Sole Trader,Wholesale & Distribution,West Midlands,2022-12-27,3.5,663246,1
+629,"Gibbs, Murray and Goodwin",Sole Trader,Professional Services,South East,2020-04-05,6.2,989856,7
+630,Scott-Dunn,Limited Company,Wholesale & Distribution,North West,2015-01-08,11.5,116481,4
+631,Gregory-Macdonald,Limited Company,Hospitality,East of England,2017-08-27,8.8,363122,5
+632,"Jones, O'Connor and Clark",Sole Trader,Wholesale & Distribution,South West,2009-07-15,17.0,356782,1
+633,Elliott Ltd,Partnership,Construction,Yorkshire and the Humber,2012-05-11,14.1,255869,1
+634,Edwards-Brown,Limited Company,Hospitality,Scotland,2020-04-04,6.2,198768,2
+635,James-Swift,Partnership,Healthcare,Yorkshire and the Humber,2007-01-15,19.5,113325,17
+636,Jarvis Ltd,Limited Company,Retail,North East,2015-03-04,11.3,586647,9
+637,Mason-Lewis,Limited Company,Healthcare,Yorkshire and the Humber,2017-08-25,8.8,82200,3
+638,Matthews Inc,Limited Company,Manufacturing,East Midlands,2021-03-23,5.3,654605,5
+639,Robinson Group,Limited Company,Retail,South East,2021-09-23,4.8,1771605,7
+640,Hudson-Bailey,Limited Company,Retail,South East,2014-07-03,12.0,261148,3
+641,Smith-Mitchell,LLP,Wholesale & Distribution,South East,2006-05-09,20.1,247752,4
+642,Atkins-Wood,Limited Company,Healthcare,South West,2005-09-17,20.8,415524,12
+643,Smith LLC,Sole Trader,Construction,Northern Ireland,2022-03-06,4.3,108294,1
+644,"Smith, King and Hall",LLP,Transport & Logistics,North East,2013-05-26,13.1,42083,8
+645,Stevenson PLC,Partnership,Healthcare,North East,2024-07-03,2.0,81386,1
+646,"Moran, Marshall and Dawson",Sole Trader,Transport & Logistics,Wales,2006-10-20,19.7,311676,59
+647,Owen-Quinn,Sole Trader,Wholesale & Distribution,North West,2007-12-26,18.5,218498,11
+648,Jones Group,LLP,Hospitality,North East,2009-01-02,17.5,236486,4
+649,"Scott, Patel and Campbell",Sole Trader,Wholesale & Distribution,West Midlands,2007-11-10,18.6,502408,3
+650,Reed-Roberts,Limited Company,Retail,East Midlands,2021-12-17,4.5,279470,6

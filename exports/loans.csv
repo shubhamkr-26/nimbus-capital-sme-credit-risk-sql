@@ -1,0 +1,605 @@
+loan_id,application_id,customer_id,loan_amount_gbp,term_months,interest_rate_pct,risk_grade,origination_date,maturity_date,sector,status
+1,2,389,10700,12,14.8,C,2023-04-26,2024-04-20,Construction,Closed - Fully Repaid
+2,4,33,42400,36,12.3,B,2025-09-28,2028-09-12,Wholesale & Distribution,Active
+3,5,247,22200,24,8.0,A,2023-03-14,2025-03-03,Transport & Logistics,Closed - Fully Repaid
+4,7,46,23000,12,14.0,C,2024-04-14,2025-04-09,Other Services,Closed - Fully Repaid
+5,8,58,32500,6,12.1,B,2022-10-21,2023-04-19,Retail,Closed - Fully Repaid
+6,9,590,10400,9,10.6,B,2023-11-03,2024-07-30,Wholesale & Distribution,Closed - Fully Repaid
+7,10,329,35600,6,11.5,B,2023-05-07,2023-11-03,Technology,Closed - Fully Repaid
+8,11,534,18600,12,7.3,A,2023-04-04,2024-03-29,Other Services,Closed - Fully Repaid
+9,13,438,16100,18,14.1,C,2025-02-20,2026-08-14,Wholesale & Distribution,Active
+10,14,391,22100,36,11.0,B,2026-06-12,2029-05-27,Technology,Active
+11,15,419,47100,24,10.9,B,2022-11-08,2024-10-28,Hospitality,Closed - Fully Repaid
+12,18,571,40400,18,20.5,D,2024-12-27,2026-06-20,Healthcare,Closed - Fully Repaid
+13,20,95,25500,24,10.6,B,2025-01-07,2026-12-28,Retail,Active
+14,21,275,24200,9,8.7,B,2024-02-23,2024-11-19,Healthcare,Closed - Fully Repaid
+15,23,573,15400,36,10.4,B,2023-04-05,2026-03-20,Retail,Closed - Fully Repaid
+16,24,311,86600,18,20.9,D,2022-02-10,2023-08-04,Construction,Defaulted
+17,26,619,50600,6,10.5,B,2025-12-18,2026-06-16,Retail,Closed - Fully Repaid
+18,27,330,37900,6,19.6,D,2026-05-20,2026-11-16,Hospitality,Active
+19,28,368,13600,6,16.1,C,2023-10-04,2024-04-01,Other Services,Defaulted
+20,29,478,62400,6,10.0,B,2022-08-04,2023-01-31,Construction,Closed - Fully Repaid
+21,30,328,12100,12,6.0,A,2023-03-05,2024-02-28,Technology,Closed - Fully Repaid
+22,31,577,110300,36,7.7,A,2023-04-04,2026-03-19,Professional Services,Closed - Fully Repaid
+23,32,567,25500,36,10.3,B,2025-04-22,2028-04-06,Wholesale & Distribution,Defaulted
+24,35,501,48900,9,6.7,A,2026-01-31,2026-10-28,Technology,Active
+25,37,560,63700,36,14.7,C,2024-10-08,2027-09-23,Wholesale & Distribution,Active
+26,38,61,124500,24,8.5,A,2024-12-26,2026-12-16,Healthcare,Active
+27,39,50,23100,18,14.9,C,2026-04-22,2027-10-14,Retail,Active
+28,40,237,33100,9,11.3,B,2022-05-23,2023-02-17,Other Services,Closed - Fully Repaid
+29,41,518,16400,36,13.1,B,2024-08-06,2027-07-22,Construction,Active
+30,43,565,18500,24,7.5,A,2024-05-02,2026-04-22,Retail,Closed - Fully Repaid
+31,45,441,19300,36,11.2,B,2023-01-07,2025-12-22,Construction,Closed - Fully Repaid
+32,46,153,79700,24,7.3,A,2023-05-22,2025-05-11,Healthcare,Closed - Fully Repaid
+33,47,363,37400,36,9.9,B,2023-07-05,2026-06-19,Transport & Logistics,Closed - Fully Repaid
+34,48,416,7800,12,7.2,A,2024-08-13,2025-08-08,Retail,Closed - Fully Repaid
+35,50,33,22400,6,10.3,B,2022-07-22,2023-01-18,Wholesale & Distribution,Closed - Fully Repaid
+36,51,488,26700,9,11.3,B,2022-05-12,2023-02-06,Transport & Logistics,Closed - Fully Repaid
+37,52,85,5400,6,10.7,A,2024-11-02,2025-05-01,Manufacturing,Closed - Fully Repaid
+38,54,581,8300,6,10.0,B,2024-09-07,2025-03-06,Retail,Closed - Fully Repaid
+39,55,288,13800,12,14.4,C,2025-01-23,2026-01-18,Construction,Defaulted
+40,57,408,57400,24,19.8,D,2022-06-22,2024-06-11,Other Services,Defaulted
+41,60,55,15500,18,11.4,B,2022-08-05,2024-01-27,Other Services,Closed - Fully Repaid
+42,61,349,87700,12,11.2,B,2025-06-05,2026-05-31,Hospitality,Closed - Fully Repaid
+43,64,600,170500,9,9.4,A,2025-09-29,2026-06-26,Construction,Closed - Fully Repaid
+44,66,390,57900,9,5.0,A,2026-01-01,2026-09-28,Professional Services,Active
+45,67,399,41100,18,5.0,A,2023-10-17,2025-04-09,Transport & Logistics,Closed - Fully Repaid
+46,68,316,22000,9,14.3,C,2024-07-06,2025-04-02,Technology,Closed - Fully Repaid
+47,69,136,38400,6,16.2,C,2022-07-07,2023-01-03,Transport & Logistics,Closed - Fully Repaid
+48,70,569,71800,12,6.0,A,2024-11-19,2025-11-14,Manufacturing,Closed - Fully Repaid
+49,71,363,12400,18,16.3,D,2025-02-21,2026-08-15,Transport & Logistics,Defaulted
+50,73,573,9700,12,8.6,A,2023-05-19,2024-05-13,Retail,Closed - Fully Repaid
+51,74,390,35100,18,8.2,A,2022-12-24,2024-06-16,Professional Services,Closed - Fully Repaid
+52,75,505,16400,6,9.6,B,2022-11-03,2023-05-02,Technology,Closed - Fully Repaid
+53,76,432,75700,24,6.7,A,2023-09-09,2025-08-29,Wholesale & Distribution,Closed - Fully Repaid
+54,78,201,19600,9,18.7,D,2024-08-02,2025-04-29,Wholesale & Distribution,Closed - Fully Repaid
+55,80,451,5000,18,15.0,C,2023-12-02,2025-05-25,Hospitality,Closed - Fully Repaid
+56,81,609,83200,6,14.1,C,2022-10-21,2023-04-19,Hospitality,Closed - Fully Repaid
+57,82,206,32000,9,15.5,C,2024-09-16,2025-06-13,Manufacturing,Closed - Fully Repaid
+58,84,334,18700,24,5.0,A,2024-02-27,2026-02-16,Professional Services,Closed - Fully Repaid
+59,86,185,11600,12,9.9,B,2025-11-03,2026-10-29,Hospitality,Defaulted
+60,87,473,21700,9,6.5,A,2026-01-07,2026-10-04,Retail,Active
+61,89,248,23200,9,7.6,A,2023-06-17,2024-03-13,Healthcare,Closed - Fully Repaid
+62,90,387,14400,12,10.3,B,2022-06-12,2023-06-07,Construction,Closed - Fully Repaid
+63,91,597,27900,6,8.9,A,2024-04-16,2024-10-13,Professional Services,Closed - Fully Repaid
+64,92,429,21400,36,17.7,D,2025-01-26,2028-01-11,Construction,Defaulted
+65,95,410,31000,9,15.0,C,2026-04-08,2027-01-03,Healthcare,Active
+66,96,109,16400,9,8.6,A,2022-01-30,2022-10-27,Professional Services,Closed - Fully Repaid
+67,101,146,13100,18,17.1,C,2023-12-24,2025-06-16,Manufacturing,Closed - Fully Repaid
+68,102,534,10300,18,14.3,C,2024-09-23,2026-03-17,Other Services,Closed - Fully Repaid
+69,103,464,28500,18,11.3,B,2023-10-18,2025-04-10,Hospitality,Closed - Fully Repaid
+70,105,169,19100,9,5.7,A,2026-03-02,2026-11-27,Wholesale & Distribution,Active
+71,106,164,12100,18,5.0,A,2023-11-22,2025-05-15,Transport & Logistics,Closed - Fully Repaid
+72,107,415,24100,18,11.9,B,2025-07-26,2027-01-17,Healthcare,Active
+73,108,443,12900,9,19.9,D,2024-04-03,2024-12-29,Other Services,Closed - Fully Repaid
+74,109,461,15400,36,9.3,A,2025-05-02,2028-04-16,Retail,Active
+75,110,220,43600,36,6.3,A,2023-03-12,2026-02-24,Wholesale & Distribution,Closed - Fully Repaid
+76,112,375,15900,12,11.5,B,2023-11-04,2024-10-29,Hospitality,Closed - Fully Repaid
+77,116,630,48500,12,13.1,B,2025-04-28,2026-04-23,Wholesale & Distribution,Closed - Fully Repaid
+78,117,121,35000,6,8.4,A,2023-05-09,2023-11-05,Professional Services,Closed - Fully Repaid
+79,118,145,16600,6,11.2,B,2024-11-27,2025-05-26,Construction,Closed - Fully Repaid
+80,119,589,25200,9,10.9,B,2024-03-07,2024-12-02,Manufacturing,Closed - Fully Repaid
+81,121,502,5000,18,6.0,A,2023-08-22,2025-02-12,Retail,Closed - Fully Repaid
+82,124,419,16400,18,12.5,B,2025-11-19,2027-05-13,Hospitality,Active
+83,125,501,80200,12,10.2,B,2022-12-12,2023-12-07,Technology,Closed - Fully Repaid
+84,126,300,74400,12,15.5,C,2022-03-19,2023-03-14,Retail,Closed - Fully Repaid
+85,127,173,30400,9,6.0,A,2026-06-04,2027-03-01,Professional Services,Active
+86,128,563,28600,9,9.5,B,2024-11-19,2025-08-16,Wholesale & Distribution,Closed - Fully Repaid
+87,130,452,17900,24,12.6,B,2025-02-04,2027-01-25,Manufacturing,Active
+88,134,625,32600,6,10.5,B,2025-07-31,2026-01-27,Technology,Closed - Fully Repaid
+89,135,212,30600,24,12.6,B,2023-03-14,2025-03-03,Hospitality,Closed - Fully Repaid
+90,136,546,100700,9,10.8,B,2023-08-06,2024-05-02,Healthcare,Closed - Fully Repaid
+91,137,300,53400,18,12.7,C,2023-09-04,2025-02-25,Retail,Closed - Fully Repaid
+92,139,284,28700,12,16.0,C,2025-09-23,2026-09-18,Hospitality,Active
+93,140,256,15500,36,10.2,B,2022-11-11,2025-10-26,Professional Services,Closed - Fully Repaid
+94,141,403,39800,36,11.7,B,2024-10-14,2027-09-29,Construction,Defaulted
+95,142,643,52500,9,10.9,B,2024-05-02,2025-01-27,Construction,Closed - Fully Repaid
+96,143,96,29500,18,13.0,C,2024-04-13,2025-10-05,Manufacturing,Closed - Fully Repaid
+97,147,217,20300,9,8.1,A,2024-10-29,2025-07-26,Construction,Closed - Fully Repaid
+98,148,346,55800,9,17.5,C,2025-02-09,2025-11-06,Retail,Closed - Fully Repaid
+99,150,471,49100,6,11.5,B,2022-02-22,2022-08-21,Wholesale & Distribution,Closed - Fully Repaid
+100,151,452,13100,6,26.8,E,2024-08-03,2025-01-30,Manufacturing,Closed - Fully Repaid
+101,153,370,80000,18,16.2,C,2023-06-09,2024-11-30,Retail,Defaulted
+102,154,170,39900,6,8.2,A,2022-04-27,2022-10-24,Professional Services,Closed - Fully Repaid
+103,155,240,18100,24,11.2,B,2024-06-14,2026-06-04,Other Services,Closed - Fully Repaid
+104,156,2,19100,18,13.6,C,2023-03-21,2024-09-11,Professional Services,Closed - Fully Repaid
+105,157,232,22800,18,11.2,B,2024-12-01,2026-05-25,Construction,Closed - Fully Repaid
+106,159,490,13500,9,16.1,C,2022-06-01,2023-02-26,Manufacturing,Closed - Fully Repaid
+107,160,105,12700,24,9.9,B,2022-08-06,2024-07-26,Retail,Closed - Fully Repaid
+108,162,147,6900,36,9.6,A,2022-05-23,2025-05-07,Manufacturing,Closed - Fully Repaid
+109,163,169,28400,9,10.8,B,2024-06-28,2025-03-25,Wholesale & Distribution,Closed - Fully Repaid
+110,164,156,24100,12,6.8,A,2024-05-03,2025-04-28,Transport & Logistics,Closed - Fully Repaid
+111,165,89,26100,9,12.1,B,2022-07-30,2023-04-26,Manufacturing,Closed - Fully Repaid
+112,167,254,100800,6,7.6,A,2023-07-27,2024-01-23,Manufacturing,Closed - Fully Repaid
+113,172,116,10800,36,8.8,A,2023-05-23,2026-05-07,Retail,Closed - Fully Repaid
+114,174,583,23400,9,14.5,C,2024-05-25,2025-02-19,Wholesale & Distribution,Closed - Fully Repaid
+115,175,483,25200,24,14.8,C,2026-05-11,2028-04-30,Transport & Logistics,Active
+116,176,15,68100,6,11.5,B,2023-06-27,2023-12-24,Professional Services,Closed - Fully Repaid
+117,177,519,38800,18,11.2,B,2023-08-23,2025-02-13,Manufacturing,Closed - Fully Repaid
+118,178,434,27700,36,8.5,B,2025-12-21,2028-12-05,Construction,Active
+119,179,551,8800,9,13.6,C,2025-06-21,2026-03-18,Healthcare,Closed - Fully Repaid
+120,182,68,9700,36,12.0,B,2023-10-13,2026-09-27,Transport & Logistics,Active
+121,183,60,47800,36,7.7,A,2023-05-27,2026-05-11,Hospitality,Closed - Fully Repaid
+122,184,465,91100,36,10.3,B,2025-06-13,2028-05-28,Other Services,Active
+123,185,180,49000,18,13.3,C,2022-09-06,2024-02-28,Professional Services,Closed - Fully Repaid
+124,186,12,18000,24,13.6,C,2022-12-11,2024-11-30,Transport & Logistics,Closed - Fully Repaid
+125,188,381,5400,12,5.5,A,2022-10-02,2023-09-27,Healthcare,Closed - Fully Repaid
+126,190,279,15900,12,7.8,A,2024-12-24,2025-12-19,Hospitality,Closed - Fully Repaid
+127,192,512,67300,24,7.2,A,2025-03-14,2027-03-04,Technology,Active
+128,194,522,80200,9,18.7,D,2022-01-25,2022-10-22,Hospitality,Closed - Fully Repaid
+129,197,430,34100,24,14.8,C,2023-04-13,2025-04-02,Manufacturing,Closed - Fully Repaid
+130,200,48,17400,36,8.3,A,2024-04-12,2027-03-28,Technology,Active
+131,201,319,56300,24,10.4,A,2023-11-11,2025-10-31,Healthcare,Closed - Fully Repaid
+132,202,378,31500,6,9.1,B,2023-03-03,2023-08-30,Other Services,Closed - Fully Repaid
+133,204,560,131300,18,12.3,B,2026-04-11,2027-10-03,Wholesale & Distribution,Active
+134,205,420,5200,18,9.1,A,2022-02-27,2023-08-21,Professional Services,Closed - Fully Repaid
+135,206,10,13400,6,14.0,C,2023-12-04,2024-06-01,Technology,Defaulted
+136,207,315,5000,12,11.1,B,2022-08-08,2023-08-03,Manufacturing,Closed - Fully Repaid
+137,212,582,6600,36,10.4,B,2022-05-13,2025-04-27,Wholesale & Distribution,Closed - Fully Repaid
+138,214,335,16100,36,11.1,B,2023-10-23,2026-10-07,Technology,Active
+139,215,208,36200,24,12.7,B,2022-10-17,2024-10-06,Manufacturing,Defaulted
+140,216,160,21500,9,11.6,B,2022-08-15,2023-05-12,Healthcare,Closed - Fully Repaid
+141,217,417,5300,9,8.5,A,2022-09-21,2023-06-18,Professional Services,Closed - Fully Repaid
+142,218,463,13100,6,7.4,A,2023-10-13,2024-04-10,Hospitality,Closed - Fully Repaid
+143,220,618,26300,36,6.1,A,2022-04-11,2025-03-26,Construction,Closed - Fully Repaid
+144,221,152,33400,36,14.6,C,2022-07-17,2025-07-01,Hospitality,Defaulted
+145,222,526,23700,36,12.3,B,2022-04-18,2025-04-02,Hospitality,Defaulted
+146,224,256,5000,12,6.1,A,2022-07-28,2023-07-23,Professional Services,Closed - Fully Repaid
+147,225,125,21700,12,6.6,A,2022-02-10,2023-02-05,Construction,Closed - Fully Repaid
+148,229,95,39300,36,8.1,A,2023-11-24,2026-11-08,Retail,Active
+149,230,173,31100,12,6.7,A,2025-04-06,2026-04-01,Professional Services,Closed - Fully Repaid
+150,231,509,57000,6,6.9,A,2022-03-10,2022-09-06,Healthcare,Closed - Fully Repaid
+151,233,153,19300,12,10.4,B,2022-03-25,2023-03-20,Healthcare,Closed - Fully Repaid
+152,235,63,5000,18,13.3,C,2022-07-06,2023-12-28,Healthcare,Closed - Fully Repaid
+153,239,330,17800,24,9.7,B,2024-03-12,2026-03-02,Hospitality,Closed - Fully Repaid
+154,240,612,8200,18,20.7,D,2023-04-08,2024-09-29,Technology,Closed - Fully Repaid
+155,241,60,65400,36,9.3,B,2024-09-11,2027-08-27,Hospitality,Active
+156,242,239,25500,12,18.0,D,2022-12-09,2023-12-04,Professional Services,Defaulted
+157,243,273,26000,24,7.1,A,2025-01-13,2027-01-03,Construction,Active
+158,245,178,51400,36,11.8,B,2023-01-05,2025-12-20,Other Services,Defaulted
+159,246,368,14700,9,7.7,A,2025-05-09,2026-02-03,Other Services,Closed - Fully Repaid
+160,247,582,12600,6,10.3,B,2025-03-08,2025-09-04,Wholesale & Distribution,Closed - Fully Repaid
+161,248,556,24900,18,15.0,C,2023-09-27,2025-03-20,Transport & Logistics,Closed - Fully Repaid
+162,250,490,24900,12,8.8,B,2022-01-14,2023-01-09,Manufacturing,Defaulted
+163,251,134,13000,6,8.5,A,2023-12-13,2024-06-10,Retail,Defaulted
+164,252,61,11400,12,11.4,B,2022-02-28,2023-02-23,Healthcare,Closed - Fully Repaid
+165,254,406,19700,36,10.4,B,2025-04-21,2028-04-05,Healthcare,Active
+166,255,140,27200,18,12.1,B,2022-11-28,2024-05-21,Wholesale & Distribution,Closed - Fully Repaid
+167,256,499,19800,9,13.5,C,2025-09-05,2026-06-02,Construction,Closed - Fully Repaid
+168,257,629,47700,36,9.3,A,2026-06-16,2029-05-31,Professional Services,Active
+169,258,180,25800,12,8.1,A,2024-02-27,2025-02-21,Professional Services,Closed - Fully Repaid
+170,260,582,15400,36,7.5,A,2022-03-18,2025-03-02,Wholesale & Distribution,Closed - Fully Repaid
+171,261,227,6900,9,10.9,B,2025-08-15,2026-05-12,Manufacturing,Closed - Fully Repaid
+172,264,344,28000,12,7.8,A,2024-07-11,2025-07-06,Wholesale & Distribution,Closed - Fully Repaid
+173,265,70,50600,18,12.4,B,2023-12-25,2025-06-17,Wholesale & Distribution,Closed - Fully Repaid
+174,266,2,9300,12,9.6,B,2022-04-22,2023-04-17,Professional Services,Closed - Fully Repaid
+175,269,231,10700,6,19.0,D,2022-12-15,2023-06-13,Transport & Logistics,Closed - Fully Repaid
+176,270,302,35700,9,9.1,A,2022-02-14,2022-11-11,Professional Services,Closed - Fully Repaid
+177,272,561,14600,36,19.2,D,2022-07-25,2025-07-09,Other Services,Defaulted
+178,274,161,41300,18,16.0,C,2022-04-27,2023-10-19,Transport & Logistics,Closed - Fully Repaid
+179,275,420,22400,12,12.9,B,2025-12-15,2026-12-10,Professional Services,Active
+180,276,272,53700,18,7.4,A,2025-09-21,2027-03-15,Transport & Logistics,Active
+181,277,51,31300,36,8.7,A,2024-04-03,2027-03-19,Professional Services,Active
+182,278,158,35400,24,9.5,B,2022-05-04,2024-04-23,Wholesale & Distribution,Closed - Fully Repaid
+183,280,100,6800,18,8.8,A,2022-03-09,2023-08-31,Retail,Closed - Fully Repaid
+184,284,192,83200,24,20.1,D,2024-07-12,2026-07-02,Technology,Defaulted
+185,287,604,9100,12,8.5,A,2023-04-27,2024-04-21,Other Services,Closed - Fully Repaid
+186,289,587,11500,12,7.1,A,2023-05-02,2024-04-26,Manufacturing,Closed - Fully Repaid
+187,291,636,17100,18,5.9,A,2022-11-13,2024-05-06,Retail,Closed - Fully Repaid
+188,293,44,111200,12,20.5,D,2024-05-31,2025-05-26,Wholesale & Distribution,Defaulted
+189,294,207,16500,9,8.4,B,2025-07-19,2026-04-15,Other Services,Closed - Fully Repaid
+190,296,570,17800,12,7.5,A,2024-04-10,2025-04-05,Wholesale & Distribution,Closed - Fully Repaid
+191,298,639,7400,9,12.0,B,2025-04-29,2026-01-24,Retail,Closed - Fully Repaid
+192,299,425,31000,9,11.1,B,2022-11-18,2023-08-15,Transport & Logistics,Closed - Fully Repaid
+193,300,103,32500,12,13.2,B,2022-08-12,2023-08-07,Other Services,Closed - Fully Repaid
+194,303,413,17100,9,9.1,A,2022-11-04,2023-08-01,Technology,Closed - Fully Repaid
+195,304,412,35700,9,10.1,B,2022-03-29,2022-12-24,Manufacturing,Closed - Fully Repaid
+196,305,244,15100,6,7.9,A,2022-04-18,2022-10-15,Hospitality,Closed - Fully Repaid
+197,308,234,19100,12,14.8,C,2022-10-16,2023-10-11,Other Services,Closed - Fully Repaid
+198,311,497,5000,9,13.0,C,2026-04-16,2027-01-11,Retail,Active
+199,312,528,39500,12,6.8,A,2022-12-08,2023-12-03,Technology,Closed - Fully Repaid
+200,315,256,80300,9,7.2,A,2022-03-18,2022-12-13,Professional Services,Closed - Fully Repaid
+201,316,204,7600,24,8.5,B,2023-07-26,2025-07-15,Professional Services,Closed - Fully Repaid
+202,318,382,21800,36,8.0,A,2024-10-02,2027-09-17,Professional Services,Active
+203,320,93,25800,12,14.6,C,2023-08-11,2024-08-05,Manufacturing,Closed - Fully Repaid
+204,322,231,57200,12,12.9,C,2025-11-01,2026-10-27,Transport & Logistics,Defaulted
+205,324,486,14900,24,11.4,B,2022-10-12,2024-10-01,Technology,Closed - Fully Repaid
+206,327,259,5500,24,11.8,B,2023-04-05,2025-03-25,Construction,Closed - Fully Repaid
+207,328,639,10000,6,15.2,C,2024-03-28,2024-09-24,Retail,Closed - Fully Repaid
+208,329,384,41200,18,14.5,C,2025-03-06,2026-08-28,Other Services,Active
+209,330,306,68700,9,11.6,B,2025-11-08,2026-08-05,Manufacturing,Active
+210,331,284,23600,12,8.7,A,2025-08-13,2026-08-08,Hospitality,Active
+211,332,306,33500,6,15.3,C,2023-02-05,2023-08-04,Manufacturing,Closed - Fully Repaid
+212,333,59,37100,24,9.9,B,2025-05-24,2027-05-14,Hospitality,Defaulted
+213,334,144,9900,36,20.2,D,2026-01-28,2029-01-12,Transport & Logistics,Defaulted
+214,335,266,108700,18,16.3,C,2024-05-22,2025-11-13,Other Services,Closed - Fully Repaid
+215,337,228,17000,24,10.2,B,2025-11-22,2027-11-12,Manufacturing,Active
+216,338,368,32800,24,10.4,A,2024-11-09,2026-10-30,Other Services,Active
+217,339,572,43100,12,10.3,B,2023-01-18,2024-01-13,Hospitality,Closed - Fully Repaid
+218,341,344,31800,36,10.9,B,2025-09-09,2028-08-24,Wholesale & Distribution,Active
+219,342,315,37600,6,7.1,A,2024-05-21,2024-11-17,Manufacturing,Closed - Fully Repaid
+220,343,267,38400,36,15.2,C,2025-04-30,2028-04-14,Healthcare,Active
+221,346,391,22900,6,5.8,A,2024-12-27,2025-06-25,Technology,Closed - Fully Repaid
+222,347,141,38500,6,14.2,C,2023-02-28,2023-08-27,Hospitality,Defaulted
+223,350,60,16100,24,18.6,D,2022-01-18,2024-01-08,Hospitality,Defaulted
+224,351,591,38100,18,8.1,A,2026-04-30,2027-10-22,Technology,Active
+225,352,133,27100,6,21.1,D,2025-06-22,2025-12-19,Manufacturing,Closed - Fully Repaid
+226,353,440,5300,6,15.7,C,2024-09-08,2025-03-07,Construction,Closed - Fully Repaid
+227,354,205,7500,36,8.1,B,2026-02-11,2029-01-26,Construction,Active
+228,355,544,13300,24,22.4,D,2023-01-29,2025-01-18,Technology,Defaulted
+229,356,255,5600,9,8.3,A,2023-04-20,2024-01-15,Hospitality,Closed - Fully Repaid
+230,357,133,19400,9,14.0,C,2022-08-12,2023-05-09,Manufacturing,Defaulted
+231,359,533,16500,6,8.1,A,2025-05-14,2025-11-10,Other Services,Closed - Fully Repaid
+232,361,169,29000,18,15.1,C,2024-04-15,2025-10-07,Wholesale & Distribution,Closed - Fully Repaid
+233,363,174,44900,24,10.1,B,2022-09-22,2024-09-11,Other Services,Closed - Fully Repaid
+234,364,385,10500,9,8.1,A,2025-08-17,2026-05-14,Retail,Closed - Fully Repaid
+235,367,127,12400,12,10.2,B,2025-02-10,2026-02-05,Wholesale & Distribution,Defaulted
+236,368,211,17700,24,10.4,B,2025-11-30,2027-11-20,Construction,Active
+237,369,431,7800,6,7.1,A,2025-10-01,2026-03-30,Construction,Closed - Fully Repaid
+238,370,638,8800,18,6.2,A,2025-06-04,2026-11-26,Manufacturing,Active
+239,371,524,9000,36,8.1,A,2026-01-19,2029-01-03,Other Services,Active
+240,372,109,27400,12,15.6,C,2024-10-24,2025-10-19,Professional Services,Closed - Fully Repaid
+241,373,536,30100,12,11.5,B,2023-03-01,2024-02-24,Manufacturing,Closed - Fully Repaid
+242,375,339,6500,12,11.9,B,2023-05-08,2024-05-02,Retail,Closed - Fully Repaid
+243,376,114,21000,12,8.3,A,2025-03-27,2026-03-22,Wholesale & Distribution,Closed - Fully Repaid
+244,377,524,34600,18,7.3,A,2022-06-08,2023-11-30,Other Services,Closed - Fully Repaid
+245,380,298,6100,6,8.9,A,2024-01-19,2024-07-17,Manufacturing,Closed - Fully Repaid
+246,382,142,27200,36,6.3,A,2025-09-28,2028-09-12,Wholesale & Distribution,Active
+247,383,449,11800,36,9.8,B,2025-07-13,2028-06-27,Retail,Active
+248,384,382,11300,18,13.7,C,2023-12-14,2025-06-06,Professional Services,Closed - Fully Repaid
+249,387,136,23400,9,12.2,B,2025-12-13,2026-09-09,Transport & Logistics,Active
+250,389,449,12000,36,9.0,A,2023-01-24,2026-01-08,Retail,Closed - Fully Repaid
+251,391,495,11700,9,8.5,A,2024-10-07,2025-07-04,Healthcare,Defaulted
+252,392,48,39200,24,21.2,D,2022-05-21,2024-05-10,Technology,Closed - Fully Repaid
+253,393,538,7500,9,9.8,B,2026-05-04,2027-01-29,Wholesale & Distribution,Active
+254,395,634,14200,12,8.3,A,2022-07-29,2023-07-24,Hospitality,Closed - Fully Repaid
+255,396,494,21200,24,7.7,A,2023-12-25,2025-12-14,Other Services,Closed - Fully Repaid
+256,400,285,28900,6,11.9,B,2022-04-26,2022-10-23,Retail,Closed - Fully Repaid
+257,401,388,16900,18,10.8,B,2024-04-12,2025-10-04,Hospitality,Closed - Fully Repaid
+258,402,455,11400,6,14.4,C,2025-04-03,2025-09-30,Transport & Logistics,Closed - Fully Repaid
+259,403,458,7500,36,8.5,A,2023-10-22,2026-10-06,Technology,Active
+260,405,1,19900,18,12.0,B,2022-07-19,2024-01-10,Hospitality,Closed - Fully Repaid
+261,406,312,5000,24,10.1,B,2024-11-20,2026-11-10,Transport & Logistics,Defaulted
+262,407,468,25300,36,10.8,B,2023-12-05,2026-11-19,Transport & Logistics,Active
+263,408,466,17100,9,6.6,A,2023-11-26,2024-08-22,Other Services,Closed - Fully Repaid
+264,409,485,30800,9,5.0,A,2026-01-21,2026-10-18,Technology,Active
+265,410,117,8900,12,8.1,A,2022-07-27,2023-07-22,Technology,Closed - Fully Repaid
+266,413,144,8100,18,8.6,A,2026-01-20,2027-07-14,Transport & Logistics,Active
+267,414,261,8000,12,11.2,B,2025-06-08,2026-06-03,Healthcare,Closed - Fully Repaid
+268,416,111,14000,12,5.6,A,2026-04-16,2027-04-11,Professional Services,Active
+269,417,603,6200,24,7.5,A,2022-09-22,2024-09-11,Technology,Closed - Fully Repaid
+270,418,604,30100,9,17.2,D,2024-11-10,2025-08-07,Other Services,Closed - Fully Repaid
+271,419,544,5000,6,16.5,C,2026-02-24,2026-08-23,Technology,Active
+272,426,567,48900,12,13.6,C,2025-07-25,2026-07-20,Wholesale & Distribution,Defaulted
+273,427,298,29700,36,12.4,B,2025-11-21,2028-11-05,Manufacturing,Active
+274,428,183,58600,6,9.0,A,2024-11-12,2025-05-11,Technology,Closed - Fully Repaid
+275,429,119,7700,18,6.8,A,2026-04-19,2027-10-11,Manufacturing,Active
+276,431,293,21300,18,6.5,A,2024-05-26,2025-11-17,Hospitality,Closed - Fully Repaid
+277,432,26,5000,6,11.3,B,2024-03-04,2024-08-31,Wholesale & Distribution,Closed - Fully Repaid
+278,437,575,37100,12,6.9,A,2024-03-21,2025-03-16,Other Services,Closed - Fully Repaid
+279,439,321,12200,6,8.0,A,2025-02-20,2025-08-19,Manufacturing,Closed - Fully Repaid
+280,441,231,23600,36,7.3,A,2025-08-06,2028-07-21,Transport & Logistics,Active
+281,442,603,11100,24,5.8,A,2025-01-31,2027-01-21,Technology,Active
+282,443,199,15500,24,5.2,A,2023-09-10,2025-08-30,Manufacturing,Closed - Fully Repaid
+283,445,42,85800,12,11.2,B,2024-06-05,2025-05-31,Professional Services,Closed - Fully Repaid
+284,451,70,33100,36,14.2,C,2026-06-10,2029-05-25,Wholesale & Distribution,Active
+285,452,550,43600,12,7.2,A,2024-04-11,2025-04-06,Construction,Closed - Fully Repaid
+286,453,340,25300,36,15.7,C,2023-11-19,2026-11-03,Other Services,Defaulted
+287,455,10,31900,6,12.3,B,2022-09-05,2023-03-04,Technology,Closed - Fully Repaid
+288,456,629,8200,9,19.6,D,2025-06-30,2026-03-27,Professional Services,Closed - Fully Repaid
+289,458,554,14300,6,7.5,A,2026-02-05,2026-08-04,Manufacturing,Active
+290,461,547,16900,12,8.5,A,2022-01-22,2023-01-17,Construction,Closed - Fully Repaid
+291,462,645,28400,36,6.3,A,2026-05-19,2029-05-03,Healthcare,Active
+292,463,107,40400,12,8.2,A,2023-03-12,2024-03-06,Professional Services,Closed - Fully Repaid
+293,465,158,28800,6,11.6,B,2022-02-26,2022-08-25,Wholesale & Distribution,Closed - Fully Repaid
+294,466,90,7700,12,8.7,A,2022-06-16,2023-06-11,Manufacturing,Closed - Fully Repaid
+295,467,572,30000,36,8.6,B,2022-06-02,2025-05-17,Hospitality,Closed - Fully Repaid
+296,468,418,50000,6,7.0,A,2024-03-15,2024-09-11,Construction,Closed - Fully Repaid
+297,469,324,24700,12,9.8,B,2022-02-09,2023-02-04,Construction,Closed - Fully Repaid
+298,472,515,5000,36,20.0,D,2022-08-22,2025-08-06,Hospitality,Defaulted
+299,473,622,13700,24,8.5,A,2022-07-06,2024-06-25,Professional Services,Closed - Fully Repaid
+300,474,405,14700,36,12.7,B,2025-09-20,2028-09-04,Hospitality,Active
+301,476,303,64400,6,14.3,C,2025-08-04,2026-01-31,Construction,Closed - Fully Repaid
+302,478,127,10900,9,7.3,A,2022-04-11,2023-01-06,Wholesale & Distribution,Closed - Fully Repaid
+303,480,353,43600,12,12.3,B,2023-03-26,2024-03-20,Hospitality,Closed - Fully Repaid
+304,481,146,22800,36,11.3,B,2022-12-09,2025-11-23,Manufacturing,Defaulted
+305,482,199,17400,12,9.4,A,2022-09-08,2023-09-03,Manufacturing,Closed - Fully Repaid
+306,484,563,77500,6,11.2,B,2022-06-04,2022-12-01,Wholesale & Distribution,Defaulted
+307,486,132,12000,24,13.5,C,2025-10-13,2027-10-03,Other Services,Active
+308,489,580,21400,9,9.3,B,2025-03-15,2025-12-10,Transport & Logistics,Closed - Fully Repaid
+309,490,173,18800,9,6.0,A,2022-01-24,2022-10-21,Professional Services,Closed - Fully Repaid
+310,493,499,21000,12,15.7,C,2025-02-19,2026-02-14,Construction,Closed - Fully Repaid
+311,499,153,34800,18,12.3,B,2024-02-05,2025-07-29,Healthcare,Closed - Fully Repaid
+312,501,373,29100,12,13.1,B,2024-11-02,2025-10-28,Construction,Closed - Fully Repaid
+313,504,496,13200,6,15.9,C,2024-01-20,2024-07-18,Technology,Closed - Fully Repaid
+314,505,238,95400,9,9.3,A,2022-05-15,2023-02-09,Technology,Closed - Fully Repaid
+315,507,466,17600,9,10.2,B,2022-04-22,2023-01-17,Other Services,Closed - Fully Repaid
+316,509,270,59700,24,9.5,B,2025-04-05,2027-03-26,Professional Services,Active
+317,510,388,16400,36,15.9,C,2024-02-07,2027-01-22,Hospitality,Defaulted
+318,512,362,17300,24,15.4,C,2023-12-21,2025-12-10,Hospitality,Defaulted
+319,514,236,6500,36,11.0,B,2022-06-17,2025-06-01,Wholesale & Distribution,Closed - Fully Repaid
+320,515,154,26200,18,8.4,A,2023-01-29,2024-07-22,Transport & Logistics,Closed - Fully Repaid
+321,516,122,11300,6,15.3,C,2025-10-02,2026-03-31,Technology,Closed - Fully Repaid
+322,519,45,12400,9,9.4,A,2022-09-23,2023-06-20,Healthcare,Closed - Fully Repaid
+323,520,645,25700,18,12.5,B,2024-11-26,2026-05-20,Healthcare,Closed - Fully Repaid
+324,521,58,9100,12,15.6,C,2022-12-13,2023-12-08,Retail,Closed - Fully Repaid
+325,523,291,33800,9,15.9,C,2022-07-08,2023-04-04,Manufacturing,Closed - Fully Repaid
+326,524,494,31800,24,8.5,A,2022-12-27,2024-12-16,Other Services,Closed - Fully Repaid
+327,526,524,12900,12,14.3,C,2023-07-12,2024-07-06,Other Services,Closed - Fully Repaid
+328,527,465,5000,36,11.8,B,2025-05-12,2028-04-26,Other Services,Active
+329,531,516,40700,6,9.2,B,2026-04-01,2026-09-28,Healthcare,Active
+330,532,134,500000,9,12.2,B,2025-05-22,2026-02-16,Retail,Closed - Fully Repaid
+331,534,543,15700,36,9.5,B,2024-06-12,2027-05-28,Technology,Active
+332,535,391,6500,36,15.2,C,2024-01-02,2026-12-17,Technology,Active
+333,536,590,8900,12,6.9,A,2022-07-27,2023-07-22,Wholesale & Distribution,Closed - Fully Repaid
+334,537,239,14400,9,15.6,C,2022-07-02,2023-03-29,Professional Services,Closed - Fully Repaid
+335,538,264,40400,6,10.9,B,2023-02-06,2023-08-05,Technology,Closed - Fully Repaid
+336,539,592,19100,36,6.0,A,2024-12-11,2027-11-26,Retail,Active
+337,540,211,62100,6,11.4,B,2025-11-17,2026-05-16,Construction,Closed - Fully Repaid
+338,541,110,18800,18,14.2,C,2022-11-24,2024-05-17,Technology,Closed - Fully Repaid
+339,542,268,27000,6,12.0,B,2025-01-12,2025-07-11,Wholesale & Distribution,Closed - Fully Repaid
+340,543,283,77800,6,10.9,B,2025-10-31,2026-04-29,Professional Services,Closed - Fully Repaid
+341,544,566,15300,36,8.4,A,2026-05-29,2029-05-13,Healthcare,Active
+342,545,573,44400,24,13.8,C,2025-02-20,2027-02-10,Retail,Active
+343,546,353,18300,18,7.2,A,2026-05-18,2027-11-09,Hospitality,Active
+344,548,103,18900,12,14.3,C,2023-03-30,2024-03-24,Other Services,Closed - Fully Repaid
+345,549,564,23600,6,11.9,B,2025-06-24,2025-12-21,Other Services,Closed - Fully Repaid
+346,552,270,89100,36,9.9,A,2023-04-13,2026-03-28,Professional Services,Closed - Fully Repaid
+347,553,394,54600,6,6.9,A,2024-04-10,2024-10-07,Transport & Logistics,Closed - Fully Repaid
+348,555,507,58600,24,16.2,C,2024-07-03,2026-06-23,Transport & Logistics,Defaulted
+349,556,531,14000,24,8.3,B,2023-08-24,2025-08-13,Wholesale & Distribution,Closed - Fully Repaid
+350,558,37,108000,9,13.5,C,2024-01-10,2024-10-06,Hospitality,Closed - Fully Repaid
+351,559,89,60500,6,6.7,A,2023-07-29,2024-01-25,Manufacturing,Defaulted
+352,561,71,39600,9,6.3,A,2022-07-17,2023-04-13,Professional Services,Closed - Fully Repaid
+353,562,597,10200,24,6.0,A,2023-12-31,2025-12-20,Professional Services,Defaulted
+354,564,5,35700,12,8.4,A,2023-07-01,2024-06-25,Other Services,Closed - Fully Repaid
+355,565,573,10300,24,10.6,B,2022-06-06,2024-05-26,Retail,Defaulted
+356,567,257,5000,9,11.4,B,2025-12-04,2026-08-31,Retail,Active
+357,568,496,99700,24,15.7,C,2026-05-07,2028-04-26,Technology,Active
+358,571,236,7900,6,11.2,B,2023-10-16,2024-04-13,Wholesale & Distribution,Closed - Fully Repaid
+359,574,568,15200,6,8.7,A,2023-01-12,2023-07-11,Technology,Closed - Fully Repaid
+360,575,588,5000,9,10.8,B,2023-07-23,2024-04-18,Healthcare,Closed - Fully Repaid
+361,577,272,5000,12,13.5,C,2023-03-16,2024-03-10,Transport & Logistics,Closed - Fully Repaid
+362,578,634,10000,24,21.2,D,2024-01-04,2025-12-24,Hospitality,Defaulted
+363,582,287,5000,36,10.2,B,2024-04-05,2027-03-21,Professional Services,Defaulted
+364,583,56,31000,9,6.8,A,2024-12-21,2025-09-17,Transport & Logistics,Closed - Fully Repaid
+365,584,34,12500,36,7.7,A,2024-11-14,2027-10-30,Technology,Active
+366,586,324,25900,12,18.8,D,2025-11-27,2026-11-22,Construction,Defaulted
+367,587,389,28400,9,19.4,D,2025-04-15,2026-01-10,Construction,Closed - Fully Repaid
+368,588,266,14400,36,15.3,C,2023-01-27,2026-01-11,Other Services,Closed - Fully Repaid
+369,590,216,38300,9,15.3,C,2024-05-15,2025-02-09,Hospitality,Closed - Fully Repaid
+370,591,411,25900,18,18.8,D,2023-08-09,2025-01-30,Other Services,Closed - Fully Repaid
+371,592,590,94300,9,7.3,A,2025-11-11,2026-08-08,Wholesale & Distribution,Active
+372,593,277,26600,9,9.2,A,2023-05-17,2024-02-11,Construction,Closed - Fully Repaid
+373,596,530,58400,6,11.5,B,2025-01-15,2025-07-14,Manufacturing,Closed - Fully Repaid
+374,598,102,30800,6,13.4,B,2025-11-22,2026-05-21,Hospitality,Closed - Fully Repaid
+375,599,488,50700,6,16.3,C,2025-07-29,2026-01-25,Transport & Logistics,Defaulted
+376,600,267,35000,9,9.3,A,2024-01-24,2024-10-20,Healthcare,Closed - Fully Repaid
+377,601,353,82400,12,18.2,D,2022-02-20,2023-02-15,Hospitality,Defaulted
+378,602,621,29400,24,8.8,A,2023-02-26,2025-02-15,Other Services,Closed - Fully Repaid
+379,605,629,30100,6,10.8,B,2023-08-14,2024-02-10,Professional Services,Closed - Fully Repaid
+380,606,346,12000,18,10.2,B,2024-05-26,2025-11-17,Retail,Closed - Fully Repaid
+381,607,74,15000,18,8.1,A,2022-06-17,2023-12-09,Wholesale & Distribution,Closed - Fully Repaid
+382,608,325,16500,18,16.0,C,2025-09-07,2027-03-01,Healthcare,Active
+383,611,24,5500,36,11.5,B,2022-09-30,2025-09-14,Technology,Closed - Fully Repaid
+384,612,82,31400,36,6.8,A,2023-03-13,2026-02-25,Manufacturing,Defaulted
+385,613,66,32200,9,8.8,A,2024-09-01,2025-05-29,Construction,Closed - Fully Repaid
+386,615,160,31100,18,10.1,B,2022-07-04,2023-12-26,Healthcare,Closed - Fully Repaid
+387,616,235,12500,18,11.2,B,2023-06-02,2024-11-23,Manufacturing,Closed - Fully Repaid
+388,617,130,43200,6,10.5,B,2022-10-01,2023-03-30,Professional Services,Closed - Fully Repaid
+389,618,36,16300,36,14.6,C,2025-09-30,2028-09-14,Manufacturing,Active
+390,620,553,28300,9,11.8,B,2023-01-09,2023-10-06,Professional Services,Closed - Fully Repaid
+391,621,578,15300,36,13.7,C,2024-06-21,2027-06-06,Hospitality,Defaulted
+392,623,453,20400,36,17.2,C,2023-10-02,2026-09-16,Transport & Logistics,Active
+393,624,311,35800,18,12.7,C,2022-02-06,2023-07-31,Construction,Defaulted
+394,626,489,14700,24,14.2,C,2023-09-17,2025-09-06,Healthcare,Closed - Fully Repaid
+395,627,612,48200,6,8.3,A,2023-04-29,2023-10-26,Technology,Closed - Fully Repaid
+396,630,226,95200,18,8.6,A,2023-07-06,2024-12-27,Transport & Logistics,Closed - Fully Repaid
+397,634,114,31000,36,10.8,B,2025-08-09,2028-07-24,Wholesale & Distribution,Active
+398,635,638,10300,6,10.8,B,2024-10-10,2025-04-08,Manufacturing,Closed - Fully Repaid
+399,636,51,42800,6,15.4,C,2025-01-04,2025-07-03,Professional Services,Closed - Fully Repaid
+400,637,276,56800,9,7.6,A,2022-09-29,2023-06-26,Retail,Closed - Fully Repaid
+401,638,239,74500,9,21.6,D,2022-07-15,2023-04-11,Professional Services,Defaulted
+402,639,351,5900,18,8.9,A,2024-05-28,2025-11-19,Other Services,Closed - Fully Repaid
+403,641,150,65900,9,15.9,C,2022-05-03,2023-01-28,Wholesale & Distribution,Closed - Fully Repaid
+404,642,557,10000,36,6.7,A,2024-09-07,2027-08-23,Technology,Active
+405,643,391,41100,12,14.8,C,2022-02-12,2023-02-07,Technology,Closed - Fully Repaid
+406,645,35,7900,24,14.5,C,2023-03-02,2025-02-19,Healthcare,Closed - Fully Repaid
+407,647,320,22200,36,9.7,B,2023-11-08,2026-10-23,Hospitality,Active
+408,648,563,51400,12,8.3,A,2024-12-14,2025-12-09,Wholesale & Distribution,Closed - Fully Repaid
+409,649,306,31400,36,10.3,B,2023-02-16,2026-01-31,Manufacturing,Defaulted
+410,650,224,5000,18,15.7,C,2022-09-01,2024-02-23,Manufacturing,Closed - Fully Repaid
+411,651,16,36700,24,6.6,A,2022-12-23,2024-12-12,Professional Services,Closed - Fully Repaid
+412,652,406,24800,9,10.0,A,2023-05-17,2024-02-11,Healthcare,Closed - Fully Repaid
+413,654,255,22900,6,6.8,A,2022-12-04,2023-06-02,Hospitality,Closed - Fully Repaid
+414,656,158,16300,12,8.2,A,2025-12-10,2026-12-05,Wholesale & Distribution,Active
+415,657,500,18500,18,8.9,A,2023-05-05,2024-10-26,Healthcare,Closed - Fully Repaid
+416,659,367,56200,36,14.2,C,2026-01-26,2029-01-10,Wholesale & Distribution,Active
+417,660,449,34300,6,11.9,B,2025-03-04,2025-08-31,Retail,Closed - Fully Repaid
+418,661,195,5000,36,13.4,C,2025-03-13,2028-02-26,Manufacturing,Active
+419,663,165,13300,6,16.6,C,2022-05-31,2022-11-27,Retail,Closed - Fully Repaid
+420,664,270,5000,36,10.9,B,2025-01-19,2028-01-04,Professional Services,Active
+421,665,519,8400,9,7.2,A,2024-02-18,2024-11-14,Manufacturing,Closed - Fully Repaid
+422,669,290,33700,24,7.5,A,2023-11-02,2025-10-22,Other Services,Closed - Fully Repaid
+423,670,99,22000,9,11.9,B,2024-12-11,2025-09-07,Other Services,Closed - Fully Repaid
+424,671,183,116900,24,14.2,C,2022-03-17,2024-03-06,Technology,Closed - Fully Repaid
+425,674,51,10700,6,7.0,A,2024-02-07,2024-08-05,Professional Services,Defaulted
+426,676,63,13700,36,7.6,A,2024-01-18,2027-01-02,Healthcare,Active
+427,677,60,45800,18,18.5,D,2025-06-23,2026-12-15,Hospitality,Active
+428,678,73,34900,9,22.1,D,2023-09-23,2024-06-19,Technology,Closed - Fully Repaid
+429,679,100,7400,36,7.2,A,2022-08-08,2025-07-23,Retail,Closed - Fully Repaid
+430,680,195,92700,18,11.9,B,2023-02-08,2024-08-01,Manufacturing,Closed - Fully Repaid
+431,681,641,9700,12,8.2,A,2023-01-16,2024-01-11,Wholesale & Distribution,Closed - Fully Repaid
+432,682,109,81000,12,6.7,A,2026-04-30,2027-04-25,Professional Services,Active
+433,683,470,37900,24,14.9,C,2025-12-16,2027-12-06,Hospitality,Active
+434,684,185,16800,6,15.8,C,2025-02-07,2025-08-06,Hospitality,Defaulted
+435,687,441,8800,6,10.7,B,2026-02-03,2026-08-02,Construction,Active
+436,689,369,14500,18,16.3,C,2024-07-26,2026-01-17,Other Services,Closed - Fully Repaid
+437,690,36,24500,18,12.1,B,2023-08-18,2025-02-08,Manufacturing,Closed - Fully Repaid
+438,691,310,70300,18,12.0,B,2022-01-22,2023-07-16,Technology,Closed - Fully Repaid
+439,692,323,9700,6,7.3,A,2022-02-27,2022-08-26,Wholesale & Distribution,Closed - Fully Repaid
+440,693,567,33000,24,9.6,B,2024-11-25,2026-11-15,Wholesale & Distribution,Active
+441,694,97,57100,36,14.2,C,2022-03-25,2025-03-09,Transport & Logistics,Defaulted
+442,697,80,6200,18,8.1,A,2026-01-31,2027-07-25,Wholesale & Distribution,Active
+443,699,308,33000,9,8.6,A,2022-04-01,2022-12-27,Wholesale & Distribution,Closed - Fully Repaid
+444,700,81,15900,36,5.3,A,2026-06-02,2029-05-17,Technology,Active
+445,701,357,25800,18,10.9,B,2024-06-26,2025-12-18,Technology,Closed - Fully Repaid
+446,702,233,5000,24,11.1,B,2026-03-23,2028-03-12,Retail,Active
+447,703,650,18400,36,10.6,B,2026-05-17,2029-05-01,Retail,Active
+448,704,537,16000,36,9.4,A,2022-04-10,2025-03-25,Transport & Logistics,Closed - Fully Repaid
+449,705,335,14200,24,8.4,A,2024-11-02,2026-10-23,Technology,Active
+450,706,403,26000,18,12.5,B,2024-07-15,2026-01-06,Construction,Closed - Fully Repaid
+451,708,136,30800,9,14.6,C,2023-12-05,2024-08-31,Transport & Logistics,Closed - Fully Repaid
+452,710,445,53200,6,9.0,A,2026-05-22,2026-11-18,Professional Services,Active
+453,711,493,33400,12,12.9,B,2025-03-02,2026-02-25,Technology,Closed - Fully Repaid
+454,712,586,44900,24,12.5,B,2023-02-22,2025-02-11,Manufacturing,Closed - Fully Repaid
+455,713,253,7900,24,6.6,A,2023-05-29,2025-05-18,Retail,Closed - Fully Repaid
+456,715,424,38400,12,10.6,B,2024-05-24,2025-05-19,Technology,Defaulted
+457,718,150,14100,6,19.5,D,2024-07-08,2025-01-04,Wholesale & Distribution,Closed - Fully Repaid
+458,720,116,8600,24,15.5,C,2026-03-06,2028-02-24,Retail,Active
+459,721,295,25000,9,8.7,A,2022-02-12,2022-11-09,Manufacturing,Closed - Fully Repaid
+460,722,313,7600,12,9.9,B,2024-07-19,2025-07-14,Hospitality,Closed - Fully Repaid
+461,723,551,15300,6,15.0,C,2023-03-24,2023-09-20,Healthcare,Closed - Fully Repaid
+462,724,562,20600,18,12.5,C,2024-09-22,2026-03-16,Hospitality,Closed - Fully Repaid
+463,725,19,12400,18,16.6,C,2024-02-23,2025-08-16,Hospitality,Closed - Fully Repaid
+464,726,45,5000,12,14.3,C,2023-06-16,2024-06-10,Healthcare,Closed - Fully Repaid
+465,727,633,17300,12,8.0,A,2023-07-25,2024-07-19,Construction,Closed - Fully Repaid
+466,729,369,74900,36,19.5,D,2022-08-24,2025-08-08,Other Services,Defaulted
+467,734,403,13300,9,16.3,C,2026-03-13,2026-12-08,Construction,Active
+468,735,361,14700,36,7.5,B,2024-01-04,2026-12-19,Other Services,Active
+469,737,569,58500,24,10.9,B,2023-08-06,2025-07-26,Manufacturing,Closed - Fully Repaid
+470,739,628,11700,36,10.8,B,2025-07-13,2028-06-27,Wholesale & Distribution,Active
+471,740,587,5000,12,10.4,B,2022-11-15,2023-11-10,Manufacturing,Closed - Fully Repaid
+472,741,338,10200,12,13.0,B,2024-07-13,2025-07-08,Hospitality,Closed - Fully Repaid
+473,742,142,8600,6,6.8,A,2025-04-19,2025-10-16,Wholesale & Distribution,Closed - Fully Repaid
+474,743,142,5100,12,11.8,B,2023-10-09,2024-10-03,Wholesale & Distribution,Closed - Fully Repaid
+475,744,441,97400,18,20.3,D,2026-05-08,2027-10-30,Construction,Active
+476,745,326,117800,24,16.4,C,2022-06-04,2024-05-24,Retail,Closed - Fully Repaid
+477,746,189,11500,18,7.1,A,2023-10-21,2025-04-13,Other Services,Closed - Fully Repaid
+478,747,31,28700,6,10.0,B,2026-04-27,2026-10-24,Other Services,Active
+479,748,311,9300,24,9.2,A,2024-07-14,2026-07-04,Construction,Closed - Fully Repaid
+480,749,281,38200,12,8.4,A,2022-11-11,2023-11-06,Healthcare,Closed - Fully Repaid
+481,750,190,21400,24,6.0,A,2022-03-09,2024-02-27,Hospitality,Closed - Fully Repaid
+482,752,237,21500,12,7.3,A,2025-11-14,2026-11-09,Other Services,Active
+483,753,489,20100,6,8.4,A,2022-10-17,2023-04-15,Healthcare,Closed - Fully Repaid
+484,756,277,52000,6,11.9,B,2024-05-10,2024-11-06,Construction,Closed - Fully Repaid
+485,757,210,17400,12,10.1,B,2022-05-26,2023-05-21,Retail,Defaulted
+486,758,502,25700,24,5.0,A,2025-11-21,2027-11-11,Retail,Active
+487,761,550,102400,9,8.5,A,2024-12-26,2025-09-22,Construction,Closed - Fully Repaid
+488,763,532,59400,12,13.4,C,2025-01-23,2026-01-18,Other Services,Closed - Fully Repaid
+489,764,572,35700,18,12.5,C,2024-03-18,2025-09-09,Hospitality,Closed - Fully Repaid
+490,765,195,60300,18,5.0,A,2023-08-27,2025-02-17,Manufacturing,Closed - Fully Repaid
+491,766,473,49300,24,8.9,A,2022-12-18,2024-12-07,Retail,Closed - Fully Repaid
+492,767,530,11400,12,11.1,B,2022-11-01,2023-10-27,Manufacturing,Closed - Fully Repaid
+493,768,93,22000,6,14.6,C,2026-01-25,2026-07-24,Manufacturing,Closed - Fully Repaid
+494,769,560,11800,24,9.6,A,2022-10-14,2024-10-03,Wholesale & Distribution,Closed - Fully Repaid
+495,770,26,15800,9,8.7,A,2023-01-18,2023-10-15,Wholesale & Distribution,Closed - Fully Repaid
+496,771,466,19100,36,12.8,B,2022-07-21,2025-07-05,Other Services,Closed - Fully Repaid
+497,772,168,39600,36,9.2,B,2026-01-14,2028-12-29,Manufacturing,Active
+498,773,461,57300,6,14.9,C,2025-08-05,2026-02-01,Retail,Closed - Fully Repaid
+499,774,394,29200,12,6.0,A,2026-02-11,2027-02-06,Transport & Logistics,Active
+500,780,260,31800,6,10.6,B,2022-02-12,2022-08-11,Wholesale & Distribution,Closed - Fully Repaid
+501,782,603,9000,24,10.6,B,2025-09-24,2027-09-14,Technology,Active
+502,783,82,41200,18,11.7,B,2025-05-24,2026-11-15,Manufacturing,Active
+503,784,285,34200,12,15.0,C,2025-07-09,2026-07-04,Retail,Closed - Fully Repaid
+504,785,51,24800,36,8.6,A,2023-01-26,2026-01-10,Professional Services,Closed - Fully Repaid
+505,789,610,39500,24,8.7,A,2025-03-24,2027-03-14,Wholesale & Distribution,Active
+506,792,564,23300,18,10.5,A,2022-05-19,2023-11-10,Other Services,Closed - Fully Repaid
+507,793,282,57100,12,10.5,B,2023-11-20,2024-11-14,Hospitality,Closed - Fully Repaid
+508,794,215,16100,18,13.8,C,2025-06-19,2026-12-11,Hospitality,Active
+509,796,620,27200,12,15.2,C,2026-01-01,2026-12-27,Manufacturing,Active
+510,797,266,33700,24,6.9,A,2024-12-27,2026-12-17,Other Services,Active
+511,798,133,51300,36,9.7,A,2025-06-25,2028-06-09,Manufacturing,Active
+512,799,648,13900,9,7.6,A,2024-10-24,2025-07-21,Hospitality,Closed - Fully Repaid
+513,800,239,18400,36,10.2,B,2025-12-27,2028-12-11,Professional Services,Active
+514,801,122,10600,9,7.3,A,2022-03-09,2022-12-04,Technology,Closed - Fully Repaid
+515,804,207,7700,18,11.8,B,2025-12-02,2027-05-26,Other Services,Defaulted
+516,805,316,49500,36,7.7,A,2023-09-15,2026-08-30,Technology,Active
+517,806,117,139600,12,10.1,B,2025-11-16,2026-11-11,Technology,Active
+518,809,140,32800,24,16.9,C,2024-09-26,2026-09-16,Wholesale & Distribution,Active
+519,810,344,5000,24,6.9,A,2024-08-16,2026-08-06,Wholesale & Distribution,Active
+520,811,58,5000,24,7.9,A,2024-12-16,2026-12-06,Retail,Active
+521,812,324,20000,12,15.7,C,2025-02-17,2026-02-12,Construction,Closed - Fully Repaid
+522,813,340,16400,9,12.9,C,2024-01-02,2024-09-28,Other Services,Closed - Fully Repaid
+523,815,585,9900,9,11.5,B,2025-06-06,2026-03-03,Manufacturing,Closed - Fully Repaid
+524,817,424,13800,18,6.6,A,2022-07-04,2023-12-26,Technology,Closed - Fully Repaid
+525,818,463,15400,12,11.9,B,2023-09-21,2024-09-15,Hospitality,Defaulted
+526,820,455,21600,36,6.7,A,2024-11-11,2027-10-27,Transport & Logistics,Active
+527,821,158,11500,18,11.7,B,2023-02-04,2024-07-28,Wholesale & Distribution,Closed - Fully Repaid
+528,822,537,22300,12,9.2,A,2023-10-04,2024-09-28,Transport & Logistics,Closed - Fully Repaid
+529,826,90,8200,12,8.9,A,2023-11-17,2024-11-11,Manufacturing,Closed - Fully Repaid
+530,829,294,28400,9,11.2,B,2023-08-08,2024-05-04,Manufacturing,Closed - Fully Repaid
+531,830,121,62500,9,14.6,C,2023-07-22,2024-04-17,Professional Services,Closed - Fully Repaid
+532,831,16,27100,9,7.2,A,2025-07-02,2026-03-29,Professional Services,Closed - Fully Repaid
+533,832,556,17000,6,12.7,B,2023-12-26,2024-06-23,Transport & Logistics,Closed - Fully Repaid
+534,833,291,9900,12,10.1,B,2025-03-25,2026-03-20,Manufacturing,Closed - Fully Repaid
+535,835,483,10800,18,18.7,D,2025-10-26,2027-04-19,Transport & Logistics,Active
+536,836,89,5000,18,11.7,B,2024-06-09,2025-12-01,Manufacturing,Closed - Fully Repaid
+537,838,632,23800,36,9.9,B,2024-01-17,2027-01-01,Wholesale & Distribution,Active
+538,840,582,8500,9,9.8,B,2022-10-11,2023-07-08,Wholesale & Distribution,Closed - Fully Repaid
+539,841,480,21200,12,13.2,C,2022-08-01,2023-07-27,Hospitality,Defaulted
+540,842,477,56200,6,10.3,B,2024-08-27,2025-02-23,Construction,Defaulted
+541,844,339,14400,12,10.8,B,2023-11-01,2024-10-26,Retail,Closed - Fully Repaid
+542,845,487,10100,9,8.2,A,2022-09-02,2023-05-30,Transport & Logistics,Closed - Fully Repaid
+543,846,290,29800,36,12.0,B,2026-05-03,2029-04-17,Other Services,Active
+544,847,521,13500,6,15.5,C,2022-08-15,2023-02-11,Other Services,Closed - Fully Repaid
+545,849,546,52700,6,7.7,A,2024-08-10,2025-02-06,Healthcare,Closed - Fully Repaid
+546,850,636,7000,24,14.7,C,2023-05-26,2025-05-15,Retail,Defaulted
+547,851,68,62100,6,15.5,C,2023-12-14,2024-06-11,Transport & Logistics,Closed - Fully Repaid
+548,853,558,12300,12,21.4,D,2025-12-07,2026-12-02,Transport & Logistics,Defaulted
+549,855,118,16400,18,15.1,C,2025-05-04,2026-10-26,Hospitality,Active
+550,856,100,82700,9,14.3,C,2024-07-09,2025-04-05,Retail,Closed - Fully Repaid
+551,857,613,7200,24,9.7,B,2022-08-22,2024-08-11,Manufacturing,Closed - Fully Repaid
+552,858,336,6800,6,9.2,B,2024-10-15,2025-04-13,Retail,Closed - Fully Repaid
+553,860,151,18800,36,11.7,B,2025-09-29,2028-09-13,Transport & Logistics,Active
+554,861,400,5000,24,8.6,A,2025-06-23,2027-06-13,Professional Services,Active
+555,864,131,35100,18,11.6,B,2023-09-07,2025-02-28,Construction,Closed - Fully Repaid
+556,866,32,38900,9,7.7,A,2023-05-08,2024-02-02,Retail,Closed - Fully Repaid
+557,867,641,14100,6,12.6,B,2023-10-26,2024-04-23,Wholesale & Distribution,Closed - Fully Repaid
+558,868,446,10400,12,10.3,B,2025-01-27,2026-01-22,Healthcare,Closed - Fully Repaid
+559,869,143,63600,36,9.0,A,2023-02-09,2026-01-24,Other Services,Closed - Fully Repaid
+560,871,129,49400,36,19.9,D,2022-10-18,2025-10-02,Technology,Closed - Fully Repaid
+561,873,87,47100,18,10.2,B,2022-10-18,2024-04-10,Wholesale & Distribution,Closed - Fully Repaid
+562,874,619,26400,9,11.6,B,2024-05-31,2025-02-25,Retail,Closed - Fully Repaid
+563,876,191,31900,9,11.4,B,2024-05-30,2025-02-24,Healthcare,Closed - Fully Repaid
+564,879,378,59800,12,11.3,B,2022-09-03,2023-08-29,Other Services,Closed - Fully Repaid
+565,881,477,13700,18,11.0,B,2024-12-08,2026-06-01,Construction,Closed - Fully Repaid
+566,883,649,17600,24,7.9,A,2025-01-17,2027-01-07,Wholesale & Distribution,Active
+567,885,525,13800,18,10.8,A,2024-08-25,2026-02-16,Transport & Logistics,Closed - Fully Repaid
+568,886,362,18200,12,16.3,C,2023-09-02,2024-08-27,Hospitality,Closed - Fully Repaid
+569,887,612,12300,12,8.8,A,2026-03-29,2027-03-24,Technology,Active
+570,888,267,40700,18,8.0,A,2022-05-21,2023-11-12,Healthcare,Closed - Fully Repaid
+571,890,640,61900,36,28.1,E,2022-03-03,2025-02-15,Retail,Defaulted
+572,892,631,25700,12,15.5,C,2023-08-06,2024-07-31,Hospitality,Defaulted
+573,893,115,34700,12,7.9,A,2025-06-02,2026-05-28,Manufacturing,Closed - Fully Repaid
+574,894,155,81800,36,19.5,D,2025-09-28,2028-09-12,Retail,Active
+575,895,268,26800,12,7.8,A,2026-06-02,2027-05-28,Wholesale & Distribution,Active
+576,897,158,5700,36,5.0,A,2024-10-20,2027-10-05,Wholesale & Distribution,Active
+577,900,119,29400,6,11.2,B,2022-04-30,2022-10-27,Manufacturing,Closed - Fully Repaid
+578,902,389,35400,36,10.3,B,2025-11-09,2028-10-24,Construction,Active
+579,904,392,7200,12,9.8,A,2025-11-01,2026-10-27,Retail,Active
+580,910,11,41800,18,14.9,C,2025-10-16,2027-04-09,Retail,Active
+581,911,422,8800,36,6.5,A,2022-08-03,2025-07-18,Technology,Closed - Fully Repaid
+582,913,25,21600,36,7.8,A,2025-07-05,2028-06-19,Healthcare,Active
+583,916,190,209300,24,13.6,C,2022-08-22,2024-08-11,Hospitality,Closed - Fully Repaid
+584,920,392,18200,18,11.5,B,2024-03-09,2025-08-31,Retail,Closed - Fully Repaid
+585,921,272,10300,6,8.2,A,2023-01-12,2023-07-11,Transport & Logistics,Closed - Fully Repaid
+586,922,625,13300,12,12.0,B,2024-03-27,2025-03-22,Technology,Closed - Fully Repaid
+587,923,148,8500,6,10.0,B,2025-01-19,2025-07-18,Professional Services,Closed - Fully Repaid
+588,924,109,12500,12,7.9,A,2024-06-27,2025-06-22,Professional Services,Closed - Fully Repaid
+589,926,20,5000,9,9.3,B,2024-10-29,2025-07-26,Professional Services,Closed - Fully Repaid
+590,927,39,36600,36,15.7,C,2025-09-30,2028-09-14,Construction,Active
+591,928,338,5000,36,20.5,D,2024-03-24,2027-03-09,Hospitality,Defaulted
+592,929,503,43800,6,8.5,A,2024-09-24,2025-03-23,Technology,Closed - Fully Repaid
+593,930,72,16200,6,10.9,B,2025-01-21,2025-07-20,Other Services,Closed - Fully Repaid
+594,932,311,9600,18,11.4,B,2024-04-15,2025-10-07,Construction,Defaulted
+595,934,297,11800,12,12.8,B,2025-09-01,2026-08-27,Transport & Logistics,Active
+596,935,394,20900,6,7.6,A,2025-10-01,2026-03-30,Transport & Logistics,Closed - Fully Repaid
+597,936,110,65200,36,11.1,B,2025-07-25,2028-07-09,Technology,Active
+598,939,399,18100,24,6.6,A,2022-05-24,2024-05-13,Transport & Logistics,Closed - Fully Repaid
+599,941,38,47400,12,13.9,C,2023-12-10,2024-12-04,Wholesale & Distribution,Closed - Fully Repaid
+600,942,44,9200,24,11.0,B,2024-04-27,2026-04-17,Wholesale & Distribution,Closed - Fully Repaid
+601,944,153,22100,36,9.2,A,2026-03-05,2029-02-17,Healthcare,Active
+602,945,145,20200,18,7.6,A,2024-10-09,2026-04-02,Construction,Closed - Fully Repaid
+603,948,468,28300,6,7.6,A,2025-06-16,2025-12-13,Transport & Logistics,Closed - Fully Repaid
+604,950,65,26800,36,10.4,B,2023-03-07,2026-02-19,Retail,Closed - Fully Repaid

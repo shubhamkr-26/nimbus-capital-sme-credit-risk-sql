@@ -1,0 +1,951 @@
+application_id,customer_id,application_date,requested_amount_gbp,loan_purpose,credit_score,dti_pct,decision,decision_date,decline_reason
+1,475,2025-10-11,19100,Refinance Existing Debt,668,42.4,Withdrawn,2025-10-18,
+2,389,2023-04-16,10700,Equipment Finance,635,56.0,Approved,2023-04-22,
+3,283,2023-01-22,52500,Working Capital,706,26.1,Declined,2023-02-04,Failed fraud/KYC check
+4,33,2025-09-14,42400,Working Capital,722,36.4,Approved,2025-09-27,
+5,247,2023-02-27,22200,Working Capital,784,47.7,Approved,2023-03-09,
+6,458,2025-05-09,17300,Equipment Finance,598,16.2,Declined,2025-05-10,Existing arrears with lender
+7,46,2024-04-03,23000,Equipment Finance,658,32.2,Approved,2024-04-12,
+8,58,2022-10-14,32500,Equipment Finance,723,39.0,Approved,2022-10-19,
+9,590,2023-10-16,10400,Bridging Finance,707,5.6,Approved,2023-10-29,
+10,329,2023-05-01,35600,Bridging Finance,708,14.3,Approved,2023-05-04,
+11,534,2023-03-29,18600,Working Capital,824,53.3,Approved,2023-04-03,
+12,571,2025-04-26,16800,Bridging Finance,816,26.1,Withdrawn,2025-04-29,
+13,438,2025-02-12,16100,Bridging Finance,660,32.0,Approved,2025-02-18,
+14,391,2026-05-29,22100,Inventory Purchase,731,31.8,Approved,2026-06-10,
+15,419,2022-11-02,47100,Refinance Existing Debt,706,76.6,Approved,2022-11-05,
+16,485,2023-05-09,46500,Bridging Finance,582,5.0,Declined,2023-05-23,Low time trading
+17,148,2024-08-06,8600,Inventory Purchase,622,23.7,Declined,2024-08-13,Insufficient turnover
+18,571,2024-12-21,40400,Business Expansion,569,30.2,Approved,2024-12-25,
+19,209,2023-11-08,14200,Business Expansion,638,5.0,Declined,2023-11-22,Sector risk appetite exceeded
+20,95,2025-01-01,25500,Working Capital,730,14.7,Approved,2025-01-05,
+21,275,2024-02-12,24200,Working Capital,726,30.6,Approved,2024-02-22,
+22,75,2023-01-21,19400,Bridging Finance,634,55.6,Declined,2023-02-02,Insufficient turnover
+23,573,2023-03-21,15400,Business Expansion,685,24.2,Approved,2023-04-04,
+24,311,2022-02-01,86600,Bridging Finance,604,42.1,Approved,2022-02-05,
+25,121,2026-03-10,71500,Bridging Finance,618,8.1,Declined,2026-03-14,Sector risk appetite exceeded
+26,619,2025-12-12,50600,Refinance Existing Debt,685,28.7,Approved,2025-12-16,
+27,330,2026-05-08,37900,Refinance Existing Debt,612,90.5,Approved,2026-05-16,
+28,368,2023-09-24,13600,Inventory Purchase,673,67.4,Approved,2023-10-03,
+29,478,2022-07-21,62400,Inventory Purchase,723,51.3,Approved,2022-08-02,
+30,328,2023-02-21,12100,Working Capital,824,30.2,Approved,2023-02-28,
+31,577,2023-03-30,110300,Business Expansion,759,18.6,Approved,2023-03-31,
+32,567,2025-04-11,25500,Business Expansion,717,31.0,Approved,2025-04-18,
+33,157,2023-02-06,57500,Equipment Finance,591,19.4,Declined,2023-02-16,Sector risk appetite exceeded
+34,512,2025-02-01,33800,Business Expansion,650,16.4,Declined,2025-02-07,Failed fraud/KYC check
+35,501,2026-01-21,48900,Inventory Purchase,804,38.9,Approved,2026-01-29,
+36,173,2026-02-09,73200,Bridging Finance,668,10.3,Declined,2026-02-12,Adverse credit history
+37,560,2024-09-27,63700,Bridging Finance,675,32.8,Approved,2024-10-06,
+38,61,2024-12-09,124500,Working Capital,769,29.3,Approved,2024-12-23,
+39,50,2026-04-15,23100,Bridging Finance,639,56.3,Approved,2026-04-18,
+40,237,2022-05-20,33100,Equipment Finance,730,57.9,Approved,2022-05-21,
+41,518,2024-07-22,16400,Bridging Finance,717,66.4,Approved,2024-08-01,
+42,632,2024-09-16,5000,Refinance Existing Debt,644,20.3,Declined,2024-09-17,Insufficient affordability
+43,565,2024-04-22,18500,Bridging Finance,830,21.2,Approved,2024-05-01,
+44,282,2025-01-02,42300,Bridging Finance,662,57.4,Declined,2025-01-11,Insufficient affordability
+45,441,2023-01-03,19300,Refinance Existing Debt,737,34.1,Approved,2023-01-05,
+46,153,2023-05-09,79700,Business Expansion,743,21.9,Approved,2023-05-18,
+47,363,2023-07-02,37400,Business Expansion,714,50.6,Approved,2023-07-04,
+48,416,2024-07-29,7800,Equipment Finance,781,43.4,Approved,2024-08-10,
+49,308,2025-11-01,14400,Bridging Finance,727,26.5,Declined,2025-11-12,Insufficient affordability
+50,33,2022-07-11,22400,Refinance Existing Debt,730,56.3,Approved,2022-07-18,
+51,488,2022-04-25,26700,Equipment Finance,724,66.6,Approved,2022-05-07,
+52,85,2024-10-20,5400,Business Expansion,830,41.3,Approved,2024-10-31,
+53,580,2022-07-15,61800,Equipment Finance,750,44.8,Declined,2022-07-19,Insufficient affordability
+54,581,2024-08-31,8300,Bridging Finance,732,37.9,Approved,2024-09-02,
+55,288,2025-01-17,13800,Equipment Finance,676,28.9,Approved,2025-01-18,
+56,323,2022-02-02,30200,Bridging Finance,745,63.1,Declined,2022-02-05,Insufficient turnover
+57,408,2022-06-07,57400,Equipment Finance,618,41.7,Approved,2022-06-17,
+58,581,2024-03-07,22300,Inventory Purchase,636,37.9,Declined,2024-03-13,Insufficient turnover
+59,144,2025-11-12,20000,Business Expansion,620,49.2,Declined,2025-11-24,Insufficient turnover
+60,55,2022-07-20,15500,Working Capital,728,21.7,Approved,2022-08-03,
+61,349,2025-05-24,87700,Inventory Purchase,737,42.6,Approved,2025-06-03,
+62,335,2022-03-02,46400,Inventory Purchase,667,32.6,Withdrawn,2022-03-15,
+63,503,2023-04-13,6500,Equipment Finance,609,7.3,Declined,2023-04-20,Sector risk appetite exceeded
+64,600,2025-09-15,170500,Refinance Existing Debt,786,34.7,Approved,2025-09-28,
+65,303,2023-05-20,75600,Equipment Finance,634,49.1,Declined,2023-05-25,Insufficient affordability
+66,390,2025-12-28,57900,Bridging Finance,830,49.4,Approved,2025-12-31,
+67,399,2023-10-11,41100,Working Capital,754,48.3,Approved,2023-10-13,
+68,316,2024-06-29,22000,Working Capital,677,19.3,Approved,2024-07-04,
+69,136,2022-06-28,38400,Refinance Existing Debt,664,31.0,Approved,2022-07-06,
+70,569,2024-11-15,71800,Working Capital,771,34.5,Approved,2024-11-16,
+71,363,2025-02-09,12400,Business Expansion,592,35.3,Approved,2025-02-19,
+72,395,2022-01-26,20000,Working Capital,579,28.7,Declined,2022-02-08,Sector risk appetite exceeded
+73,573,2023-05-13,9700,Bridging Finance,800,51.1,Approved,2023-05-16,
+74,390,2022-12-14,35100,Business Expansion,830,40.0,Approved,2022-12-19,
+75,505,2022-10-26,16400,Business Expansion,685,17.5,Approved,2022-11-02,
+76,432,2023-09-06,75700,Business Expansion,788,66.4,Approved,2023-09-08,
+77,258,2023-05-21,24700,Refinance Existing Debt,638,26.4,Declined,2023-05-31,Sector risk appetite exceeded
+78,201,2024-07-26,19600,Working Capital,563,41.8,Approved,2024-07-31,
+79,406,2023-11-12,33200,Business Expansion,685,7.8,Declined,2023-11-25,Sector risk appetite exceeded
+80,451,2023-11-17,5000,Bridging Finance,643,25.3,Approved,2023-12-01,
+81,609,2022-10-06,83200,Bridging Finance,678,89.3,Approved,2022-10-16,
+82,206,2024-09-08,32000,Business Expansion,659,24.7,Approved,2024-09-15,
+83,299,2026-02-14,40700,Equipment Finance,629,43.5,Declined,2026-02-24,Sector risk appetite exceeded
+84,334,2024-02-10,18700,Inventory Purchase,803,25.1,Approved,2024-02-23,
+85,374,2022-08-22,18400,Refinance Existing Debt,605,29.4,Declined,2022-09-01,Adverse credit history
+86,185,2025-10-28,11600,Bridging Finance,704,70.6,Approved,2025-10-29,
+87,473,2025-12-21,21700,Business Expansion,797,35.6,Approved,2026-01-03,
+88,71,2024-04-17,44700,Business Expansion,668,5.0,Declined,2024-04-28,Adverse credit history
+89,248,2023-06-02,23200,Inventory Purchase,783,21.5,Approved,2023-06-14,
+90,387,2022-06-01,14400,Inventory Purchase,709,15.0,Approved,2022-06-11,
+91,597,2024-03-31,27900,Bridging Finance,784,12.1,Approved,2024-04-14,
+92,429,2025-01-18,21400,Bridging Finance,576,54.6,Approved,2025-01-24,
+93,550,2025-05-01,12200,Equipment Finance,561,68.2,Declined,2025-05-03,Insufficient affordability
+94,364,2022-12-07,55200,Bridging Finance,638,36.1,Declined,2022-12-17,Insufficient affordability
+95,410,2026-03-22,31000,Inventory Purchase,636,25.1,Approved,2026-04-04,
+96,109,2022-01-22,16400,Refinance Existing Debt,776,28.2,Approved,2022-01-26,
+97,532,2025-02-16,9300,Inventory Purchase,634,36.3,Declined,2025-02-20,Insufficient turnover
+98,384,2024-03-12,45400,Bridging Finance,482,41.5,Declined,2024-03-22,Failed fraud/KYC check
+99,513,2022-11-05,36100,Working Capital,508,18.9,Declined,2022-11-13,Insufficient affordability
+100,303,2024-05-01,12300,Bridging Finance,830,45.9,Declined,2024-05-03,Insufficient affordability
+101,146,2023-12-15,13100,Equipment Finance,678,52.8,Approved,2023-12-23,
+102,534,2024-09-16,10300,Inventory Purchase,650,27.8,Approved,2024-09-18,
+103,464,2023-10-16,28500,Bridging Finance,692,86.1,Approved,2023-10-17,
+104,118,2022-02-16,6300,Bridging Finance,659,44.4,Declined,2022-02-18,Failed fraud/KYC check
+105,169,2026-02-25,19100,Refinance Existing Debt,773,35.5,Approved,2026-02-28,
+106,164,2023-11-09,12100,Equipment Finance,830,43.4,Approved,2023-11-17,
+107,415,2025-07-13,24100,Bridging Finance,683,36.6,Approved,2025-07-24,
+108,443,2024-03-21,12900,Equipment Finance,602,48.8,Approved,2024-03-31,
+109,461,2025-04-27,15400,Bridging Finance,830,58.9,Approved,2025-04-28,
+110,220,2023-02-26,43600,Working Capital,799,37.8,Approved,2023-03-10,
+111,592,2022-07-28,13200,Equipment Finance,737,25.7,Withdrawn,2022-08-06,
+112,375,2023-10-30,15900,Business Expansion,739,43.5,Approved,2023-11-01,
+113,502,2024-12-16,114700,Inventory Purchase,615,47.6,Declined,2024-12-26,Low time trading
+114,626,2024-03-14,68200,Inventory Purchase,647,24.8,Declined,2024-03-20,Low time trading
+115,633,2022-12-20,9400,Business Expansion,684,54.3,Withdrawn,2023-01-01,
+116,630,2025-04-23,48500,Business Expansion,732,33.8,Approved,2025-04-26,
+117,121,2023-05-04,35000,Business Expansion,810,55.4,Approved,2023-05-07,
+118,145,2024-11-12,16600,Equipment Finance,696,49.3,Approved,2024-11-22,
+119,589,2024-02-25,25200,Bridging Finance,738,29.0,Approved,2024-03-04,
+120,551,2025-11-21,54800,Equipment Finance,800,13.9,Declined,2025-11-30,Adverse credit history
+121,502,2023-08-15,5000,Inventory Purchase,785,38.2,Approved,2023-08-21,
+122,635,2022-04-20,21600,Equipment Finance,682,38.1,Declined,2022-04-28,Insufficient affordability
+123,200,2024-02-26,43200,Inventory Purchase,621,26.1,Declined,2024-03-08,Insufficient turnover
+124,419,2025-11-03,16400,Inventory Purchase,714,45.6,Approved,2025-11-15,
+125,501,2022-12-09,80200,Equipment Finance,686,18.0,Approved,2022-12-10,
+126,300,2022-03-08,74400,Business Expansion,662,61.2,Approved,2022-03-17,
+127,173,2026-05-18,30400,Inventory Purchase,799,21.4,Approved,2026-05-30,
+128,563,2024-11-12,28600,Business Expansion,701,22.5,Approved,2024-11-14,
+129,557,2024-01-22,15200,Bridging Finance,609,44.9,Declined,2024-01-23,Existing arrears with lender
+130,452,2025-01-23,17900,Working Capital,720,37.3,Approved,2025-01-30,
+131,254,2023-09-02,44200,Business Expansion,750,26.5,Declined,2023-09-10,Insufficient affordability
+132,357,2022-06-28,103900,Equipment Finance,601,31.4,Declined,2022-07-11,Insufficient affordability
+133,215,2026-02-19,33200,Bridging Finance,584,36.0,Declined,2026-03-05,Low time trading
+134,625,2025-07-19,32600,Equipment Finance,717,34.2,Approved,2025-07-29,
+135,212,2023-02-28,30600,Business Expansion,704,74.9,Approved,2023-03-10,
+136,546,2023-07-30,100700,Business Expansion,709,31.6,Approved,2023-08-02,
+137,300,2023-08-16,53400,Refinance Existing Debt,676,23.4,Approved,2023-08-30,
+138,98,2022-10-05,43400,Working Capital,671,5.0,Declined,2022-10-12,Existing arrears with lender
+139,284,2025-09-05,28700,Equipment Finance,635,48.8,Approved,2025-09-19,
+140,256,2022-10-27,15500,Equipment Finance,720,34.2,Approved,2022-11-10,
+141,403,2024-09-29,39800,Business Expansion,730,40.4,Approved,2024-10-10,
+142,643,2024-04-28,52500,Bridging Finance,716,27.3,Approved,2024-04-30,
+143,96,2024-04-05,29500,Bridging Finance,672,44.8,Approved,2024-04-10,
+144,378,2024-07-20,16700,Working Capital,830,31.6,Declined,2024-07-30,Low time trading
+145,96,2026-02-05,41800,Bridging Finance,711,28.9,Declined,2026-02-16,Failed fraud/KYC check
+146,367,2022-05-10,9400,Inventory Purchase,582,20.2,Declined,2022-05-14,Sector risk appetite exceeded
+147,217,2024-10-10,20300,Business Expansion,763,78.9,Approved,2024-10-24,
+148,346,2025-01-25,55800,Inventory Purchase,679,41.5,Approved,2025-02-04,
+149,352,2025-10-29,48100,Bridging Finance,634,38.6,Declined,2025-10-31,Insufficient affordability
+150,471,2022-02-03,49100,Equipment Finance,733,39.7,Approved,2022-02-17,
+151,452,2024-07-23,13100,Equipment Finance,503,42.9,Approved,2024-07-30,
+152,136,2025-08-24,66100,Working Capital,539,46.9,Declined,2025-08-29,Existing arrears with lender
+153,370,2023-05-28,80000,Bridging Finance,676,56.7,Approved,2023-06-08,
+154,170,2022-04-17,39900,Bridging Finance,807,44.7,Approved,2022-04-22,
+155,240,2024-05-29,18100,Working Capital,715,11.0,Approved,2024-06-10,
+156,2,2023-03-14,19100,Refinance Existing Debt,661,50.7,Approved,2023-03-17,
+157,232,2024-11-29,22800,Working Capital,701,56.3,Approved,2024-11-30,
+158,352,2022-09-04,25700,Equipment Finance,830,25.7,Declined,2022-09-16,Sector risk appetite exceeded
+159,490,2022-05-26,13500,Bridging Finance,634,14.4,Approved,2022-05-28,
+160,105,2022-07-31,12700,Equipment Finance,698,32.8,Approved,2022-08-05,
+161,392,2026-05-04,6600,Bridging Finance,588,38.8,Declined,2026-05-07,Existing arrears with lender
+162,147,2022-05-21,6900,Refinance Existing Debt,748,34.4,Approved,2022-05-22,
+163,169,2024-06-20,28400,Bridging Finance,683,24.9,Approved,2024-06-24,
+164,156,2024-04-23,24100,Equipment Finance,796,7.6,Approved,2024-05-01,
+165,89,2022-07-25,26100,Refinance Existing Debt,684,42.8,Approved,2022-07-27,
+166,394,2023-12-21,11700,Equipment Finance,647,33.2,Declined,2024-01-03,Low time trading
+167,254,2023-07-22,100800,Refinance Existing Debt,787,33.6,Approved,2023-07-26,
+168,616,2025-05-13,6600,Bridging Finance,675,26.8,Declined,2025-05-26,Low time trading
+169,28,2025-09-10,27300,Refinance Existing Debt,546,14.6,Declined,2025-09-19,Adverse credit history
+170,522,2023-01-22,45100,Bridging Finance,713,16.4,Withdrawn,2023-01-27,
+171,56,2026-05-25,80000,Inventory Purchase,667,40.9,Declined,2026-06-02,Adverse credit history
+172,116,2023-05-09,10800,Working Capital,768,35.6,Approved,2023-05-19,
+173,541,2022-01-25,18600,Inventory Purchase,539,27.8,Declined,2022-01-28,Low time trading
+174,583,2024-05-11,23400,Equipment Finance,628,34.7,Approved,2024-05-22,
+175,483,2026-04-27,25200,Working Capital,663,27.8,Approved,2026-05-07,
+176,15,2023-06-21,68100,Inventory Purchase,736,14.0,Approved,2023-06-22,
+177,519,2023-08-10,38800,Inventory Purchase,700,33.5,Approved,2023-08-19,
+178,434,2025-12-08,27700,Refinance Existing Debt,709,64.1,Approved,2025-12-19,
+179,551,2025-06-15,8800,Business Expansion,655,28.3,Approved,2025-06-17,
+180,81,2024-11-13,18600,Refinance Existing Debt,727,29.3,Declined,2024-11-16,Existing arrears with lender
+181,335,2024-03-11,14200,Bridging Finance,687,5.8,Withdrawn,2024-03-24,
+182,68,2023-09-28,9700,Equipment Finance,710,41.1,Approved,2023-10-10,
+183,60,2023-05-16,47800,Working Capital,777,31.9,Approved,2023-05-23,
+184,465,2025-06-07,91100,Bridging Finance,734,25.3,Approved,2025-06-12,
+185,180,2022-09-02,49000,Bridging Finance,635,36.6,Approved,2022-09-05,
+186,12,2022-12-02,18000,Refinance Existing Debt,653,61.5,Approved,2022-12-08,
+187,530,2026-05-23,19800,Equipment Finance,734,37.0,Withdrawn,2026-05-28,
+188,381,2022-09-17,5400,Business Expansion,774,32.8,Approved,2022-10-01,
+189,121,2026-04-29,50300,Inventory Purchase,819,7.5,Declined,2026-05-12,Low time trading
+190,279,2024-12-08,15900,Refinance Existing Debt,742,27.0,Approved,2024-12-20,
+191,643,2022-06-07,17200,Working Capital,587,41.3,Declined,2022-06-13,Insufficient turnover
+192,512,2025-03-06,67300,Business Expansion,758,46.5,Approved,2025-03-09,
+193,106,2025-03-21,5700,Bridging Finance,638,35.0,Declined,2025-03-25,Insufficient affordability
+194,522,2022-01-06,80200,Working Capital,615,71.7,Approved,2022-01-20,
+195,251,2022-04-05,21600,Equipment Finance,611,28.7,Declined,2022-04-08,Sector risk appetite exceeded
+196,37,2025-02-06,30900,Bridging Finance,678,33.1,Declined,2025-02-18,Failed fraud/KYC check
+197,430,2023-04-05,34100,Bridging Finance,665,33.0,Approved,2023-04-12,
+198,328,2023-07-10,20200,Working Capital,708,24.2,Declined,2023-07-16,Insufficient turnover
+199,515,2025-10-10,17900,Refinance Existing Debt,676,42.7,Declined,2025-10-14,Adverse credit history
+200,48,2024-04-01,17400,Business Expansion,830,36.9,Approved,2024-04-09,
+201,319,2023-11-02,56300,Working Capital,761,21.0,Approved,2023-11-10,
+202,378,2023-02-15,31500,Business Expansion,737,33.4,Approved,2023-02-28,
+203,638,2023-05-12,8500,Equipment Finance,575,17.2,Declined,2023-05-20,Insufficient turnover
+204,560,2026-04-07,131300,Working Capital,710,64.0,Approved,2026-04-10,
+205,420,2022-02-18,5200,Bridging Finance,754,31.9,Approved,2022-02-24,
+206,10,2023-11-18,13400,Inventory Purchase,653,19.7,Approved,2023-11-29,
+207,315,2022-08-01,5000,Inventory Purchase,687,26.5,Approved,2022-08-05,
+208,504,2022-05-03,26700,Business Expansion,766,18.9,Declined,2022-05-15,Adverse credit history
+209,96,2022-03-31,5000,Inventory Purchase,830,20.1,Declined,2022-04-09,Existing arrears with lender
+210,382,2024-07-27,105500,Working Capital,682,38.6,Declined,2024-08-06,Insufficient affordability
+211,518,2022-10-01,15200,Refinance Existing Debt,585,55.2,Declined,2022-10-03,Sector risk appetite exceeded
+212,582,2022-05-08,6600,Equipment Finance,697,78.4,Approved,2022-05-11,
+213,299,2023-06-19,52500,Inventory Purchase,723,46.2,Withdrawn,2023-07-02,
+214,335,2023-10-14,16100,Working Capital,704,33.7,Approved,2023-10-18,
+215,208,2022-10-06,36200,Working Capital,733,28.4,Approved,2022-10-16,
+216,160,2022-08-05,21500,Business Expansion,700,28.5,Approved,2022-08-13,
+217,417,2022-09-05,5300,Equipment Finance,808,25.7,Approved,2022-09-18,
+218,463,2023-09-24,13100,Working Capital,755,31.1,Approved,2023-10-08,
+219,93,2022-11-19,5000,Bridging Finance,658,52.8,Declined,2022-12-03,Low time trading
+220,618,2022-03-24,26300,Business Expansion,830,66.1,Approved,2022-04-07,
+221,152,2022-07-06,33400,Inventory Purchase,673,57.0,Approved,2022-07-12,
+222,526,2022-04-11,23700,Equipment Finance,721,62.8,Approved,2022-04-16,
+223,32,2024-04-08,18800,Refinance Existing Debt,668,37.6,Declined,2024-04-20,Insufficient turnover
+224,256,2022-07-13,5000,Equipment Finance,791,32.9,Approved,2022-07-26,
+225,125,2022-01-25,21700,Equipment Finance,741,49.3,Approved,2022-02-07,
+226,134,2023-02-10,47000,Bridging Finance,671,59.6,Declined,2023-02-21,Low time trading
+227,87,2025-04-07,10100,Working Capital,630,43.2,Declined,2025-04-09,Existing arrears with lender
+228,67,2023-02-09,43900,Equipment Finance,600,28.2,Declined,2023-02-22,Sector risk appetite exceeded
+229,95,2023-11-11,39300,Working Capital,772,49.1,Approved,2023-11-19,
+230,173,2025-03-21,31100,Inventory Purchase,763,19.0,Approved,2025-04-02,
+231,509,2022-03-02,57000,Equipment Finance,788,32.4,Approved,2022-03-09,
+232,363,2023-03-16,51800,Inventory Purchase,731,44.3,Declined,2023-03-21,Low time trading
+233,153,2022-03-12,19300,Equipment Finance,720,15.2,Approved,2022-03-22,
+234,303,2024-10-18,19600,Inventory Purchase,620,32.3,Withdrawn,2024-10-27,
+235,63,2022-06-29,5000,Inventory Purchase,645,21.3,Approved,2022-07-02,
+236,205,2025-08-09,11500,Bridging Finance,707,45.5,Declined,2025-08-13,Insufficient turnover
+237,557,2022-02-09,6100,Business Expansion,747,41.7,Declined,2022-02-21,Existing arrears with lender
+238,492,2025-01-20,10400,Refinance Existing Debt,649,24.6,Declined,2025-01-30,Low time trading
+239,330,2024-03-06,17800,Business Expansion,720,46.5,Approved,2024-03-07,
+240,612,2023-03-25,8200,Business Expansion,568,37.9,Approved,2023-04-07,
+241,60,2024-08-24,65400,Refinance Existing Debt,687,56.8,Approved,2024-09-06,
+242,239,2022-11-23,25500,Equipment Finance,609,5.0,Approved,2022-12-04,
+243,273,2024-12-28,26000,Working Capital,817,69.7,Approved,2025-01-09,
+244,225,2025-03-25,10100,Business Expansion,643,61.2,Declined,2025-04-01,Existing arrears with lender
+245,178,2022-12-27,51400,Bridging Finance,728,42.6,Approved,2023-01-02,
+246,368,2025-04-26,14700,Business Expansion,830,40.9,Approved,2025-05-08,
+247,582,2025-02-28,12600,Inventory Purchase,703,8.9,Approved,2025-03-04,
+248,556,2023-09-25,24900,Working Capital,673,29.9,Approved,2023-09-26,
+249,58,2023-04-22,22000,Refinance Existing Debt,622,59.6,Withdrawn,2023-04-23,
+250,490,2022-01-02,24900,Equipment Finance,689,28.6,Approved,2022-01-12,
+251,134,2023-11-29,13000,Business Expansion,762,25.3,Approved,2023-12-12,
+252,61,2022-02-14,11400,Equipment Finance,705,10.4,Approved,2022-02-26,
+253,114,2024-12-13,27200,Bridging Finance,669,50.5,Declined,2024-12-19,Insufficient affordability
+254,406,2025-04-15,19700,Business Expansion,734,33.4,Approved,2025-04-20,
+255,140,2022-11-19,27200,Bridging Finance,728,35.1,Approved,2022-11-26,
+256,499,2025-08-22,19800,Refinance Existing Debt,648,5.0,Approved,2025-09-03,
+257,629,2026-05-31,47700,Refinance Existing Debt,814,36.7,Approved,2026-06-11,
+258,180,2024-02-14,25800,Business Expansion,817,27.2,Approved,2024-02-26,
+259,131,2022-12-30,36000,Inventory Purchase,629,39.3,Declined,2023-01-09,Failed fraud/KYC check
+260,582,2022-03-08,15400,Refinance Existing Debt,795,34.6,Approved,2022-03-14,
+261,227,2025-08-02,6900,Equipment Finance,713,41.8,Approved,2025-08-10,
+262,340,2026-03-07,8300,Business Expansion,536,26.7,Withdrawn,2026-03-13,
+263,172,2025-07-26,15300,Bridging Finance,662,24.6,Declined,2025-08-09,Insufficient affordability
+264,344,2024-07-03,28000,Equipment Finance,815,41.9,Approved,2024-07-07,
+265,70,2023-12-19,50600,Bridging Finance,737,18.8,Approved,2023-12-21,
+266,2,2022-04-09,9300,Inventory Purchase,719,33.8,Approved,2022-04-21,
+267,171,2024-04-27,29800,Refinance Existing Debt,563,54.4,Declined,2024-05-03,Sector risk appetite exceeded
+268,385,2022-07-27,54200,Refinance Existing Debt,633,25.2,Declined,2022-08-10,Existing arrears with lender
+269,231,2022-11-30,10700,Working Capital,614,65.6,Approved,2022-12-13,
+270,302,2022-02-11,35700,Working Capital,758,22.6,Approved,2022-02-13,
+271,351,2022-12-15,22800,Working Capital,658,32.6,Declined,2022-12-27,Adverse credit history
+272,561,2022-07-10,14600,Inventory Purchase,617,46.1,Approved,2022-07-20,
+273,32,2024-06-02,5000,Inventory Purchase,666,23.1,Declined,2024-06-12,Adverse credit history
+274,161,2022-04-20,41300,Equipment Finance,670,78.3,Approved,2022-04-24,
+275,420,2025-11-28,22400,Refinance Existing Debt,704,23.3,Approved,2025-12-10,
+276,272,2025-09-14,53700,Working Capital,740,19.0,Approved,2025-09-18,
+277,51,2024-03-15,31300,Inventory Purchase,778,34.3,Approved,2024-03-29,
+278,158,2022-04-22,35400,Working Capital,687,47.3,Approved,2022-04-29,
+279,302,2025-09-17,23900,Equipment Finance,683,19.8,Withdrawn,2025-09-25,
+280,100,2022-02-22,6800,Business Expansion,816,18.9,Approved,2022-03-05,
+281,84,2024-08-27,25300,Inventory Purchase,695,51.9,Declined,2024-09-09,Low time trading
+282,483,2024-09-28,72500,Bridging Finance,698,34.8,Declined,2024-09-30,Low time trading
+283,558,2024-03-04,20300,Business Expansion,583,24.8,Withdrawn,2024-03-11,
+284,192,2024-07-01,83200,Inventory Purchase,595,27.5,Approved,2024-07-09,
+285,270,2023-04-09,8000,Equipment Finance,713,28.8,Declined,2023-04-10,Insufficient turnover
+286,100,2022-06-25,17100,Inventory Purchase,653,33.8,Declined,2022-07-04,Existing arrears with lender
+287,604,2023-04-11,9100,Inventory Purchase,806,43.4,Approved,2023-04-25,
+288,536,2024-05-07,54800,Inventory Purchase,715,40.3,Declined,2024-05-21,Failed fraud/KYC check
+289,587,2023-04-28,11500,Inventory Purchase,812,18.8,Approved,2023-04-30,
+290,36,2024-10-25,32000,Refinance Existing Debt,609,29.9,Declined,2024-11-07,Insufficient turnover
+291,636,2022-10-29,17100,Inventory Purchase,767,38.9,Approved,2022-11-11,
+292,178,2022-12-09,117200,Equipment Finance,703,22.5,Declined,2022-12-13,Existing arrears with lender
+293,44,2024-05-17,111200,Inventory Purchase,565,39.7,Approved,2024-05-28,
+294,207,2025-07-08,16500,Business Expansion,710,32.1,Approved,2025-07-18,
+295,328,2026-01-29,5000,Inventory Purchase,694,47.3,Declined,2026-01-31,Insufficient affordability
+296,570,2024-03-24,17800,Business Expansion,813,14.3,Approved,2024-04-07,
+297,533,2024-07-27,6100,Bridging Finance,658,43.8,Declined,2024-08-09,Insufficient affordability
+298,639,2025-04-18,7400,Working Capital,715,75.2,Approved,2025-04-25,
+299,425,2022-11-03,31000,Refinance Existing Debt,718,27.6,Approved,2022-11-13,
+300,103,2022-08-05,32500,Business Expansion,690,25.4,Approved,2022-08-07,
+301,549,2023-12-06,39200,Inventory Purchase,830,27.3,Withdrawn,2023-12-11,
+302,498,2025-03-17,32100,Business Expansion,612,17.6,Declined,2025-03-20,Insufficient affordability
+303,413,2022-10-22,17100,Bridging Finance,805,34.3,Approved,2022-11-02,
+304,412,2022-03-21,35700,Bridging Finance,705,15.4,Approved,2022-03-27,
+305,244,2022-04-11,15100,Business Expansion,741,40.9,Approved,2022-04-16,
+306,21,2023-11-23,20900,Business Expansion,726,29.9,Withdrawn,2023-11-28,
+307,288,2024-10-03,16500,Working Capital,830,40.7,Withdrawn,2024-10-14,
+308,234,2022-10-03,19100,Inventory Purchase,661,46.2,Approved,2022-10-15,
+309,329,2023-07-06,68600,Bridging Finance,670,46.6,Withdrawn,2023-07-16,
+310,92,2023-01-20,49300,Inventory Purchase,660,5.3,Withdrawn,2023-02-03,
+311,497,2026-04-05,5000,Working Capital,649,53.9,Approved,2026-04-11,
+312,528,2022-11-22,39500,Refinance Existing Debt,775,14.3,Approved,2022-12-04,
+313,414,2022-10-05,15900,Working Capital,669,30.0,Declined,2022-10-15,Insufficient turnover
+314,178,2023-01-30,35200,Working Capital,744,36.6,Declined,2023-02-13,Adverse credit history
+315,256,2022-03-09,80300,Bridging Finance,830,8.7,Approved,2022-03-15,
+316,204,2023-07-16,7600,Refinance Existing Debt,731,16.1,Approved,2023-07-24,
+317,407,2025-07-25,19900,Equipment Finance,696,34.2,Declined,2025-07-26,Failed fraud/KYC check
+318,382,2024-09-28,21800,Inventory Purchase,817,9.9,Approved,2024-10-01,
+319,601,2025-02-03,44800,Business Expansion,593,44.5,Withdrawn,2025-02-06,
+320,93,2023-08-07,25800,Equipment Finance,671,5.0,Approved,2023-08-08,
+321,586,2026-05-17,59200,Bridging Finance,733,39.0,Declined,2026-05-21,Existing arrears with lender
+322,231,2025-10-19,57200,Inventory Purchase,623,49.7,Approved,2025-10-30,
+323,526,2022-02-11,14700,Working Capital,539,57.7,Declined,2022-02-22,Existing arrears with lender
+324,486,2022-09-28,14900,Working Capital,712,34.2,Approved,2022-10-08,
+325,230,2023-06-01,9200,Bridging Finance,642,35.5,Declined,2023-06-13,Low time trading
+326,282,2024-05-17,8800,Inventory Purchase,601,65.5,Declined,2024-05-23,Existing arrears with lender
+327,259,2023-03-23,5500,Refinance Existing Debt,732,54.5,Approved,2023-04-03,
+328,639,2024-03-24,10000,Refinance Existing Debt,629,60.8,Approved,2024-03-25,
+329,384,2025-02-23,41200,Business Expansion,666,41.9,Approved,2025-03-05,
+330,306,2025-11-02,68700,Business Expansion,692,24.7,Approved,2025-11-04,
+331,284,2025-08-04,23600,Business Expansion,806,72.0,Approved,2025-08-09,
+332,306,2023-01-21,33500,Equipment Finance,650,21.4,Approved,2023-02-03,
+333,59,2025-05-13,37100,Bridging Finance,714,81.2,Approved,2025-05-19,
+334,144,2026-01-17,9900,Business Expansion,567,55.9,Approved,2026-01-25,
+335,266,2024-05-07,108700,Working Capital,664,38.8,Approved,2024-05-19,
+336,598,2025-12-21,19000,Business Expansion,830,33.1,Declined,2025-12-25,Existing arrears with lender
+337,228,2025-11-06,17000,Inventory Purchase,734,45.9,Approved,2025-11-19,
+338,368,2024-11-04,32800,Bridging Finance,830,38.5,Approved,2024-11-07,
+339,572,2023-01-06,43100,Equipment Finance,727,59.9,Approved,2023-01-14,
+340,265,2026-01-25,9100,Bridging Finance,647,25.3,Declined,2026-01-28,Existing arrears with lender
+341,344,2025-09-02,31800,Equipment Finance,739,49.0,Approved,2025-09-08,
+342,315,2024-05-11,37600,Business Expansion,825,33.2,Approved,2024-05-17,
+343,267,2025-04-14,38400,Working Capital,634,20.4,Approved,2025-04-28,
+344,482,2022-04-20,20800,Refinance Existing Debt,763,35.2,Withdrawn,2022-04-30,
+345,636,2022-05-26,44900,Working Capital,579,34.1,Declined,2022-06-04,Adverse credit history
+346,391,2024-12-21,22900,Equipment Finance,762,36.1,Approved,2024-12-22,
+347,141,2023-02-15,38500,Inventory Purchase,676,36.4,Approved,2023-02-25,
+348,147,2023-10-10,14500,Working Capital,723,40.3,Declined,2023-10-23,Adverse credit history
+349,500,2023-11-13,15000,Bridging Finance,566,36.0,Declined,2023-11-19,Adverse credit history
+350,60,2022-01-10,16100,Equipment Finance,618,65.8,Approved,2022-01-14,
+351,591,2026-04-15,38100,Working Capital,776,37.6,Approved,2026-04-28,
+352,133,2025-06-12,27100,Inventory Purchase,610,50.5,Approved,2025-06-19,
+353,440,2024-09-04,5300,Refinance Existing Debt,640,48.3,Approved,2024-09-05,
+354,205,2026-02-05,7500,Business Expansion,722,25.4,Approved,2026-02-06,
+355,544,2023-01-26,13300,Bridging Finance,600,43.9,Approved,2023-01-27,
+356,255,2023-04-09,5600,Business Expansion,798,39.1,Approved,2023-04-15,
+357,133,2022-07-30,19400,Business Expansion,629,50.9,Approved,2022-08-09,
+358,172,2022-05-14,32900,Inventory Purchase,659,28.1,Declined,2022-05-19,Low time trading
+359,533,2025-05-06,16500,Bridging Finance,774,56.7,Approved,2025-05-13,
+360,138,2023-12-03,27100,Equipment Finance,580,33.1,Declined,2023-12-09,Sector risk appetite exceeded
+361,169,2024-04-06,29000,Bridging Finance,634,21.7,Approved,2024-04-10,
+362,135,2023-03-09,12000,Refinance Existing Debt,681,35.5,Withdrawn,2023-03-19,
+363,174,2022-09-10,44900,Working Capital,692,21.1,Approved,2022-09-21,
+364,385,2025-08-04,10500,Refinance Existing Debt,778,8.4,Approved,2025-08-13,
+365,50,2025-05-01,20600,Bridging Finance,575,29.0,Declined,2025-05-03,Failed fraud/KYC check
+366,21,2022-04-09,9900,Inventory Purchase,598,22.2,Declined,2022-04-17,Sector risk appetite exceeded
+367,127,2025-01-25,12400,Equipment Finance,698,37.8,Approved,2025-02-06,
+368,211,2025-11-24,17700,Business Expansion,689,34.8,Approved,2025-11-25,
+369,431,2025-09-17,7800,Business Expansion,800,71.6,Approved,2025-09-26,
+370,638,2025-05-25,8800,Working Capital,755,44.8,Approved,2025-06-01,
+371,524,2026-01-12,9000,Working Capital,771,58.1,Approved,2026-01-17,
+372,109,2024-10-16,27400,Business Expansion,656,37.7,Approved,2024-10-20,
+373,536,2023-02-18,30100,Business Expansion,738,38.1,Approved,2023-02-25,
+374,165,2022-03-22,56100,Inventory Purchase,601,58.3,Declined,2022-04-03,Adverse credit history
+375,339,2023-04-26,6500,Working Capital,680,39.5,Approved,2023-05-07,
+376,114,2025-03-21,21000,Working Capital,743,45.8,Approved,2025-03-24,
+377,524,2022-06-03,34600,Business Expansion,794,30.0,Approved,2022-06-05,
+378,237,2024-07-24,19200,Inventory Purchase,633,34.6,Declined,2024-07-29,Low time trading
+379,52,2022-07-24,19800,Working Capital,717,33.9,Withdrawn,2022-08-07,
+380,298,2024-01-08,6100,Inventory Purchase,774,27.0,Approved,2024-01-14,
+381,119,2022-07-14,7800,Working Capital,830,52.9,Withdrawn,2022-07-15,
+382,142,2025-09-20,27200,Business Expansion,746,28.8,Approved,2025-09-26,
+383,449,2025-06-27,11800,Working Capital,707,36.2,Approved,2025-07-09,
+384,382,2023-12-03,11300,Inventory Purchase,652,15.9,Approved,2023-12-10,
+385,468,2023-07-11,38000,Inventory Purchase,698,26.7,Declined,2023-07-25,Failed fraud/KYC check
+386,432,2025-08-21,26700,Working Capital,818,27.6,Withdrawn,2025-08-24,
+387,136,2025-11-26,23400,Equipment Finance,714,46.3,Approved,2025-12-10,
+388,107,2024-05-02,8200,Refinance Existing Debt,780,31.7,Declined,2024-05-15,Sector risk appetite exceeded
+389,449,2023-01-07,12000,Business Expansion,750,55.6,Approved,2023-01-20,
+390,627,2022-03-01,18600,Equipment Finance,716,38.5,Declined,2022-03-13,Existing arrears with lender
+391,495,2024-09-26,11700,Inventory Purchase,805,49.3,Approved,2024-10-03,
+392,48,2022-05-10,39200,Working Capital,608,33.6,Approved,2022-05-16,
+393,538,2026-04-21,7500,Refinance Existing Debt,689,59.6,Approved,2026-05-03,
+394,230,2025-10-03,87200,Bridging Finance,745,25.9,Declined,2025-10-12,Insufficient turnover
+395,634,2022-07-15,14200,Equipment Finance,814,34.1,Approved,2022-07-27,
+396,494,2023-12-10,21200,Inventory Purchase,755,29.2,Approved,2023-12-21,
+397,153,2025-02-17,21800,Working Capital,724,5.0,Declined,2025-02-18,Insufficient turnover
+398,161,2024-11-01,69900,Equipment Finance,632,30.4,Declined,2024-11-09,Existing arrears with lender
+399,77,2026-03-19,17600,Business Expansion,609,51.9,Withdrawn,2026-03-23,
+400,285,2022-04-14,28900,Bridging Finance,680,53.9,Approved,2022-04-23,
+401,388,2024-04-05,16900,Inventory Purchase,725,71.8,Approved,2024-04-07,
+402,455,2025-03-19,11400,Inventory Purchase,658,20.6,Approved,2025-04-02,
+403,458,2023-10-10,7500,Bridging Finance,830,45.6,Approved,2023-10-18,
+404,19,2022-07-30,34100,Refinance Existing Debt,569,61.2,Declined,2022-08-08,Insufficient affordability
+405,1,2022-07-06,19900,Bridging Finance,724,45.2,Approved,2022-07-16,
+406,312,2024-11-07,5000,Bridging Finance,703,39.9,Approved,2024-11-18,
+407,468,2023-11-30,25300,Equipment Finance,686,24.5,Approved,2023-12-01,
+408,466,2023-11-11,17100,Refinance Existing Debt,830,40.5,Approved,2023-11-21,
+409,485,2026-01-07,30800,Inventory Purchase,762,35.9,Approved,2026-01-19,
+410,117,2022-07-19,8900,Working Capital,757,56.0,Approved,2022-07-23,
+411,350,2023-12-29,34400,Refinance Existing Debt,733,21.1,Declined,2024-01-03,Existing arrears with lender
+412,535,2024-02-05,17400,Inventory Purchase,614,41.7,Declined,2024-02-08,Insufficient affordability
+413,144,2026-01-08,8100,Working Capital,752,53.7,Approved,2026-01-15,
+414,261,2025-06-05,8000,Inventory Purchase,732,17.0,Approved,2025-06-07,
+415,221,2024-07-25,153500,Business Expansion,671,28.9,Declined,2024-08-06,Adverse credit history
+416,111,2026-03-31,14000,Bridging Finance,757,10.8,Approved,2026-04-11,
+417,603,2022-09-10,6200,Inventory Purchase,795,56.4,Approved,2022-09-18,
+418,604,2024-10-29,30100,Working Capital,569,63.1,Approved,2024-11-06,
+419,544,2026-02-16,5000,Refinance Existing Debt,649,36.6,Approved,2026-02-23,
+420,495,2024-11-07,46100,Bridging Finance,725,27.9,Withdrawn,2024-11-10,
+421,593,2022-12-22,10500,Inventory Purchase,636,30.8,Declined,2022-12-24,Adverse credit history
+422,615,2025-05-26,15900,Inventory Purchase,744,16.2,Declined,2025-06-02,Insufficient turnover
+423,624,2025-11-19,43800,Business Expansion,620,42.5,Declined,2025-11-26,Low time trading
+424,302,2024-07-16,6900,Refinance Existing Debt,692,26.7,Declined,2024-07-23,Adverse credit history
+425,525,2023-09-05,179300,Business Expansion,671,37.7,Declined,2023-09-19,Insufficient turnover
+426,567,2025-07-19,48900,Refinance Existing Debt,623,59.8,Approved,2025-07-23,
+427,298,2025-11-07,29700,Equipment Finance,734,58.3,Approved,2025-11-18,
+428,183,2024-10-28,58600,Business Expansion,748,29.1,Approved,2024-11-08,
+429,119,2026-04-08,7700,Refinance Existing Debt,795,24.3,Approved,2026-04-16,
+430,585,2025-09-28,20900,Refinance Existing Debt,683,21.8,Declined,2025-10-10,Failed fraud/KYC check
+431,293,2024-05-15,21300,Working Capital,769,40.8,Approved,2024-05-24,
+432,26,2024-02-20,5000,Working Capital,700,50.1,Approved,2024-03-02,
+433,205,2023-07-01,57500,Bridging Finance,646,49.6,Declined,2023-07-06,Adverse credit history
+434,257,2022-10-27,36200,Business Expansion,652,7.9,Declined,2022-11-09,Failed fraud/KYC check
+435,209,2026-03-24,13400,Inventory Purchase,634,19.7,Declined,2026-04-07,Low time trading
+436,105,2025-06-15,5000,Equipment Finance,687,29.8,Declined,2025-06-24,Failed fraud/KYC check
+437,575,2024-03-07,37100,Bridging Finance,768,54.1,Approved,2024-03-20,
+438,295,2025-11-20,21900,Inventory Purchase,620,30.4,Declined,2025-11-27,Sector risk appetite exceeded
+439,321,2025-02-04,12200,Business Expansion,748,42.8,Approved,2025-02-16,
+440,208,2025-06-24,70600,Inventory Purchase,719,39.8,Declined,2025-07-08,Existing arrears with lender
+441,231,2025-07-21,23600,Business Expansion,756,51.5,Approved,2025-08-01,
+442,603,2025-01-24,11100,Bridging Finance,824,35.0,Approved,2025-01-28,
+443,199,2023-08-26,15500,Working Capital,818,43.2,Approved,2023-09-06,
+444,192,2022-12-22,31900,Inventory Purchase,683,33.5,Withdrawn,2022-12-24,
+445,42,2024-05-27,85800,Equipment Finance,739,29.8,Approved,2024-06-01,
+446,165,2025-04-11,46800,Business Expansion,781,43.5,Withdrawn,2025-04-12,
+447,478,2025-12-24,93700,Business Expansion,590,53.3,Declined,2025-12-27,Insufficient affordability
+448,612,2022-04-15,13100,Bridging Finance,702,18.9,Declined,2022-04-25,Failed fraud/KYC check
+449,309,2024-10-01,16400,Working Capital,607,22.1,Declined,2024-10-07,Insufficient turnover
+450,326,2024-12-12,45300,Refinance Existing Debt,577,40.5,Withdrawn,2024-12-15,
+451,70,2026-05-30,33100,Refinance Existing Debt,622,60.7,Approved,2026-06-06,
+452,550,2024-04-06,43600,Equipment Finance,759,32.7,Approved,2024-04-10,
+453,340,2023-11-10,25300,Refinance Existing Debt,626,48.4,Approved,2023-11-14,
+454,544,2024-08-30,10800,Bridging Finance,755,14.8,Declined,2024-09-12,Existing arrears with lender
+455,10,2022-08-23,31900,Equipment Finance,738,17.7,Approved,2022-08-31,
+456,629,2025-06-26,8200,Bridging Finance,604,35.8,Approved,2025-06-27,
+457,329,2024-02-21,12600,Business Expansion,760,37.7,Declined,2024-02-28,Insufficient affordability
+458,554,2026-01-22,14300,Business Expansion,747,37.0,Approved,2026-01-31,
+459,527,2024-11-07,29100,Bridging Finance,614,7.2,Declined,2024-11-12,Insufficient affordability
+460,198,2023-10-19,17800,Refinance Existing Debt,603,25.5,Declined,2023-10-22,Insufficient affordability
+461,547,2022-01-16,16900,Bridging Finance,742,39.6,Approved,2022-01-20,
+462,645,2026-05-04,28400,Inventory Purchase,756,28.0,Approved,2026-05-15,
+463,107,2023-02-26,40400,Bridging Finance,760,9.0,Approved,2023-03-10,
+464,446,2025-08-17,18100,Bridging Finance,766,13.8,Withdrawn,2025-08-19,
+465,158,2022-02-18,28800,Working Capital,683,34.6,Approved,2022-02-24,
+466,90,2022-05-31,7700,Business Expansion,820,48.7,Approved,2022-06-13,
+467,572,2022-05-25,30000,Business Expansion,724,79.7,Approved,2022-05-29,
+468,418,2024-03-05,50000,Inventory Purchase,773,84.7,Approved,2024-03-12,
+469,324,2022-02-04,24700,Refinance Existing Debt,683,65.9,Approved,2022-02-06,
+470,7,2025-08-06,76900,Bridging Finance,691,28.2,Withdrawn,2025-08-08,
+471,600,2022-04-04,32900,Business Expansion,630,75.4,Withdrawn,2022-04-06,
+472,515,2022-08-06,5000,Business Expansion,578,58.7,Approved,2022-08-17,
+473,622,2022-06-27,13700,Inventory Purchase,771,36.2,Approved,2022-07-05,
+474,405,2025-09-15,14700,Refinance Existing Debt,692,93.3,Approved,2025-09-18,
+475,226,2022-10-07,105900,Refinance Existing Debt,617,62.9,Declined,2022-10-20,Existing arrears with lender
+476,303,2025-07-22,64400,Bridging Finance,677,65.2,Approved,2025-08-02,
+477,383,2022-01-23,59000,Equipment Finance,648,30.5,Withdrawn,2022-02-01,
+478,127,2022-03-27,10900,Inventory Purchase,808,45.6,Approved,2022-04-06,
+479,551,2025-01-26,16800,Bridging Finance,830,18.9,Declined,2025-01-30,Low time trading
+480,353,2023-03-10,43600,Refinance Existing Debt,683,84.6,Approved,2023-03-21,
+481,146,2022-11-26,22800,Business Expansion,723,39.9,Approved,2022-12-06,
+482,199,2022-08-23,17400,Refinance Existing Debt,754,5.0,Approved,2022-09-05,
+483,56,2026-03-19,30000,Bridging Finance,722,19.5,Declined,2026-03-27,Insufficient turnover
+484,563,2022-05-30,77500,Business Expansion,688,64.4,Approved,2022-06-01,
+485,101,2023-02-09,20800,Business Expansion,684,27.8,Declined,2023-02-15,Sector risk appetite exceeded
+486,132,2025-10-06,12000,Business Expansion,674,37.9,Approved,2025-10-08,
+487,635,2022-05-23,36400,Inventory Purchase,643,31.0,Declined,2022-05-31,Low time trading
+488,337,2025-06-16,13300,Equipment Finance,620,63.0,Declined,2025-06-26,Failed fraud/KYC check
+489,580,2025-03-06,21400,Inventory Purchase,713,52.0,Approved,2025-03-12,
+490,173,2022-01-10,18800,Equipment Finance,759,20.4,Approved,2022-01-23,
+491,447,2023-07-21,19100,Bridging Finance,680,25.0,Declined,2023-08-01,Adverse credit history
+492,340,2024-09-09,17500,Business Expansion,592,27.6,Declined,2024-09-22,Low time trading
+493,499,2025-02-03,21000,Refinance Existing Debt,672,40.8,Approved,2025-02-14,
+494,84,2023-07-29,13100,Refinance Existing Debt,718,69.8,Withdrawn,2023-08-01,
+495,202,2023-06-24,14900,Bridging Finance,614,20.3,Declined,2023-06-26,Failed fraud/KYC check
+496,78,2022-02-08,7800,Refinance Existing Debt,685,17.6,Declined,2022-02-09,Failed fraud/KYC check
+497,593,2024-04-09,35500,Refinance Existing Debt,677,32.1,Declined,2024-04-10,Adverse credit history
+498,267,2025-01-18,10500,Bridging Finance,674,20.2,Declined,2025-01-26,Insufficient turnover
+499,153,2024-01-20,34800,Refinance Existing Debt,720,15.6,Approved,2024-02-02,
+500,298,2022-10-02,28000,Inventory Purchase,579,28.1,Declined,2022-10-04,Insufficient turnover
+501,373,2024-10-25,29100,Refinance Existing Debt,693,95.0,Approved,2024-10-29,
+502,170,2026-03-31,5300,Equipment Finance,633,25.2,Declined,2026-04-03,Sector risk appetite exceeded
+503,580,2025-03-04,45800,Bridging Finance,688,24.8,Withdrawn,2025-03-07,
+504,496,2024-01-05,13200,Inventory Purchase,663,28.3,Approved,2024-01-18,
+505,238,2022-05-09,95400,Working Capital,830,25.7,Approved,2022-05-13,
+506,212,2024-11-26,29600,Inventory Purchase,717,61.2,Declined,2024-12-03,Low time trading
+507,466,2022-04-06,17600,Business Expansion,728,6.1,Approved,2022-04-17,
+508,106,2025-12-12,7200,Business Expansion,744,37.7,Declined,2025-12-26,Failed fraud/KYC check
+509,270,2025-03-31,59700,Inventory Purchase,708,45.4,Approved,2025-04-03,
+510,388,2024-01-19,16400,Working Capital,678,71.4,Approved,2024-02-02,
+511,530,2023-05-31,76900,Inventory Purchase,585,20.1,Declined,2023-06-09,Adverse credit history
+512,362,2023-12-08,17300,Refinance Existing Debt,657,45.5,Approved,2023-12-16,
+513,7,2024-10-24,130000,Equipment Finance,830,56.4,Withdrawn,2024-11-01,
+514,236,2022-06-07,6500,Equipment Finance,683,41.4,Approved,2022-06-12,
+515,154,2023-01-18,26200,Bridging Finance,793,19.2,Approved,2023-01-28,
+516,122,2025-09-15,11300,Business Expansion,621,22.2,Approved,2025-09-28,
+517,117,2024-09-13,14200,Refinance Existing Debt,666,22.9,Declined,2024-09-17,Sector risk appetite exceeded
+518,166,2025-08-18,26300,Equipment Finance,788,12.9,Withdrawn,2025-08-19,
+519,45,2022-09-19,12400,Equipment Finance,807,19.1,Approved,2022-09-22,
+520,645,2024-11-15,25700,Equipment Finance,684,36.9,Approved,2024-11-25,
+521,58,2022-12-07,9100,Refinance Existing Debt,643,48.6,Approved,2022-12-10,
+522,416,2025-05-12,17200,Bridging Finance,744,47.3,Declined,2025-05-13,Failed fraud/KYC check
+523,291,2022-06-25,33800,Inventory Purchase,642,20.6,Approved,2022-07-05,
+524,494,2022-12-16,31800,Refinance Existing Debt,782,25.4,Approved,2022-12-23,
+525,147,2025-04-08,21500,Bridging Finance,535,24.9,Declined,2025-04-18,Adverse credit history
+526,524,2023-06-26,12900,Business Expansion,641,21.0,Approved,2023-07-07,
+527,465,2025-05-06,5000,Inventory Purchase,724,32.2,Approved,2025-05-10,
+528,395,2022-09-28,31800,Refinance Existing Debt,559,22.0,Withdrawn,2022-10-02,
+529,517,2025-11-02,14500,Working Capital,504,23.4,Declined,2025-11-12,Adverse credit history
+530,182,2024-09-01,29900,Refinance Existing Debt,802,33.6,Declined,2024-09-02,Insufficient turnover
+531,516,2026-03-21,40700,Bridging Finance,738,5.0,Approved,2026-03-29,
+532,134,2025-05-20,500000,Bridging Finance,717,49.0,Approved,2025-05-21,
+533,442,2024-12-05,17500,Bridging Finance,545,51.7,Declined,2024-12-06,Existing arrears with lender
+534,543,2024-05-28,15700,Inventory Purchase,714,29.2,Approved,2024-06-10,
+535,391,2023-12-19,6500,Bridging Finance,676,34.0,Approved,2023-12-31,
+536,590,2022-07-20,8900,Inventory Purchase,759,30.2,Approved,2022-07-25,
+537,239,2022-06-21,14400,Inventory Purchase,674,40.4,Approved,2022-06-30,
+538,264,2023-01-23,40400,Working Capital,723,20.4,Approved,2023-02-04,
+539,592,2024-12-06,19100,Inventory Purchase,752,72.1,Approved,2024-12-07,
+540,211,2025-11-09,62100,Business Expansion,726,47.4,Approved,2025-11-16,
+541,110,2022-11-13,18800,Business Expansion,664,39.2,Approved,2022-11-23,
+542,268,2025-01-02,27000,Refinance Existing Debt,680,38.2,Approved,2025-01-08,
+543,283,2025-10-25,77800,Inventory Purchase,695,28.7,Approved,2025-10-29,
+544,566,2026-05-25,15300,Business Expansion,791,33.6,Approved,2026-05-28,
+545,573,2025-02-10,44400,Refinance Existing Debt,620,56.7,Approved,2025-02-15,
+546,353,2026-05-05,18300,Equipment Finance,768,37.6,Approved,2026-05-17,
+547,122,2026-03-12,48900,Equipment Finance,581,24.7,Declined,2026-03-24,Existing arrears with lender
+548,103,2023-03-16,18900,Business Expansion,654,44.6,Approved,2023-03-29,
+549,564,2025-06-11,23600,Working Capital,724,17.8,Approved,2025-06-23,
+550,165,2024-03-07,6000,Working Capital,476,37.0,Declined,2024-03-20,Insufficient affordability
+551,149,2024-08-23,32000,Working Capital,803,44.3,Declined,2024-08-25,Sector risk appetite exceeded
+552,270,2023-03-31,89100,Working Capital,826,15.6,Approved,2023-04-10,
+553,394,2024-03-31,54600,Business Expansion,773,34.6,Approved,2024-04-09,
+554,612,2022-04-28,13500,Bridging Finance,636,19.2,Declined,2022-05-01,Existing arrears with lender
+555,507,2024-06-18,58600,Bridging Finance,652,21.1,Approved,2024-07-02,
+556,531,2023-08-09,14000,Refinance Existing Debt,687,42.3,Approved,2023-08-22,
+557,523,2024-11-22,5000,Bridging Finance,582,33.2,Declined,2024-11-25,Insufficient turnover
+558,37,2024-01-07,108000,Equipment Finance,651,21.0,Approved,2024-01-08,
+559,89,2023-07-20,60500,Bridging Finance,764,34.8,Approved,2023-07-26,
+560,405,2024-04-10,25800,Working Capital,619,62.6,Withdrawn,2024-04-19,
+561,71,2022-07-04,39600,Refinance Existing Debt,744,40.6,Approved,2022-07-16,
+562,597,2023-12-14,10200,Business Expansion,746,7.6,Approved,2023-12-28,
+563,232,2025-05-26,8900,Refinance Existing Debt,682,47.3,Declined,2025-06-02,Sector risk appetite exceeded
+564,5,2023-06-19,35700,Working Capital,830,57.7,Approved,2023-06-28,
+565,573,2022-05-29,10300,Working Capital,692,36.6,Approved,2022-06-04,
+566,526,2023-06-12,8200,Refinance Existing Debt,678,56.4,Declined,2023-06-25,Existing arrears with lender
+567,257,2025-11-22,5000,Refinance Existing Debt,714,37.6,Approved,2025-11-29,
+568,496,2026-04-26,99700,Inventory Purchase,639,24.5,Approved,2026-05-02,
+569,472,2025-04-16,32500,Business Expansion,748,15.7,Declined,2025-04-18,Sector risk appetite exceeded
+570,70,2024-02-23,15100,Bridging Finance,574,53.8,Declined,2024-03-05,Adverse credit history
+571,236,2023-10-09,7900,Refinance Existing Debt,688,57.6,Approved,2023-10-15,
+572,549,2022-01-20,50500,Business Expansion,601,22.3,Declined,2022-01-24,Low time trading
+573,96,2024-03-28,15400,Working Capital,599,5.0,Declined,2024-04-03,Existing arrears with lender
+574,568,2023-01-01,15200,Equipment Finance,760,45.1,Approved,2023-01-07,
+575,588,2023-07-06,5000,Bridging Finance,695,36.6,Approved,2023-07-18,
+576,195,2024-10-18,31600,Equipment Finance,671,36.0,Declined,2024-10-30,Adverse credit history
+577,272,2023-02-28,5000,Equipment Finance,661,39.1,Approved,2023-03-14,
+578,634,2023-12-31,10000,Working Capital,616,60.6,Approved,2024-01-02,
+579,81,2025-10-16,16700,Working Capital,723,35.4,Declined,2025-10-26,Sector risk appetite exceeded
+580,555,2022-03-28,18700,Business Expansion,740,14.4,Declined,2022-04-07,Low time trading
+581,505,2025-03-22,13800,Refinance Existing Debt,748,31.8,Declined,2025-03-25,Sector risk appetite exceeded
+582,287,2024-03-25,5000,Equipment Finance,731,34.3,Approved,2024-04-04,
+583,56,2024-12-12,31000,Refinance Existing Debt,790,33.0,Approved,2024-12-20,
+584,34,2024-10-26,12500,Bridging Finance,808,12.3,Approved,2024-11-09,
+585,179,2024-07-25,88300,Inventory Purchase,663,25.6,Declined,2024-08-03,Failed fraud/KYC check
+586,324,2025-11-12,25900,Equipment Finance,600,34.7,Approved,2025-11-23,
+587,389,2025-04-04,28400,Refinance Existing Debt,601,37.8,Approved,2025-04-10,
+588,266,2023-01-19,14400,Business Expansion,668,33.6,Approved,2023-01-23,
+589,483,2025-06-09,89700,Inventory Purchase,566,43.8,Declined,2025-06-17,Adverse credit history
+590,216,2024-05-08,38300,Business Expansion,671,55.6,Approved,2024-05-14,
+591,411,2023-07-27,25900,Equipment Finance,614,60.5,Approved,2023-08-06,
+592,590,2025-11-05,94300,Bridging Finance,825,25.2,Approved,2025-11-07,
+593,277,2023-04-28,26600,Inventory Purchase,750,56.3,Approved,2023-05-12,
+594,201,2022-10-26,24600,Equipment Finance,677,55.7,Withdrawn,2022-11-07,
+595,485,2022-01-20,19000,Bridging Finance,545,15.5,Declined,2022-01-23,Sector risk appetite exceeded
+596,530,2024-12-29,58400,Inventory Purchase,736,32.4,Approved,2025-01-11,
+597,308,2023-05-29,5100,Inventory Purchase,551,39.0,Declined,2023-05-30,Insufficient turnover
+598,102,2025-11-15,30800,Business Expansion,737,48.7,Approved,2025-11-19,
+599,488,2025-07-13,50700,Business Expansion,637,59.6,Approved,2025-07-25,
+600,267,2024-01-10,35000,Business Expansion,760,23.1,Approved,2024-01-19,
+601,353,2022-02-10,82400,Bridging Finance,604,69.4,Approved,2022-02-16,
+602,621,2023-02-12,29400,Bridging Finance,790,24.1,Approved,2023-02-23,
+603,552,2022-12-24,31600,Business Expansion,581,63.2,Declined,2022-12-30,Low time trading
+604,523,2024-09-25,17600,Inventory Purchase,578,14.9,Declined,2024-09-27,Sector risk appetite exceeded
+605,629,2023-08-10,30100,Equipment Finance,684,12.6,Approved,2023-08-13,
+606,346,2024-05-13,12000,Inventory Purchase,711,36.9,Approved,2024-05-23,
+607,74,2022-06-12,15000,Business Expansion,760,62.8,Approved,2022-06-16,
+608,325,2025-08-30,16500,Refinance Existing Debt,667,29.7,Approved,2025-09-04,
+609,405,2023-07-10,5000,Business Expansion,672,66.8,Declined,2023-07-24,Existing arrears with lender
+610,602,2024-12-02,15800,Equipment Finance,810,25.3,Declined,2024-12-05,Sector risk appetite exceeded
+611,24,2022-09-14,5500,Business Expansion,712,29.3,Approved,2022-09-25,
+612,82,2023-03-08,31400,Working Capital,817,33.8,Approved,2023-03-10,
+613,66,2024-08-27,32200,Inventory Purchase,758,25.6,Approved,2024-08-28,
+614,537,2026-04-16,5000,Refinance Existing Debt,669,52.5,Declined,2026-04-21,Insufficient affordability
+615,160,2022-06-22,31100,Business Expansion,720,18.2,Approved,2022-06-29,
+616,235,2023-05-22,12500,Bridging Finance,729,23.2,Approved,2023-05-30,
+617,130,2022-09-26,43200,Working Capital,706,16.2,Approved,2022-09-29,
+618,36,2025-09-20,16300,Inventory Purchase,675,5.0,Approved,2025-09-26,
+619,479,2025-01-12,8200,Equipment Finance,634,7.4,Declined,2025-01-20,Insufficient turnover
+620,553,2022-12-29,28300,Bridging Finance,720,41.2,Approved,2023-01-06,
+621,578,2024-06-09,15300,Refinance Existing Debt,637,60.7,Approved,2024-06-20,
+622,318,2023-12-13,5400,Working Capital,652,15.0,Declined,2023-12-26,Adverse credit history
+623,453,2023-09-23,20400,Equipment Finance,674,41.1,Approved,2023-09-28,
+624,311,2022-01-22,35800,Equipment Finance,640,27.1,Approved,2022-02-05,
+625,353,2023-08-11,9900,Inventory Purchase,559,67.6,Declined,2023-08-23,Insufficient affordability
+626,489,2023-09-06,14700,Business Expansion,668,9.1,Approved,2023-09-13,
+627,612,2023-04-19,48200,Business Expansion,792,36.3,Approved,2023-04-28,
+628,194,2024-04-23,16900,Equipment Finance,758,15.7,Declined,2024-04-30,Sector risk appetite exceeded
+629,168,2026-01-04,8500,Inventory Purchase,630,52.2,Declined,2026-01-18,Sector risk appetite exceeded
+630,226,2023-06-23,95200,Equipment Finance,763,53.2,Approved,2023-07-04,
+631,530,2026-04-15,136700,Bridging Finance,682,43.4,Declined,2026-04-28,Insufficient turnover
+632,279,2023-08-07,5000,Business Expansion,611,17.4,Declined,2023-08-20,Insufficient turnover
+633,423,2023-01-21,16400,Business Expansion,763,6.8,Declined,2023-01-24,Adverse credit history
+634,114,2025-07-28,31000,Business Expansion,737,39.7,Approved,2025-08-05,
+635,638,2024-10-04,10300,Equipment Finance,710,51.5,Approved,2024-10-05,
+636,51,2024-12-31,42800,Business Expansion,674,17.6,Approved,2025-01-02,
+637,276,2022-09-14,56800,Working Capital,749,48.0,Approved,2022-09-26,
+638,239,2022-07-04,74500,Equipment Finance,619,45.0,Approved,2022-07-12,
+639,351,2024-05-10,5900,Inventory Purchase,754,61.7,Approved,2024-05-23,
+640,381,2024-08-07,39200,Working Capital,674,16.8,Declined,2024-08-13,Insufficient affordability
+641,150,2022-04-25,65900,Working Capital,628,48.7,Approved,2022-05-02,
+642,557,2024-08-20,10000,Business Expansion,749,33.4,Approved,2024-09-03,
+643,391,2022-01-26,41100,Bridging Finance,655,45.7,Approved,2022-02-08,
+644,255,2024-02-28,5000,Bridging Finance,680,41.7,Declined,2024-03-03,Sector risk appetite exceeded
+645,35,2023-02-12,7900,Working Capital,647,44.6,Approved,2023-02-25,
+646,534,2025-09-25,8100,Bridging Finance,724,50.1,Declined,2025-10-02,Sector risk appetite exceeded
+647,320,2023-10-24,22200,Working Capital,696,71.1,Approved,2023-11-05,
+648,563,2024-12-02,51400,Bridging Finance,830,10.5,Approved,2024-12-10,
+649,306,2023-02-11,31400,Bridging Finance,698,44.2,Approved,2023-02-12,
+650,224,2022-08-20,5000,Business Expansion,641,36.5,Approved,2022-08-27,
+651,16,2022-12-09,36700,Working Capital,744,29.6,Approved,2022-12-19,
+652,406,2023-05-13,24800,Refinance Existing Debt,799,28.4,Approved,2023-05-14,
+653,487,2025-11-10,56900,Working Capital,610,26.7,Declined,2025-11-23,Low time trading
+654,255,2022-11-19,22900,Refinance Existing Debt,790,45.6,Approved,2022-11-30,
+655,347,2026-04-05,37500,Business Expansion,606,76.3,Withdrawn,2026-04-06,
+656,158,2025-12-07,16300,Equipment Finance,830,22.9,Approved,2025-12-09,
+657,500,2023-04-22,18500,Bridging Finance,745,31.3,Approved,2023-05-01,
+658,356,2024-06-17,39200,Inventory Purchase,618,53.0,Declined,2024-06-29,Insufficient affordability
+659,367,2026-01-23,56200,Inventory Purchase,634,58.1,Approved,2026-01-24,
+660,449,2025-02-18,34300,Inventory Purchase,695,41.6,Approved,2025-03-02,
+661,195,2025-03-06,5000,Business Expansion,636,33.7,Approved,2025-03-12,
+662,480,2023-07-18,73300,Refinance Existing Debt,729,16.8,Declined,2023-08-01,Insufficient turnover
+663,165,2022-05-22,13300,Business Expansion,676,36.6,Approved,2022-05-30,
+664,270,2025-01-14,5000,Bridging Finance,690,42.2,Approved,2025-01-15,
+665,519,2024-02-16,8400,Refinance Existing Debt,803,38.1,Approved,2024-02-17,
+666,373,2026-05-09,10300,Bridging Finance,598,78.2,Withdrawn,2026-05-15,
+667,65,2025-09-10,28900,Equipment Finance,614,59.9,Declined,2025-09-17,Existing arrears with lender
+668,537,2025-10-31,9700,Refinance Existing Debt,618,42.1,Declined,2025-11-03,Insufficient turnover
+669,290,2023-10-23,33700,Working Capital,792,50.9,Approved,2023-10-29,
+670,99,2024-12-07,22000,Equipment Finance,725,61.4,Approved,2024-12-08,
+671,183,2022-03-06,116900,Equipment Finance,630,35.5,Approved,2022-03-14,
+672,102,2022-03-07,30700,Bridging Finance,604,42.9,Declined,2022-03-14,Existing arrears with lender
+673,502,2024-12-12,54000,Business Expansion,682,23.3,Withdrawn,2024-12-22,
+674,51,2024-01-21,10700,Working Capital,830,28.5,Approved,2024-02-02,
+675,14,2023-03-04,53300,Inventory Purchase,590,29.2,Declined,2023-03-06,Existing arrears with lender
+676,63,2024-01-10,13700,Business Expansion,740,24.5,Approved,2024-01-17,
+677,60,2025-06-17,45800,Bridging Finance,601,68.9,Approved,2025-06-18,
+678,73,2023-09-15,34900,Refinance Existing Debt,603,50.0,Approved,2023-09-19,
+679,100,2022-07-27,7400,Inventory Purchase,805,17.1,Approved,2022-08-05,
+680,195,2023-01-31,92700,Refinance Existing Debt,689,40.4,Approved,2023-02-04,
+681,641,2023-01-02,9700,Inventory Purchase,759,32.9,Approved,2023-01-11,
+682,109,2026-04-19,81000,Bridging Finance,817,15.4,Approved,2026-04-25,
+683,470,2025-12-09,37900,Equipment Finance,651,85.3,Approved,2025-12-11,
+684,185,2025-01-31,16800,Bridging Finance,666,39.5,Approved,2025-02-06,
+685,162,2024-12-29,13700,Business Expansion,709,47.0,Declined,2025-01-04,Sector risk appetite exceeded
+686,564,2023-10-27,5000,Bridging Finance,687,36.2,Declined,2023-11-09,Sector risk appetite exceeded
+687,441,2026-01-26,8800,Refinance Existing Debt,706,26.4,Approved,2026-01-30,
+688,559,2023-03-15,7400,Business Expansion,580,6.9,Declined,2023-03-27,Insufficient turnover
+689,369,2024-07-15,14500,Working Capital,642,64.3,Approved,2024-07-22,
+690,36,2023-08-06,24500,Equipment Finance,716,39.0,Approved,2023-08-15,
+691,310,2022-01-14,70300,Equipment Finance,690,14.5,Approved,2022-01-18,
+692,323,2022-02-14,9700,Business Expansion,830,10.2,Approved,2022-02-26,
+693,567,2024-11-13,33000,Equipment Finance,686,21.6,Approved,2024-11-23,
+694,97,2022-03-19,57100,Equipment Finance,637,74.2,Approved,2022-03-22,
+695,272,2024-01-22,53400,Business Expansion,715,55.4,Declined,2024-01-26,Adverse credit history
+696,308,2022-07-08,23400,Bridging Finance,655,23.9,Declined,2022-07-12,Insufficient turnover
+697,80,2026-01-21,6200,Equipment Finance,770,38.9,Approved,2026-01-29,
+698,500,2025-11-13,20700,Refinance Existing Debt,667,23.7,Declined,2025-11-15,Existing arrears with lender
+699,308,2022-03-18,33000,Inventory Purchase,830,14.9,Approved,2022-03-28,
+700,81,2026-05-17,15900,Business Expansion,830,58.7,Approved,2026-05-30,
+701,357,2024-06-08,25800,Working Capital,739,37.0,Approved,2024-06-22,
+702,233,2026-03-12,5000,Working Capital,693,47.8,Approved,2026-03-22,
+703,650,2026-05-12,18400,Business Expansion,731,42.4,Approved,2026-05-13,
+704,537,2022-03-26,16000,Equipment Finance,830,27.4,Approved,2022-04-05,
+705,335,2024-10-25,14200,Working Capital,830,19.1,Approved,2024-10-28,
+706,403,2024-07-01,26000,Refinance Existing Debt,680,61.9,Approved,2024-07-11,
+707,93,2023-03-31,13500,Equipment Finance,606,25.7,Declined,2023-04-07,Existing arrears with lender
+708,136,2023-11-20,30800,Bridging Finance,671,45.5,Approved,2023-11-30,
+709,51,2025-01-27,27000,Refinance Existing Debt,591,38.2,Declined,2025-02-03,Insufficient affordability
+710,445,2026-05-04,53200,Equipment Finance,825,31.2,Approved,2026-05-17,
+711,493,2025-02-19,33400,Bridging Finance,737,46.9,Approved,2025-02-26,
+712,586,2023-02-06,44900,Refinance Existing Debt,693,65.6,Approved,2023-02-18,
+713,253,2023-05-12,7900,Inventory Purchase,744,18.2,Approved,2023-05-25,
+714,332,2025-11-03,13500,Bridging Finance,700,42.8,Declined,2025-11-05,Insufficient affordability
+715,424,2024-05-17,38400,Business Expansion,729,50.0,Approved,2024-05-21,
+716,353,2025-05-01,11600,Equipment Finance,572,48.3,Declined,2025-05-06,Existing arrears with lender
+717,359,2025-06-16,15000,Refinance Existing Debt,647,41.8,Declined,2025-06-24,Existing arrears with lender
+718,150,2024-06-21,14100,Equipment Finance,612,34.7,Approved,2024-07-05,
+719,205,2025-11-04,52600,Working Capital,472,85.5,Declined,2025-11-16,Existing arrears with lender
+720,116,2026-02-23,8600,Equipment Finance,672,40.6,Approved,2026-03-05,
+721,295,2022-01-29,25000,Working Capital,830,60.3,Approved,2022-02-11,
+722,313,2024-07-10,7600,Equipment Finance,737,54.6,Approved,2024-07-16,
+723,551,2023-03-10,15300,Business Expansion,670,25.9,Approved,2023-03-19,
+724,562,2024-09-16,20600,Bridging Finance,662,48.8,Approved,2024-09-19,
+725,19,2024-02-11,12400,Refinance Existing Debt,672,27.7,Approved,2024-02-22,
+726,45,2023-06-08,5000,Equipment Finance,620,34.8,Approved,2023-06-13,
+727,633,2023-07-10,17300,Working Capital,776,72.5,Approved,2023-07-21,
+728,69,2024-03-06,20900,Bridging Finance,511,28.1,Declined,2024-03-20,Failed fraud/KYC check
+729,369,2022-08-09,74900,Bridging Finance,619,27.3,Approved,2022-08-23,
+730,396,2023-04-19,6100,Working Capital,753,14.8,Declined,2023-05-01,Insufficient turnover
+731,324,2024-09-19,32800,Equipment Finance,640,41.3,Declined,2024-09-21,Insufficient turnover
+732,204,2024-10-22,103600,Working Capital,683,32.0,Declined,2024-11-03,Insufficient turnover
+733,41,2023-05-22,19000,Inventory Purchase,740,49.7,Declined,2023-05-28,Low time trading
+734,403,2026-03-05,13300,Bridging Finance,665,68.5,Approved,2026-03-11,
+735,361,2023-12-29,14700,Refinance Existing Debt,701,35.8,Approved,2024-01-02,
+736,283,2022-05-07,21000,Working Capital,601,29.9,Declined,2022-05-21,Sector risk appetite exceeded
+737,569,2023-07-28,58500,Inventory Purchase,736,25.6,Approved,2023-08-03,
+738,141,2022-06-29,5400,Bridging Finance,609,88.0,Withdrawn,2022-07-08,
+739,628,2025-07-05,11700,Equipment Finance,716,44.2,Approved,2025-07-12,
+740,587,2022-11-09,5000,Refinance Existing Debt,726,51.5,Approved,2022-11-14,
+741,338,2024-07-08,10200,Bridging Finance,704,5.0,Approved,2024-07-12,
+742,142,2025-04-04,8600,Equipment Finance,817,27.6,Approved,2025-04-17,
+743,142,2023-09-25,5100,Equipment Finance,680,69.3,Approved,2023-10-04,
+744,441,2026-04-27,97400,Equipment Finance,593,74.7,Approved,2026-05-07,
+745,326,2022-05-19,117800,Working Capital,675,18.9,Approved,2022-05-31,
+746,189,2023-10-13,11500,Bridging Finance,829,45.2,Approved,2023-10-16,
+747,31,2026-04-17,28700,Inventory Purchase,698,32.6,Approved,2026-04-24,
+748,311,2024-06-26,9300,Bridging Finance,780,62.6,Approved,2024-07-10,
+749,281,2022-11-08,38200,Equipment Finance,805,27.8,Approved,2022-11-10,
+750,190,2022-02-23,21400,Refinance Existing Debt,792,26.6,Approved,2022-03-05,
+751,274,2025-05-25,29100,Equipment Finance,653,12.1,Declined,2025-06-04,Adverse credit history
+752,237,2025-11-08,21500,Bridging Finance,830,7.4,Approved,2025-11-10,
+753,489,2022-10-02,20100,Inventory Purchase,772,25.8,Approved,2022-10-12,
+754,383,2023-01-12,12000,Equipment Finance,606,42.3,Declined,2023-01-20,Sector risk appetite exceeded
+755,168,2023-01-31,47400,Working Capital,524,50.3,Declined,2023-02-13,Sector risk appetite exceeded
+756,277,2024-04-25,52000,Equipment Finance,695,50.0,Approved,2024-05-06,
+757,210,2022-05-16,17400,Refinance Existing Debt,717,55.8,Approved,2022-05-24,
+758,502,2025-11-09,25700,Equipment Finance,785,45.8,Approved,2025-11-17,
+759,438,2024-04-09,11300,Inventory Purchase,611,41.3,Declined,2024-04-21,Insufficient turnover
+760,321,2024-03-18,9400,Refinance Existing Debt,655,21.6,Declined,2024-03-28,Failed fraud/KYC check
+761,550,2024-12-11,102400,Working Capital,830,71.5,Approved,2024-12-23,
+762,534,2022-08-12,7800,Equipment Finance,618,36.1,Declined,2022-08-13,Existing arrears with lender
+763,532,2025-01-06,59400,Working Capital,644,21.2,Approved,2025-01-18,
+764,572,2024-03-04,35700,Working Capital,647,74.0,Approved,2024-03-15,
+765,195,2023-08-20,60300,Business Expansion,830,12.2,Approved,2023-08-25,
+766,473,2022-12-07,49300,Working Capital,771,23.5,Approved,2022-12-17,
+767,530,2022-10-19,11400,Inventory Purchase,738,30.0,Approved,2022-10-30,
+768,93,2026-01-19,22000,Refinance Existing Debt,649,62.5,Approved,2026-01-22,
+769,560,2022-10-05,11800,Inventory Purchase,758,24.3,Approved,2022-10-11,
+770,26,2023-01-02,15800,Equipment Finance,776,15.5,Approved,2023-01-14,
+771,466,2022-07-04,19100,Bridging Finance,701,36.7,Approved,2022-07-16,
+772,168,2026-01-11,39600,Working Capital,718,43.1,Approved,2026-01-13,
+773,461,2025-07-22,57300,Bridging Finance,627,35.3,Approved,2025-07-31,
+774,394,2026-01-28,29200,Refinance Existing Debt,771,15.8,Approved,2026-02-06,
+775,164,2024-02-15,100500,Equipment Finance,555,39.3,Declined,2024-02-28,Insufficient affordability
+776,344,2025-03-04,40600,Equipment Finance,635,23.6,Declined,2025-03-07,Existing arrears with lender
+777,149,2023-01-02,35500,Business Expansion,597,24.2,Declined,2023-01-09,Insufficient affordability
+778,317,2026-02-04,39900,Bridging Finance,638,36.2,Declined,2026-02-09,Sector risk appetite exceeded
+779,186,2022-08-29,16800,Refinance Existing Debt,740,27.3,Declined,2022-08-30,Adverse credit history
+780,260,2022-01-26,31800,Inventory Purchase,716,34.8,Approved,2022-02-09,
+781,557,2022-01-12,10000,Equipment Finance,660,27.4,Declined,2022-01-16,Sector risk appetite exceeded
+782,603,2025-09-12,9000,Inventory Purchase,716,19.4,Approved,2025-09-19,
+783,82,2025-05-16,41200,Refinance Existing Debt,724,36.3,Approved,2025-05-20,
+784,285,2025-06-23,34200,Equipment Finance,668,47.3,Approved,2025-07-07,
+785,51,2023-01-14,24800,Business Expansion,758,17.0,Approved,2023-01-25,
+786,38,2022-10-25,5000,Refinance Existing Debt,719,36.9,Declined,2022-11-04,Failed fraud/KYC check
+787,306,2023-11-10,16500,Inventory Purchase,723,64.8,Declined,2023-11-12,Insufficient affordability
+788,183,2022-11-27,28300,Bridging Finance,664,34.5,Declined,2022-12-08,Insufficient turnover
+789,610,2025-03-18,39500,Inventory Purchase,785,16.9,Approved,2025-03-21,
+790,593,2024-01-08,28900,Business Expansion,756,27.9,Declined,2024-01-21,Insufficient affordability
+791,331,2024-01-25,8800,Inventory Purchase,786,36.1,Declined,2024-01-27,Existing arrears with lender
+792,564,2022-05-13,23300,Working Capital,761,34.0,Approved,2022-05-16,
+793,282,2023-11-06,57100,Equipment Finance,688,47.5,Approved,2023-11-15,
+794,215,2025-06-07,16100,Bridging Finance,652,26.4,Approved,2025-06-17,
+795,645,2024-12-19,35700,Bridging Finance,715,37.4,Declined,2024-12-31,Sector risk appetite exceeded
+796,620,2025-12-18,27200,Business Expansion,647,68.7,Approved,2025-12-28,
+797,266,2024-12-12,33700,Business Expansion,789,32.7,Approved,2024-12-22,
+798,133,2025-06-12,51300,Bridging Finance,775,50.6,Approved,2025-06-21,
+799,648,2024-10-16,13900,Refinance Existing Debt,748,43.9,Approved,2024-10-19,
+800,239,2025-12-22,18400,Working Capital,732,36.7,Approved,2025-12-26,
+801,122,2022-02-19,10600,Working Capital,783,48.3,Approved,2022-03-04,
+802,213,2025-06-14,28200,Business Expansion,656,23.0,Declined,2025-06-15,Sector risk appetite exceeded
+803,359,2025-02-21,30900,Bridging Finance,637,80.2,Declined,2025-02-22,Adverse credit history
+804,207,2025-11-14,7700,Working Capital,712,13.5,Approved,2025-11-27,
+805,316,2023-09-07,49500,Working Capital,740,5.0,Approved,2023-09-13,
+806,117,2025-11-05,139600,Bridging Finance,700,71.1,Approved,2025-11-12,
+807,583,2025-06-15,48800,Equipment Finance,689,35.1,Declined,2025-06-18,Existing arrears with lender
+808,339,2023-11-24,5300,Working Capital,825,12.0,Declined,2023-12-02,Sector risk appetite exceeded
+809,140,2024-09-13,32800,Refinance Existing Debt,652,45.9,Approved,2024-09-21,
+810,344,2024-08-05,5000,Bridging Finance,787,17.9,Approved,2024-08-12,
+811,58,2024-12-03,5000,Bridging Finance,748,26.0,Approved,2024-12-15,
+812,324,2025-02-11,20000,Refinance Existing Debt,676,61.0,Approved,2025-02-15,
+813,340,2023-12-26,16400,Business Expansion,674,32.6,Approved,2023-12-29,
+814,32,2023-11-26,33400,Equipment Finance,582,27.9,Declined,2023-12-05,Failed fraud/KYC check
+815,585,2025-05-25,9900,Working Capital,722,35.6,Approved,2025-06-04,
+816,316,2025-12-15,25400,Business Expansion,705,5.0,Declined,2025-12-16,Failed fraud/KYC check
+817,424,2022-06-27,13800,Business Expansion,826,11.0,Approved,2022-07-01,
+818,463,2023-09-12,15400,Equipment Finance,685,78.0,Approved,2023-09-17,
+819,115,2024-02-06,23900,Working Capital,661,5.2,Declined,2024-02-10,Existing arrears with lender
+820,455,2024-11-02,21600,Refinance Existing Debt,830,43.1,Approved,2024-11-10,
+821,158,2023-01-25,11500,Bridging Finance,710,36.6,Approved,2023-02-02,
+822,537,2023-09-28,22300,Working Capital,750,42.2,Approved,2023-10-01,
+823,529,2025-10-17,37500,Working Capital,639,51.8,Declined,2025-10-29,Adverse credit history
+824,471,2024-03-04,14800,Working Capital,654,52.5,Withdrawn,2024-03-13,
+825,5,2023-09-29,5300,Refinance Existing Debt,651,23.6,Declined,2023-10-13,Failed fraud/KYC check
+826,90,2023-11-14,8200,Working Capital,748,7.2,Approved,2023-11-15,
+827,534,2026-04-19,19500,Refinance Existing Debt,554,33.7,Declined,2026-04-20,Low time trading
+828,320,2025-08-01,8600,Equipment Finance,658,28.1,Declined,2025-08-05,Low time trading
+829,294,2023-07-21,28400,Inventory Purchase,732,25.4,Approved,2023-08-03,
+830,121,2023-07-13,62500,Working Capital,655,28.3,Approved,2023-07-18,
+831,16,2025-06-29,27100,Equipment Finance,743,21.6,Approved,2025-07-01,
+832,556,2023-12-19,17000,Equipment Finance,685,38.6,Approved,2023-12-24,
+833,291,2025-03-21,9900,Business Expansion,693,36.3,Approved,2025-03-23,
+834,628,2023-11-25,6100,Working Capital,607,14.9,Declined,2023-11-28,Insufficient affordability
+835,483,2025-10-15,10800,Working Capital,589,41.1,Approved,2025-10-22,
+836,89,2024-05-23,5000,Refinance Existing Debt,734,33.7,Approved,2024-06-04,
+837,607,2025-07-13,9900,Inventory Purchase,720,61.3,Withdrawn,2025-07-25,
+838,632,2023-12-30,23800,Equipment Finance,738,23.3,Approved,2024-01-13,
+839,547,2022-06-10,16200,Inventory Purchase,597,10.5,Declined,2022-06-23,Existing arrears with lender
+840,582,2022-09-27,8500,Bridging Finance,696,30.5,Approved,2022-10-10,
+841,480,2022-07-19,21200,Bridging Finance,633,56.6,Approved,2022-07-30,
+842,477,2024-08-21,56200,Equipment Finance,705,32.4,Approved,2024-08-25,
+843,632,2023-06-13,56700,Bridging Finance,618,44.4,Declined,2023-06-16,Sector risk appetite exceeded
+844,339,2023-10-28,14400,Working Capital,734,36.8,Approved,2023-10-29,
+845,487,2022-08-20,10100,Equipment Finance,754,15.0,Approved,2022-08-28,
+846,290,2026-04-22,29800,Equipment Finance,680,53.6,Approved,2026-05-02,
+847,521,2022-07-30,13500,Working Capital,637,30.3,Approved,2022-08-11,
+848,334,2025-02-12,7400,Business Expansion,658,37.3,Withdrawn,2025-02-25,
+849,546,2024-08-02,52700,Equipment Finance,830,33.2,Approved,2024-08-09,
+850,636,2023-05-15,7000,Inventory Purchase,658,37.7,Approved,2023-05-23,
+851,68,2023-11-29,62100,Refinance Existing Debt,664,46.6,Approved,2023-12-11,
+852,442,2026-05-26,19500,Business Expansion,618,25.1,Declined,2026-06-08,Insufficient turnover
+853,558,2025-11-22,12300,Bridging Finance,599,48.3,Approved,2025-12-03,
+854,80,2026-02-23,11700,Inventory Purchase,691,29.6,Declined,2026-03-09,Insufficient turnover
+855,118,2025-04-27,16400,Refinance Existing Debt,678,46.1,Approved,2025-05-03,
+856,100,2024-06-30,82700,Working Capital,645,45.8,Approved,2024-07-07,
+857,613,2022-08-11,7200,Inventory Purchase,704,47.4,Approved,2022-08-21,
+858,336,2024-10-09,6800,Working Capital,712,21.3,Approved,2024-10-10,
+859,223,2022-10-12,47100,Working Capital,606,76.7,Declined,2022-10-23,Existing arrears with lender
+860,151,2025-09-15,18800,Business Expansion,704,13.2,Approved,2025-09-24,
+861,400,2025-06-14,5000,Equipment Finance,745,28.2,Approved,2025-06-18,
+862,325,2023-09-06,33800,Inventory Purchase,646,23.8,Declined,2023-09-11,Failed fraud/KYC check
+863,353,2022-07-02,24700,Inventory Purchase,493,47.2,Declined,2022-07-11,Insufficient turnover
+864,131,2023-08-26,35100,Working Capital,739,59.0,Approved,2023-09-04,
+865,1,2025-12-11,16100,Business Expansion,623,9.3,Declined,2025-12-13,Low time trading
+866,32,2023-04-27,38900,Inventory Purchase,758,64.3,Approved,2023-05-07,
+867,641,2023-10-14,14100,Inventory Purchase,739,42.7,Approved,2023-10-21,
+868,446,2025-01-21,10400,Inventory Purchase,710,42.0,Approved,2025-01-24,
+869,143,2023-01-21,63600,Business Expansion,807,30.2,Approved,2023-02-04,
+870,428,2022-11-12,12200,Bridging Finance,591,41.6,Withdrawn,2022-11-26,
+871,129,2022-10-03,49400,Working Capital,605,32.5,Approved,2022-10-14,
+872,148,2026-01-17,20500,Equipment Finance,661,9.4,Declined,2026-01-24,Failed fraud/KYC check
+873,87,2022-10-09,47100,Inventory Purchase,681,45.4,Approved,2022-10-16,
+874,619,2024-05-21,26400,Refinance Existing Debt,696,72.3,Approved,2024-05-29,
+875,435,2025-02-04,17900,Equipment Finance,699,8.1,Declined,2025-02-10,Sector risk appetite exceeded
+876,191,2024-05-19,31900,Inventory Purchase,690,34.6,Approved,2024-05-29,
+877,243,2025-12-29,37700,Refinance Existing Debt,590,48.9,Declined,2026-01-07,Sector risk appetite exceeded
+878,376,2022-03-10,40500,Bridging Finance,811,53.1,Declined,2022-03-18,Insufficient turnover
+879,378,2022-08-20,59800,Working Capital,714,40.8,Approved,2022-09-01,
+880,146,2026-02-04,11900,Business Expansion,592,28.3,Declined,2026-02-17,Existing arrears with lender
+881,477,2024-11-24,13700,Working Capital,720,69.5,Approved,2024-12-04,
+882,252,2024-08-25,45700,Working Capital,509,28.8,Declined,2024-09-05,Failed fraud/KYC check
+883,649,2025-01-09,17600,Refinance Existing Debt,747,43.5,Approved,2025-01-14,
+884,55,2023-12-05,11300,Inventory Purchase,601,42.7,Declined,2023-12-13,Insufficient affordability
+885,525,2024-08-18,13800,Inventory Purchase,830,47.9,Approved,2024-08-24,
+886,362,2023-08-27,18200,Bridging Finance,631,48.7,Approved,2023-08-28,
+887,612,2026-03-15,12300,Refinance Existing Debt,802,32.1,Approved,2026-03-28,
+888,267,2022-05-06,40700,Equipment Finance,830,25.0,Approved,2022-05-16,
+889,587,2022-04-16,28300,Bridging Finance,648,38.4,Declined,2022-04-29,Low time trading
+890,640,2022-02-25,61900,Equipment Finance,553,75.0,Approved,2022-02-27,
+891,518,2022-06-07,29100,Equipment Finance,647,24.0,Declined,2022-06-12,Low time trading
+892,631,2023-07-30,25700,Working Capital,677,58.5,Approved,2023-08-04,
+893,115,2025-05-21,34700,Bridging Finance,750,53.9,Approved,2025-05-31,
+894,155,2025-09-11,81800,Equipment Finance,596,63.8,Approved,2025-09-24,
+895,268,2026-05-22,26800,Equipment Finance,830,19.1,Approved,2026-05-30,
+896,541,2022-03-09,14200,Refinance Existing Debt,544,49.8,Declined,2022-03-12,Insufficient affordability
+897,158,2024-10-12,5700,Inventory Purchase,830,24.5,Approved,2024-10-19,
+898,244,2025-09-15,40200,Equipment Finance,639,7.8,Declined,2025-09-18,Failed fraud/KYC check
+899,592,2026-02-12,5000,Business Expansion,546,40.7,Declined,2026-02-23,Insufficient affordability
+900,119,2022-04-18,29400,Inventory Purchase,688,56.7,Approved,2022-04-25,
+901,309,2024-09-02,22300,Equipment Finance,624,32.8,Declined,2024-09-11,Existing arrears with lender
+902,389,2025-10-31,35400,Business Expansion,727,18.8,Approved,2025-11-08,
+903,149,2024-12-22,14900,Inventory Purchase,510,24.3,Declined,2024-12-27,Insufficient affordability
+904,392,2025-10-21,7200,Bridging Finance,741,40.6,Approved,2025-10-30,
+905,43,2022-07-19,20700,Inventory Purchase,609,55.1,Declined,2022-07-25,Failed fraud/KYC check
+906,626,2025-08-28,38400,Business Expansion,684,19.5,Declined,2025-09-02,Low time trading
+907,101,2023-06-07,125000,Inventory Purchase,680,28.6,Withdrawn,2023-06-14,
+908,248,2026-02-12,41200,Refinance Existing Debt,621,5.1,Declined,2026-02-16,Existing arrears with lender
+909,346,2025-10-19,11800,Refinance Existing Debt,641,34.8,Declined,2025-10-25,Adverse credit history
+910,11,2025-10-09,41800,Working Capital,661,67.8,Approved,2025-10-11,
+911,422,2022-07-20,8800,Inventory Purchase,783,11.7,Approved,2022-07-31,
+912,360,2023-03-26,47400,Working Capital,482,19.4,Declined,2023-03-30,Low time trading
+913,25,2025-06-22,21600,Bridging Finance,766,22.2,Approved,2025-07-02,
+914,223,2025-05-12,40600,Working Capital,610,55.2,Declined,2025-05-14,Failed fraud/KYC check
+915,620,2022-09-24,46400,Refinance Existing Debt,590,37.5,Declined,2022-10-05,Existing arrears with lender
+916,190,2022-08-16,209300,Business Expansion,651,66.0,Approved,2022-08-21,
+917,479,2025-09-14,12200,Business Expansion,704,28.6,Declined,2025-09-22,Failed fraud/KYC check
+918,438,2025-11-18,25700,Business Expansion,720,44.0,Declined,2025-12-01,Existing arrears with lender
+919,264,2022-11-28,71000,Working Capital,620,32.4,Declined,2022-12-11,Low time trading
+920,392,2024-03-06,18200,Business Expansion,728,56.8,Approved,2024-03-07,
+921,272,2022-12-31,10300,Equipment Finance,755,43.1,Approved,2023-01-08,
+922,625,2024-03-15,13300,Working Capital,728,17.1,Approved,2024-03-23,
+923,148,2025-01-12,8500,Refinance Existing Debt,739,29.6,Approved,2025-01-16,
+924,109,2024-06-23,12500,Working Capital,804,32.7,Approved,2024-06-25,
+925,75,2022-05-25,15400,Inventory Purchase,591,34.5,Declined,2022-06-07,Low time trading
+926,20,2024-10-16,5000,Working Capital,733,22.2,Approved,2024-10-27,
+927,39,2025-09-23,36600,Bridging Finance,651,39.5,Approved,2025-09-26,
+928,338,2024-03-12,5000,Bridging Finance,614,87.3,Approved,2024-03-21,
+929,503,2024-09-06,43800,Bridging Finance,813,26.9,Approved,2024-09-20,
+930,72,2025-01-11,16200,Bridging Finance,695,52.1,Approved,2025-01-18,
+931,494,2022-09-06,20100,Bridging Finance,608,56.3,Declined,2022-09-12,Low time trading
+932,311,2024-03-31,9600,Working Capital,687,69.6,Approved,2024-04-11,
+933,375,2024-12-30,19800,Inventory Purchase,707,37.9,Declined,2025-01-01,Low time trading
+934,297,2025-08-19,11800,Working Capital,696,13.7,Approved,2025-08-28,
+935,394,2025-09-15,20900,Inventory Purchase,805,53.1,Approved,2025-09-27,
+936,110,2025-07-15,65200,Working Capital,736,26.0,Approved,2025-07-23,
+937,648,2024-06-15,55100,Working Capital,667,55.8,Withdrawn,2024-06-18,
+938,198,2022-02-21,6500,Inventory Purchase,662,40.9,Declined,2022-02-25,Insufficient turnover
+939,399,2022-05-10,18100,Business Expansion,800,32.4,Approved,2022-05-21,
+940,512,2024-12-29,9600,Working Capital,558,24.0,Declined,2025-01-06,Existing arrears with lender
+941,38,2023-11-26,47400,Bridging Finance,647,34.6,Approved,2023-12-09,
+942,44,2024-04-10,9200,Bridging Finance,701,41.6,Approved,2024-04-23,
+943,536,2024-07-27,12200,Refinance Existing Debt,630,58.9,Declined,2024-08-10,Existing arrears with lender
+944,153,2026-02-26,22100,Working Capital,830,21.9,Approved,2026-02-28,
+945,145,2024-09-28,20200,Refinance Existing Debt,751,70.3,Approved,2024-10-06,
+946,47,2023-05-13,28900,Equipment Finance,676,25.6,Declined,2023-05-14,Adverse credit history
+947,648,2022-04-13,36100,Working Capital,749,50.8,Declined,2022-04-26,Existing arrears with lender
+948,468,2025-06-05,28300,Working Capital,826,44.8,Approved,2025-06-15,
+949,109,2022-08-22,30100,Equipment Finance,611,5.0,Declined,2022-09-01,Existing arrears with lender
+950,65,2023-02-20,26800,Bridging Finance,693,31.4,Approved,2023-03-05,
